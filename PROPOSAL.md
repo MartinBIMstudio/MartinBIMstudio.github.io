@@ -1,5 +1,9 @@
 # 網站改版提案（供業主審閱）
 
+Kurt Pollock 的介紹已改為正體中文，格式對齊陳冠貿（現職、證照、學歷、經歷、語言）。英文只留姓名 Kurt Pollock、證照縮寫（M. Arch、**LEED AP BD+C**、SKNIA、AIA），以及沒有通行中文名的專有名詞（Muiga、Bio-architecture Formosana、DBB Living Design）。職稱改為「資深合夥人／主持建築師」。
+
+
+
 本文件記錄服務文案的改寫前後、所有連結變更，以及 720° 全景嵌入的實測結果。頁面維持靜態 HTML／CSS／JS，正體中文。
 
 ## 信箱
@@ -122,3 +126,34 @@
 - 陳冠貿：現職承億建設工務處機電部部長；保留專技高考建築師、普考不動產經紀人、台科大建築系學士、逾八年住宅／辦公／高科技廠房／室內、IDA 金獎、AMP 優選。已移除林煜傑建築師事務所與台昕營造。作品業主欄的「林煜傑建築師事務所」是該案業主，不是個人經歷，予以保留。頁面原本就沒有中鼎工程。
 - Kurt Pollock：依 LinkedIn 改寫。`LEED AP BD+C` 以粗體呈現，並刪除「需特別用粗體字或圖片補充強調」那行註記。
 - `portfolio/004/004_12.jpg` 改為實際檔名 `004_12.JPG`。`slick-theme.css` 不再請求不存在的 `ajax-loader.gif`。
+
+## 站內 SEO
+
+目標搜尋詞（寫在標題、描述與結構化資料，沒有塞進內文）：
+
+- BIM 建模
+- BIM 顧問
+- 機電整合
+- MEP 整合
+- 施工圖整合
+- 碰撞檢討
+- 3D 渲染
+- 720° VR 全景
+- 室內設計
+- 台南、高雄、全台
+
+中文名稱沿用頁面上的「戰神建築資訊整合工作室」。站上沒有「馬丁 BIM 整合工作室」，所以沒有採用。英文名只用既有的 Martin BIM Integration Studio。
+
+加上的項目：
+
+- `<html lang="zh-Hant-TW">`
+- 標題：戰神建築資訊整合工作室｜BIM 建模、機電整合與 BIM 顧問
+- meta description（同上關鍵詞，一句話）
+- canonical：`https://martinbimstudio.github.io/`
+- Open Graph 與 Twitter 大圖卡，分享圖為既有的 `images/banner.jpg`（1920×1080）
+- JSON-LD `ProfessionalService`：名稱、網址、信箱 martin7654123@gmail.com、電話、台南地址、服務地區 Taiwan、`sameAs` 為 LINE `https://line.me/ti/p/0ZIgjH_8kC`、創辦人陳冠貿（Martin Chen）、成員含 Kurt Pollock
+- 標題層級：一個 h1（工作室名稱）；各區為 h2；服務、成員、作品、全景卡片為 h3
+- 作品圖、全景封面、主視覺補上中文 alt。圖示與重複的選單標誌維持工作室名稱
+- 站根 `sitemap.xml`、`robots.txt`（指向該 sitemap）
+- favicon 沿用既有 `images/logo.png`
+
