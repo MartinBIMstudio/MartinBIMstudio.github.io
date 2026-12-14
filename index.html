@@ -1,31 +1,33 @@
 <!DOCTYPE html>
-<html lang="">
+<html lang="zh-Hant">
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>戰神建築資訊整合工作室</title>
+    <link rel="icon" href="images/logo.png" type="image/png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Noto+Serif+TC:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" type="text/css" href="style/slick.css">
     <link rel="stylesheet" type="text/css" href="style/slick-theme.css">
     <link rel="stylesheet" href="style/animation.css" />
     <link rel="stylesheet" href="style/style.css" />
 </head>
-<body onload="init()">
+<body>
     
-    <div class="wrapper">
+    <div id="top" class="wrapper">
 
         <header class="header">
             <div class="menu-btn"><i class="font-icon font-menu"></i></div>
-            <div class="menu-logo"><a href="#"><img src="images/menu-logo.svg" alt="戰神建築資訊整合工作室" /></a></div>
+            <div class="menu-logo"><a href="#top"><img src="images/menu-logo.svg" alt="戰神建築資訊整合工作室" /></a></div>
             <div class="nav">
                 <div class="close"><a class="close-btn" href="javascript:void(0);"><i class="font-icon font-close"></i></a></div>
                 <ul class="menu">
                     <li><a class="menu-item" href="javascript:void(0);" data-go="#service"><span>服務項目</span></a></li>
                     <li><a class="menu-item" href="javascript:void(0);" data-go="#team"><span>團隊介紹</span></a></li>
                     <li><a class="menu-item" href="javascript:void(0);" data-go="#portfolio"><span>作品實積</span></a></li>
+                    <li><a class="menu-item" href="javascript:void(0);" data-go="#vr"><span>互動全景</span></a></li>
                     <li><a class="menu-item" href="javascript:void(0);" data-go="#partner"><span>合作夥伴</span></a></li>
                     <li><a class="menu-item" href="javascript:void(0);" data-go="#footer"><span>聯絡資訊</span></a></li>
                 </ul>
@@ -36,15 +38,20 @@
 
             <section class="section section_01 carousel slide">
                 <div class="banner">
-                    <div class="logo"></div>
-                    <a href="javascript:void(0);" class="goDown" data-go="#service">goDown</a>
+                    <div class="logo" role="img" aria-label="戰神建築資訊整合工作室"></div>
+                    <div class="hero-copy">
+                        <p class="hero-en">Martin BIM Integration Studio</p>
+                        <h1>戰神建築資訊整合工作室</h1>
+                        <p class="hero-sub">建築資訊 · 機電整合 · 數位構築</p>
+                    </div>
+                    <a href="#service" class="goDown" data-go="#service">向下瀏覽</a>
                 </div>
                 <div class="lazy slider">
                     <div>
-                        <img src="images/banner.jpg" />
+                        <img src="images/banner.jpg" alt="戰神建築資訊整合工作室" />
                     </div>
                     <div>
-                        <img src="images/banner.jpg" />
+                        <img src="images/banner.jpg" alt="戰神建築資訊整合工作室" />
                     </div>
                     <!-- <div>
                         <img data-lazy="http://placehold.it/350x300?text=2-350w" data-srcset="http://placehold.it/650x300?text=2-650w 650w, http://placehold.it/1920x300?text=2-1920w 1920w" data-sizes="100vw">
@@ -61,56 +68,88 @@
                 </div>
             </section>
 
-            <section id="service" class="section section_02">
+            <section id="service" class="section section_02 reveal">
                 <article>
                     <div class="heading">
                         <div>
+                            <p class="numeral">I</p>
                             <p class="tw">服務項目</p>
                             <p class="en"><span>Service</span></p>
                         </div>
                     </div>
                     <div class="service-list">
                         <ul>
-                            <li>
+                            <li class="reveal">
                                 <i class="font-icon service-item_01"></i>
                                 <div class="text">
-                                    <div class="tit">BIM整合應用服務</div>
-                                    <div class="txt">運用BIM建置技術，整合內部設計資訊與其他外部資訊，有效進行延伸應用，包含供競標使用之BIM模型及其應用(包含4D排程動畫、LUMION動畫、風場分析)、環境能源分析(零碳建築)、工程數量提取、自動化工具開發、動態/靜態環景動畫彩現、AI應用、點雲模型BIM整合等服務。</div>
+                                    <div class="tit">BIM整合應用</div>
+                                    <p class="lead">把模型做成能投標、能算量、能簡報的成果。</p>
+                                    <ul class="deliver">
+                                        <li>競標 BIM 模型與 4D 排程動畫</li>
+                                        <li>數量提取、環景彩現</li>
+                                        <li>風場、能源與點雲整合</li>
+                                    </ul>
                                 </div>
                             </li>
-                            <li>
+                            <li class="reveal">
                                 <i class="font-icon service-item_02"></i>
                                 <div class="text">
-                                    <div class="tit">BIM專案顧問服務</div>
-                                    <div class="txt">在建築住宅、道路工程等公共建設中透過完整的BIM技術導入規劃，輔助工程生命週期中各階段建設與維運，提升工程效率並減少不必要成本支出。包含協助提供BIM執行計畫書、各階段的BIM模型建置、各介面整合協調檢討(CSD&SEM)、屬性資料建置(COBIE)等服務。</div>
+                                    <div class="tit">BIM專案顧問</div>
+                                    <p class="lead">從執行計畫到界面整合，陪工程走完設計與維運。</p>
+                                    <ul class="deliver">
+                                        <li>BIM 執行計畫書</li>
+                                        <li>各階段模型建置</li>
+                                        <li>界面檢討（CSD／SEM）</li>
+                                        <li>COBie 屬性資料</li>
+                                    </ul>
                                 </div>
                             </li>
-                            <li>
+                            <li class="reveal">
                                 <i class="font-icon service-item_03"></i>
                                 <div class="text">
-                                    <div class="tit">國際設計獎項顧問服務</div>
-                                    <div class="txt">根據個案需求提供已完工及未完工之建築或工程專案規劃代辦競圖，包含公共工程競圖、德國紅點、iF、義大利A` Design Award、日本Good Design Award等，服務內容包含各階段之資料收集、研討及設計諮詢，協助完成競圖所需圖文資料。</div>
+                                    <div class="tit">國際設計獎項</div>
+                                    <p class="lead">把案子收成評審看得懂、記得住的競圖檔。</p>
+                                    <ul class="deliver">
+                                        <li>紅點、iF、A' Design、Good Design</li>
+                                        <li>公共工程競圖圖文</li>
+                                        <li>論述、資料與版面</li>
+                                    </ul>
                                 </div>
                             </li>
-                            <li>
+                            <li class="reveal">
                                 <i class="font-icon service-item_04"></i>
                                 <div class="text">
-                                    <div class="tit">特殊幾何構造設計服務</div>
-                                    <div class="txt">建築外觀已逐漸成為當代建築關切的焦點之一，透過特殊幾何、材質、系統及構法等拓展出建築的各種不同樣貌，把大膽的設計構想實現，服務包含建築外觀及構件數位化、參數化模型建置、工程現場數位化及加工圖說產出。</div>
+                                    <div class="tit">特殊幾何構造</div>
+                                    <p class="lead">非標準外觀，做成能放樣、能加工的數位模型。</p>
+                                    <ul class="deliver">
+                                        <li>外觀與構件參數化模型</li>
+                                        <li>現場數位放樣</li>
+                                        <li>加工圖與組裝索引</li>
+                                    </ul>
                                 </div>
                             </li>
-                            <li>
+                            <li class="reveal">
                                 <i class="font-icon service-item_05"></i>
                                 <div class="text">
-                                    <div class="tit">建築設計&BIM技術導入諮詢</div>
-                                    <div class="txt">提供建築師專技高考圖面一對一顧問服務及BIM技術導入顧問諮詢，實際繪製示範與個人化引導避免無標準的抽象設計討論，並提供完整的設計參考資料庫，可透過線上視訊方式預約諮詢，不受時間與地點限制。</div>
+                                    <div class="tit">設計與導入諮詢</div>
+                                    <p class="lead">一對一拆圖、帶模型，不談沒有標準的抽象設計。</p>
+                                    <ul class="deliver">
+                                        <li>建築師專技高考圖面顧問</li>
+                                        <li>BIM 導入流程諮詢</li>
+                                        <li>線上視訊與參考資料庫</li>
+                                    </ul>
                                 </div>
                             </li>
-                            <li>
+                            <li class="reveal">
                                 <i class="font-icon service-item_06"></i>
                                 <div class="text">
-                                    <div class="tit">工程模型數位加工製造</div>
-                                    <div class="txt">運用電腦技術將所有建築結構與構件數位化，從參數化模型中匯出加工製造和現場放樣所需之施工圖、組裝索引圖、細部大樣圖，並協同設計端與施工端規劃確保性能及加工組構的可行性。</div>
+                                    <div class="tit">數位加工製造</div>
+                                    <p class="lead">參數模型直接出圖，設計端與現場對得上。</p>
+                                    <ul class="deliver">
+                                        <li>施工圖、組裝索引、細部大樣</li>
+                                        <li>結構與構件數位化</li>
+                                        <li>性能與加工可行性檢討</li>
+                                    </ul>
                                 </div>
                             </li>
                         </ul>
@@ -118,10 +157,11 @@
                 </article>
             </section>
 
-            <section id="team" class="section section_03">
+            <section id="team" class="section section_03 reveal">
                 <article>
                     <div class="heading heading-left">
                         <div>
+                            <p class="numeral">II</p>
                             <p class="tw">團隊介紹</p>
                             <p class="en"><span>Team</span></p>
                         </div>
@@ -137,12 +177,13 @@
                                     <span class="en">Chen, Kuan-Mao</span>
                                 </div>
                                 <div class="name">陳冠貿 Chen, Kuan-Mao</div>
-                                <div class="jobTitle">建築師/技術總監</div>
+                                <div class="jobTitle">建築師／技術總監</div>
                                 <div class="txt">
-                                    曾任職：林煜傑建築師事務所/台昕營造有限公司
-                                    獲獎經歷：國際設計獎IDA金獎/美國建築獎AMP優選
-                                    學歷：國立台灣科技大學建築學士畢
-                                    中華民國建證字第8521號/Autodesk Revit國際證照
+                                    <p>現職：承億建設 工務處 機電部 部長</p>
+                                    <p>證照：專技高考建築師、普考不動產經紀人</p>
+                                    <p>學歷：國立台灣科技大學建築系 學士</p>
+                                    <p>經歷：住宅大樓、商業辦公、高科技廠房與室內設計，實務逾八年</p>
+                                    <p>獲獎：IDA 國際設計獎 金獎、AMP 美國建築獎 優選</p>
                                 </div>
                             </li>
                             <li>
@@ -153,16 +194,16 @@
                                     </div>
                                     <span class="en">Kurt Pollock</span>
                                 </div>
-                                <div class="name">羅寇特 Kurt Pollock</div>
-                                <div class="jobTitle">資深合夥人/專案經理</div>
+                                <div class="name">Kurt Pollock</div>
+                                <div class="jobTitle">資深合夥人／Principal Architect</div>
                                 <div class="txt">
-                                    曾任職：九典建築師事務所/DBB Living Design
-                                    獲獎證照：LEED AP-BD+C/Autodesk Revit國際證照
-                                    學歷：國立台灣科技大學建築碩士畢
-                                    專案經歷：高雄海洋科技產業創新專區深水池新建工程
-                                    北海岸環境教育中心／台糖沙崙智慧綠能循環聚落
-
-                                    註:LEED AP-BD+C非常重要,需特別用粗體字或圖片補充強調
+                                    <p>M.Arch, <strong>LEED AP BD+C</strong>, SKNIA, AIA</p>
+                                    <p>Owner &amp; Principal Architect, Muiga（Saint Kitts and Nevis），2023/03 迄今</p>
+                                    <p>Secretary, Saint Kitts and Nevis Institute of Architects，2024/07 迄今</p>
+                                    <p>Designer, Bio-architecture Formosana (BaF)，台北，2018–2021</p>
+                                    <p>Interior Designer, DBB Living Design，2008–2013</p>
+                                    <p>學歷：M.Arch、B.Arch，國立台灣科技大學</p>
+                                    <p>語言：English (native)、中文</p>
                                 </div>
                             </li>
                             <li>
@@ -189,10 +230,11 @@
                 </article>
             </section>
 
-            <section id="portfolio" class="section section_04">
+            <section id="portfolio" class="section section_04 reveal">
                 <article>
                     <div class="heading">
                         <div>
+                            <p class="numeral">III</p>
                             <p class="tw">作品實績</p>
                             <p class="en"><span>Portfolio</span></p>
                         </div>
@@ -259,7 +301,7 @@
                         <!-- 02 -->
                         <div class="portfolio-item">
                             <div class="item-close"><i class="font-icon font-close"></i></div>
-                            <div class="photo"><img src="portfolio/002/002_01.png" alt="桃園市平鎮區永豐市地重劃工程BIM" /></div>
+                            <div class="photo"><img src="portfolio/002/002_01.png" alt="桃園市平鎮區永豐市地重劃工程BIM" /><span class="status-badge">已完成 2023/08</span></div>
                             <div class="portfolio-title">桃園市平鎮區永豐市地重劃工程BIM</div>
                             <div class="portfolio-photo">
                                 <div class="slider slider-for">
@@ -317,7 +359,7 @@
                                     <p>工作內容：基本設計&細部設計階段BIM建置、BIM工作執行計畫書、各介面整合協調檢討(CSD&SEM)、屬性資料建置(COBIE)</p>
                                     <p>規劃設計：杜風工程顧問股份有限公司</p>
                                     <p>地點：桃園市</p>
-                                    <p>起迄：2021/12 ~ 2023/08(執行中)</p>
+                                    <p>起迄：2021/12 ~ 2023/08（已完成）</p>
                                     <p>客戶：筑知桁有限公司</p>
                                     <p>內文:共同管道的建置是開發國家的重要象徵，也是都市規劃中重要的一環。從宏觀俯視視角檢視當前管道建置與分佈狀況以及未來預計施作範圍模擬。本案之BIM應用範圍，依據「變更平鎮（山子頂地區）都市計畫（公共設施用地專案通盤檢討）案計畫書」之內容，本計畫之重劃區範圍面積約6.4公頃之公辦市地重劃工程為主，其中包含道路、管線、土木及基礎設施…等各項公共工程。延伸應用BIM與數據資料於維運階段，成為管理單位用以進行日常維護、維修的有利工具。</p>
                                     <p>線上模型外參連結:https://autode.sk/3OPDeKR<br />(密碼7654123)</p>
@@ -388,7 +430,7 @@
                                     <div class="slider-item"><img src="portfolio/004/004_10.jpg" /></div>
                                     <div class="slider-item"><img src="portfolio/004/004_11.jpg" /></div>
                                     <div class="slider-item"><img src="portfolio/004/004_02.jpg" /></div>
-                                    <div class="slider-item"><img src="portfolio/004/004_12.jpg" /></div>
+                                    <div class="slider-item"><img src="portfolio/004/004_12.JPG" /></div>
                                     <div class="slider-item"><img src="portfolio/004/004_13.jpg" /></div>
                                     <div class="slider-item"><img src="portfolio/004/004_14.jpg" /></div>
                                     <div class="slider-item"><img src="portfolio/004/004_15.jpg" /></div>
@@ -410,7 +452,7 @@
                                     <div class="slider-item"><img src="portfolio/004/004_10.jpg" /></div>
                                     <div class="slider-item"><img src="portfolio/004/004_11.jpg" /></div>
                                     <div class="slider-item"><img src="portfolio/004/004_02.jpg" /></div>
-                                    <div class="slider-item"><img src="portfolio/004/004_12.jpg" /></div>
+                                    <div class="slider-item"><img src="portfolio/004/004_12.JPG" /></div>
                                     <div class="slider-item"><img src="portfolio/004/004_13.jpg" /></div>
                                     <div class="slider-item"><img src="portfolio/004/004_14.jpg" /></div>
                                     <div class="slider-item"><img src="portfolio/004/004_15.jpg" /></div>
@@ -432,7 +474,7 @@
                                     <p>[外參連結]</p>
                                     <p>可調整參數模型:https://www.shapediver.com/app/models/surface-ceiling-new-version-1-1</p>
                                     <p>Discovery《建築巨擘：陶朱隱園》:https://www.youtube.com/watch?v=FHxwo0XmHSg</p>
-                                    <p>配合施工廠商-元晟曲面製作專家:https://www.yccnc.com.tw/show-1.html</p>
+                                    <p>配合施工廠商－元晟曲面製作專家：<a href="https://yccnc.ycseo.tw/" target="_blank" rel="noopener noreferrer">yccnc.ycseo.tw</a></p>
                                 </div>
                             </div>
                         </div>
@@ -1173,10 +1215,107 @@
                 </article>
             </section>
 
-            <section id="partner" class="section section_05">
+            <section id="vr" class="section section_vr reveal">
+                <div class="heading">
+                    <div>
+                        <p class="numeral">IV</p>
+                        <p class="tw">互動全景作品</p>
+                        <p class="en"><span>720° VR</span></p>
+                    </div>
+                </div>
+                <p class="vr-intro">點封面載入全景，於畫面中拖曳環視。手機可隨陀螺儀轉動。</p>
+                <div class="vr-list">
+                    <article class="vr-card" data-src="https://www.720yun.com/t/fcvkcb8yrdm?scene_id=68117550" data-title="悅世界 A1-17F">
+                        <div class="vr-stage">
+                            <button type="button" class="vr-cover" aria-label="載入並拖曳環視：悅世界 A1-17F">
+                                <img src="images/vr/01-yue-shijie.png" alt="" />
+                                <span class="vr-shade"></span>
+                                <span class="vr-play"></span>
+                                <span class="vr-kicker">720°</span>
+                            </button>
+                        </div>
+                        <div class="vr-meta">
+                            <h3>悅世界 A1-17F</h3>
+                            <a class="vr-open" href="https://www.720yun.com/t/fcvkcb8yrdm?scene_id=68117550" target="_blank" rel="noopener noreferrer">開啟全螢幕</a>
+                        </div>
+                    </article>
+                    <article class="vr-card" data-src="https://www.720yun.com/t/2gyx3n9oo40988elsx?pano_id=gOzxy2nsb3EXOJYy" data-title="盧宅">
+                        <div class="vr-stage">
+                            <button type="button" class="vr-cover vr-cover-plain" aria-label="載入並拖曳環視：盧宅">
+                                <span class="vr-plain-title">盧宅</span>
+                                <span class="vr-play"></span>
+                                <span class="vr-kicker">720°</span>
+                            </button>
+                        </div>
+                        <div class="vr-meta">
+                            <h3>盧宅</h3>
+                            <a class="vr-open" href="https://www.720yun.com/t/2gyx3n9oo40988elsx?pano_id=gOzxy2nsb3EXOJYy" target="_blank" rel="noopener noreferrer">開啟全螢幕</a>
+                        </div>
+                    </article>
+                    <article class="vr-card" data-src="https://www.720yun.com/t/c8vkil797ib#scene_id=34071575" data-title="苗栗彭宅">
+                        <div class="vr-stage">
+                            <button type="button" class="vr-cover" aria-label="載入並拖曳環視：苗栗彭宅">
+                                <img src="images/vr/03-miaoli.jpg" alt="" />
+                                <span class="vr-shade"></span>
+                                <span class="vr-play"></span>
+                                <span class="vr-kicker">720°</span>
+                            </button>
+                        </div>
+                        <div class="vr-meta">
+                            <h3>苗栗彭宅</h3>
+                            <a class="vr-open" href="https://www.720yun.com/t/c8vkil797ib#scene_id=34071575" target="_blank" rel="noopener noreferrer">開啟全螢幕</a>
+                        </div>
+                    </article>
+                    <article class="vr-card" data-src="https://www.720yun.com/vr/8bajt0ufsu6" data-title="廁所局部裝修">
+                        <div class="vr-stage">
+                            <button type="button" class="vr-cover" aria-label="載入並拖曳環視：廁所局部裝修">
+                                <img src="images/vr/04-bath.jpg" alt="" />
+                                <span class="vr-shade"></span>
+                                <span class="vr-play"></span>
+                                <span class="vr-kicker">720°</span>
+                            </button>
+                        </div>
+                        <div class="vr-meta">
+                            <h3>廁所局部裝修<span class="vr-sub">綠海孫府公用衛浴整改案</span></h3>
+                            <a class="vr-open" href="https://www.720yun.com/vr/8bajt0ufsu6" target="_blank" rel="noopener noreferrer">開啟全螢幕</a>
+                        </div>
+                    </article>
+                    <article class="vr-card" data-src="https://www.720yun.com/t/97vkibd9sdw?scene_id=37349938" data-title="昌禾建設 世界島樣品屋">
+                        <div class="vr-stage">
+                            <button type="button" class="vr-cover" aria-label="載入並拖曳環視：昌禾建設 世界島樣品屋">
+                                <img src="images/vr/05-changhe.jpg" alt="" />
+                                <span class="vr-shade"></span>
+                                <span class="vr-play"></span>
+                                <span class="vr-kicker">720°</span>
+                            </button>
+                        </div>
+                        <div class="vr-meta">
+                            <h3>昌禾建設 世界島樣品屋</h3>
+                            <a class="vr-open" href="https://www.720yun.com/t/97vkibd9sdw?scene_id=37349938" target="_blank" rel="noopener noreferrer">開啟全螢幕</a>
+                        </div>
+                    </article>
+                    <article class="vr-card" data-src="https://www.720yun.com/t/afvki9rqrp7?scene_id=34038200" data-title="東慶營造 情境實品屋">
+                        <div class="vr-stage">
+                            <button type="button" class="vr-cover" aria-label="載入並拖曳環視：東慶營造 情境實品屋">
+                                <img src="images/vr/06-dongqing.jpg" alt="" />
+                                <span class="vr-shade"></span>
+                                <span class="vr-play"></span>
+                                <span class="vr-kicker">720°</span>
+                            </button>
+                        </div>
+                        <div class="vr-meta">
+                            <h3>東慶營造 情境實品屋</h3>
+                            <a class="vr-open" href="https://www.720yun.com/t/afvki9rqrp7?scene_id=34038200" target="_blank" rel="noopener noreferrer">開啟全螢幕</a>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section id="partner" class="section section_05 reveal">
                 <article>
                     <div class="heading heading-left">
                         <div>
+                            <p class="numeral">V</p>
                             <p class="tw">合作夥伴</p>
                             <p class="en"><span>Partner</span></p>
                         </div>
@@ -1184,7 +1323,7 @@
                     <div class="partner-list regular slider">
                         <div><a target="_blank" href="https://husart.net/abouthusart/"><img src="images/partner-logo-01.png" alt="胡氏"></a></div>
                         <div><a target="_blank" href="https://spaceboxvisual.com/"><img src="images/partner-logo-02.png" alt="空間沙盒"></a></div>
-                        <div><a target="_blank" href="http://www.archaeo-c.com/About_tw.aspx"><img src="images/partner-logo-03.png" alt="庶古文創"></a></div>
+                        <div><a target="_blank" href="https://www.archaeo-c.com/" rel="noopener noreferrer"><img src="images/partner-logo-03.png" alt="庶古文創"></a></div>
                         <div><a target="_blank" href="https://www.tmrt.com.tw/"><img src="images/partner-logo-04.png" alt="台中捷運"></a></div>
                         <div><a target="_blank" href="https://muiga.co/"><img src="images/partner-logo-05.png" alt="Muiga"></a></div>
                         <div><a target="_blank" href="https://www.nexaiot.com/tw/index"><img src="images/partner-logo-06.png" alt="NEXAIoT"></a></div>
@@ -1192,7 +1331,7 @@
                         <div><a target="_blank" href="https://www.ntou.edu.tw/"><img src="images/partner-logo-08.png" alt="海大"></a></div>
                         <div><a target="_blank" href="https://www.instagram.com/jusuo_model_studio/"><img src="images/partner-logo-09.png" alt="鑄所"></a></div>
                         <div><a target="_blank" href="https://opc.tycg.gov.tw/"><img src="images/partner-logo-10.png" alt="桃園市政府新工處"></a></div>
-                        <div><a target="_blank" href="#"><img src="images/partner-logo-webstie.png" alt=""></a></div>
+                        <div><a target="_blank" rel="noopener noreferrer" href="https://www.pro360.com.tw/service/49838"><img src="images/partner-logo-website.png" alt="柏承資訊有限公司"></a></div>
                     </div>
                 </article>
             </section>
@@ -1201,39 +1340,43 @@
 
         <div class="rightfloat">
             <ul>
-                <li><a class="calendar-btn" id="calendar-details" target="_blank" href="https://calendly.com/mythobim/30min?month=2023-07"><i class="font-icon icon-calendar"></i><b>日曆</b></a></li>
-                <li><a class="line-btn" id="line-details" href="javascript:void(0);"><i class="font-icon icon-line"></i></a></li>
+                <li><a class="calendar-btn" id="calendar-details" target="_blank" href="https://calendly.com/mythobim" rel="noopener noreferrer"><i class="font-icon icon-calendar"></i><b>日曆</b></a></li>
+                <li><a class="line-btn" id="line-details" href="https://line.me/ti/p/0ZIgjH_8kC" target="_blank" rel="noopener noreferrer"><i class="font-icon icon-line"></i><b>加入好友</b></a></li>
                 <li><a class="call-btn" id="call-details" href="javascript:void(0);"><i class="font-icon icon-call"></i><b>來電諮詢</b></a></li>
-                <li><a class="quotation-btn" id="quotation-details" target="_blank" href="#"><i class="font-icon icon-quotation"></i><b>取得報價</b></a></li>
+                <li><a class="quotation-btn" id="quotation-details" href="mailto:martin7654123@gmail.com?subject=%E5%8F%96%E5%BE%97%E5%A0%B1%E5%83%B9"><i class="font-icon icon-quotation"></i><b>取得報價</b></a></li>
                 <li class="gotop"><a class="gotop-btn" href="javascript:void(0);"><i class="font-icon icon-gotop"></i></a></li>
             </ul>
         </div>
         <!-- Line | 彈窗 | -->
-        <div id="lightbox" class="lightbox lightbox-01">
+        <div id="lightbox-line" class="lightbox lightbox-01" role="dialog" aria-modal="true" aria-label="LINE 好友">
+            <button type="button" class="lightbox-x" aria-label="關閉">×</button>
             <div class="lightbox_content">
-                <img src="images/line.png" />
+                <img src="images/line-qr.jpg" alt="戰神建築資訊整合工作室 LINE 好友 QR Code" />
+                <a class="line-add" href="https://line.me/ti/p/0ZIgjH_8kC" target="_blank" rel="noopener noreferrer">加入好友</a>
             </div>
         </div>
         <!-- call | 彈窗 | -->
-        <div id="lightbox" class="lightbox lightbox-02">
+        <div id="lightbox-call" class="lightbox lightbox-02" role="dialog" aria-modal="true" aria-label="來電諮詢">
+            <button type="button" class="lightbox-x" aria-label="關閉">×</button>
             <div class="lightbox_content">
                 <div class="field-box">
                     <div class="tit">電 話 : </div>
-                    <div class="txt">0978079502</div>
+                    <div class="txt"><a href="tel:0978079502">0978079502</a></div>
                 </div>
             </div>
         </div>
         <!-- 彈窗遮罩 -->
         <div id="lightbox_mask" class="lightbox_mask"></div>
 
-        <div id="footer" class="footer">
+        <div id="footer" class="footer reveal">
             <div class="foot-logo"><img src="images/foot-logo.png" alt="戰神建築資訊整合工作室" /></div>
             <div class="foot-info">
+                <p class="numeral">VI</p>
                 <div class="title">戰神建築資訊整合工作室</div>
                 <ul>
                     <li>
                         <div class="tit">信 箱 : </div>
-                        <div class="txt"><a href="mailto:service@bim.com.tw">service@bim.com.tw</a></div>
+                        <div class="txt"><a href="mailto:martin7654123@gmail.com">martin7654123@gmail.com</a></div>
                     </li>
                     <li>
                         <div class="tit">地 址 : </div>
@@ -1251,7 +1394,7 @@
             </div>
             <div class="copy">
                 <p>Copyright © 2023 | BIM Inc. | All Rights Reserved.</p>
-                <a class="webdesign" href="javascript:void(0);">design by webhia</a>
+                <span class="webdesign">design by webhia</span>
             </div>
         </div>
 
@@ -1264,8 +1407,11 @@
         $(document).on('ready', function() {
             // 
             $(".lazy").slick({
-                lazyLoad: 'ondemand', // ondemand progressive anticipated
-                infinite: true
+                arrows: false,
+                dots: false,
+                fade: true,
+                infinite: true,
+                autoplay: false
             });
             // 
             $(".regular").slick({
@@ -1278,21 +1424,26 @@
                 slidesToScroll: 3
             });
             // 
-            $('.slider-for').slick({
-                slidesToShow: 1,
-                slidesToScroll: 1,
-                arrows: false,
-                fade: true,
-                asNavFor: '.slider-nav',
-            });
-            $('.slider-nav').slick({
-                slidesToShow: 5,
-                slidesToScroll: 5,
-                dots: false,
-                infinite: false,
-                centerMode: false,
-                focusOnSelect: true,
-                asNavFor: '.slider-for',
+            $(".portfolio-item").each(function () {
+                var $for = $(this).find(".slider-for");
+                var $nav = $(this).find(".slider-nav");
+                if (!$for.length || !$nav.length) return;
+                $for.slick({
+                    slidesToShow: 1,
+                    slidesToScroll: 1,
+                    arrows: false,
+                    fade: true,
+                    adaptiveHeight: false,
+                    asNavFor: $nav
+                });
+                $nav.slick({
+                    slidesToShow: 5,
+                    slidesToScroll: 1,
+                    dots: false,
+                    infinite: false,
+                    focusOnSelect: true,
+                    asNavFor: $for
+                });
             });
             // 
         });
