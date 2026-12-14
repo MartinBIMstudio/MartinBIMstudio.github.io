@@ -157,3 +157,19 @@ Kurt Pollock 的介紹已改為正體中文，格式對齊陳冠貿（現職、�
 - 站根 `sitemap.xml`、`robots.txt`（指向該 sitemap）
 - favicon 沿用既有 `images/logo.png`
 
+### 多頁關鍵字（依台灣同業實際用詞）
+
+同業頁面與室內設計站常用的詞是：BIM建模、BIM顧問、機電整合、管線衝突、CSD／SEM、720°VR、VR環景、樣品屋。城市詞用工作室所在的台南，以及作品裡出現過的高雄、台中、台北，不另設分站。
+
+| 頁面 | 主要關鍵字 | 一併寫進標題或描述的詞 |
+| --- | --- | --- |
+| `/` | BIM整合 | BIM建模、機電整合、BIM顧問、管線衝突檢討、720度環景、台南、高雄、台中、台北 |
+| `/bim-modeling/` | BIM建模 | 建築、結構、機電模型、Revit 圖說可建、施工圖所需資訊 |
+| `/mep-coordination/` | 機電整合 | 機電BIM、管線衝突檢討、CSD／SEM |
+| `/bim-consulting/` | BIM顧問 | 執行計畫、技術導入、界面檢討 |
+| `/vr-720/` | 720度環景 | VR樣品屋、室內全景 |
+| `/projects/` | BIM作品 | 建模與機電實績 |
+| `/about/` | 關於我們 | 陳冠貿、Kurt Pollock、LEED AP BD+C |
+
+每頁獨立 title（主要詞在前、品牌在後）、約 70–80 字的描述、一個 H1、FAQ（含 FAQPage）、麵包屑、以及回到信箱與 LINE 的行動呼籲。內文沒有另造業主、金額或日期。Search Console 的 `google-site-verification` 只留在首頁，沒有刪。
+
