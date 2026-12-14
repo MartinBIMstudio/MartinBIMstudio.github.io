@@ -1575,3 +1575,29 @@ html.js .reveal.in {
     .banner::before,
     .banner::after { display: none; }
 }
+
+.section_guide,
+.home-faq {
+    width: min(920px, 92%);
+    margin: 0 auto;
+    padding: 24px 0 72px;
+}
+.section_guide h2,
+.home-faq h2 {
+    font-size: 28px;
+    letter-spacing: 0.1em;
+    margin: 0 0 14px;
+}
+.section_guide ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 18px;
+}
+.section_guide a,
+.home-faq a { color: var(--bronze); border-bottom: 1px solid rgba(196, 163, 106, 0.45); }
+.service-list .more { clear: both; margin: 12px 0 0; font-size: 14px; letter-spacing: 0.06em; }
+.service-list .more a { color: var(--bronze); border-bottom: 1px solid rgba(196, 163, 106, 0.45); }
+.vr-intro a { color: var(--bronze); border-bottom: 1px solid rgba(196, 163, 106, 0.45); }
+.home-faq details { border-top: 1px solid var(--line); padding: 12px 0; }
+.home-faq summary { cursor: pointer; color: var(--marble); }
+.home-faq p { color: var(--marble-dim); margin: 8px 0 0; }
