@@ -171,3 +171,24 @@
 .page-main ol.talk-steps { margin: 8px 0 0; padding-left: 1.4em; }
 .page-main ol.talk-steps li { padding: 4px 0; }
 .page-main ul.talk-meta { margin-top: 4px; }
+
+.post-meta { font-size: 14px; letter-spacing: 0.04em; margin: -6px 0 18px; }
+.page-main ol.talk-steps { margin: 8px 0 0; padding-left: 1.4em; }
+.page-main ol.talk-steps li { padding: 4px 0; }
+.page-main .post strong { color: var(--marble); font-weight: 600; }
+.dgm { margin: 20px 0 26px; }
+.dgm svg {
+    width: 100%;
+    height: auto;
+    display: block;
+    border: 1px solid var(--line);
+    background: rgba(196, 163, 106, 0.04);
+}
+.dgm figcaption { margin-top: 6px; font-size: 14px; color: var(--marble-dim); letter-spacing: 0.04em; }
+.post-cta-line { margin-top: 28px; }
+.post-list { margin-top: 12px; }
+.post-card { padding: 18px 0; border-top: 1px solid rgba(196, 163, 106, 0.22); }
+.post-card h2 { margin: 0 0 8px; font-size: 22px; }
+.post-card h2 a { border-bottom: 0; color: var(--marble); }
+.post-card h2 a:hover { color: var(--bronze); }
+.post-card p { margin: 0 0 6px; }

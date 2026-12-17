@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>機電 BIM 建模前的準備：清圖作業、材料設備確認與空間需求盤點｜戰神建築資訊整合工作室</title>
+    <meta name="description" content="機電 BIM 建模前要準備什麼？從確認專案性質、CAD 清圖作業與資料歸檔，到依工程標單確認管材、設備型錄、安裝工法、穿樑開孔原則與各區空間需求，說明建模前的準備工作。">
+    <link rel="canonical" href="https://martinbimstudio.github.io/articles/drawing-review-and-modeling-preparation/">
+    <link rel="alternate" hreflang="zh-Hant-TW" href="https://martinbimstudio.github.io/articles/drawing-review-and-modeling-preparation/">
+    <link rel="alternate" hreflang="x-default" href="https://martinbimstudio.github.io/articles/drawing-review-and-modeling-preparation/">
+    <link rel="icon" href="/images/logo.png" type="image/png">
+    <link rel="apple-touch-icon" href="/images/logo.png">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="zh_TW">
+    <meta property="og:site_name" content="戰神建築資訊整合工作室">
+    <meta property="og:title" content="機電 BIM 建模前的準備：清圖作業、材料設備確認與空間需求盤點｜戰神建築資訊整合工作室">
+    <meta property="og:description" content="機電 BIM 建模前要準備什麼？從確認專案性質、CAD 清圖作業與資料歸檔，到依工程標單確認管材、設備型錄、安裝工法、穿樑開孔原則與各區空間需求，說明建模前的準備工作。">
+    <meta property="og:url" content="https://martinbimstudio.github.io/articles/drawing-review-and-modeling-preparation/">
+    <meta property="og:image" content="https://martinbimstudio.github.io/images/banner.jpg">
+    <meta property="og:image:width" content="1920">
+    <meta property="og:image:height" content="1080">
+    <meta property="og:image:alt" content="戰神建築資訊整合工作室主視覺，幾何建築造型">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="機電 BIM 建模前的準備：清圖作業、材料設備確認與空間需求盤點｜戰神建築資訊整合工作室">
+    <meta name="twitter:description" content="機電 BIM 建模前要準備什麼？從確認專案性質、CAD 清圖作業與資料歸檔，到依工程標單確認管材、設備型錄、安裝工法、穿樑開孔原則與各區空間需求，說明建模前的準備工作。">
+    <meta name="twitter:image" content="https://martinbimstudio.github.io/images/banner.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&amp;family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=Noto+Serif+TC:wght@500;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style/style.css">
+    <link rel="stylesheet" href="/style/pages.css">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://martinbimstudio.github.io/#website",
+      "url": "https://martinbimstudio.github.io/",
+      "name": "戰神建築資訊整合工作室",
+      "inLanguage": "zh-Hant-TW",
+      "publisher": {
+        "@id": "https://martinbimstudio.github.io/#org"
+      }
+    },
+    {
+      "@type": [
+        "ProfessionalService",
+        "LocalBusiness"
+      ],
+      "@id": "https://martinbimstudio.github.io/#org",
+      "name": "戰神建築資訊整合工作室",
+      "alternateName": "Martin BIM Integration Studio",
+      "url": "https://martinbimstudio.github.io/",
+      "image": "https://martinbimstudio.github.io/images/banner.jpg",
+      "email": "martin7654123@gmail.com",
+      "telephone": "+886978079502",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "東區公園街125號",
+        "addressLocality": "嘉義市",
+        "addressCountry": "TW"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Taiwan"
+        },
+        {
+          "@type": "City",
+          "name": "嘉義市"
+        },
+        {
+          "@type": "City",
+          "name": "高雄市"
+        },
+        {
+          "@type": "City",
+          "name": "台中市"
+        },
+        {
+          "@type": "City",
+          "name": "台北市"
+        }
+      ],
+      "sameAs": [
+        "https://line.me/ti/p/0ZIgjH_8kC"
+      ],
+      "founder": {
+        "@id": "https://martinbimstudio.github.io/#martin"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://martinbimstudio.github.io/#martin",
+      "name": "陳冠貿",
+      "alternateName": "Martin Chen",
+      "jobTitle": "建築師／技術總監",
+      "worksFor": {
+        "@id": "https://martinbimstudio.github.io/#org"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://martinbimstudio.github.io/articles/drawing-review-and-modeling-preparation/#article",
+      "headline": "機電 BIM 建模前的準備：清圖作業、材料設備確認與空間需求盤點",
+      "description": "機電 BIM 建模前要準備什麼？從確認專案性質、CAD 清圖作業與資料歸檔，到依工程標單確認管材、設備型錄、安裝工法、穿樑開孔原則與各區空間需求，說明建模前的準備工作。",
+      "inLanguage": "zh-Hant-TW",
+      "datePublished": "2026-12-17",
+      "dateModified": "2026-12-17",
+      "author": {
+        "@id": "https://martinbimstudio.github.io/#martin"
+      },
+      "publisher": {
+        "@id": "https://martinbimstudio.github.io/#org"
+      },
+      "image": "https://martinbimstudio.github.io/images/banner.jpg",
+      "keywords": "機電BIM, 清圖, BIM建模, 穿樑開孔, BIM 機電整合",
+      "mainEntityOfPage": {
+        "@id": "https://martinbimstudio.github.io/articles/drawing-review-and-modeling-preparation/#webpage"
+      },
+      "isPartOf": {
+        "@id": "https://martinbimstudio.github.io/articles/#webpage"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://martinbimstudio.github.io/articles/drawing-review-and-modeling-preparation/#webpage",
+      "url": "https://martinbimstudio.github.io/articles/drawing-review-and-modeling-preparation/",
+      "name": "機電 BIM 建模前的準備：清圖作業、材料設備確認與空間需求盤點｜戰神建築資訊整合工作室",
+      "description": "機電 BIM 建模前要準備什麼？從確認專案性質、CAD 清圖作業與資料歸檔，到依工程標單確認管材、設備型錄、安裝工法、穿樑開孔原則與各區空間需求，說明建模前的準備工作。",
+      "inLanguage": "zh-Hant-TW",
+      "isPartOf": {
+        "@id": "https://martinbimstudio.github.io/#website"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首頁",
+          "item": "https://martinbimstudio.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "專欄文章",
+          "item": "https://martinbimstudio.github.io/articles/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "機電 BIM 建模前的準備：清圖作業、材料設備確認與空間需求盤點",
+          "item": "https://martinbimstudio.github.io/articles/drawing-review-and-modeling-preparation/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+    
+</head>
+
+<body class="subpage">
+<div id="top" class="wrapper">
+<header class="header">
+    <div class="menu-btn" role="button" tabindex="0" aria-label="開啟選單"><i class="font-icon font-menu"></i></div>
+    <div class="menu-logo"><a href="/"><img src="/images/menu-logo.svg" alt="戰神建築資訊整合工作室" width="283" height="283"></a></div>
+    <div class="nav">
+        <div class="close"><a class="close-btn" href="#top" aria-label="關閉選單"><i class="font-icon font-close"></i></a></div>
+        <ul class="menu">
+            <li><a class="menu-item" href="/"><span>首頁</span></a></li><li><a class="menu-item" href="/bim-modeling/"><span>BIM建模</span></a></li><li><a class="menu-item" href="/mep-coordination/"><span>機電整合</span></a></li><li><a class="menu-item" href="/bim-consulting/"><span>BIM顧問</span></a></li><li><a class="menu-item" href="/vr-720/"><span>720度環景</span></a></li><li><a class="menu-item" href="/projects/"><span>作品實績</span></a></li><li><a class="menu-item" href="/about/"><span>關於我們</span></a></li><li><a class="menu-item" href="/talks/"><span>講座分享</span></a></li><li><a class="menu-item" href="/articles/" aria-current="page"><span>專欄文章</span></a></li><li><a class="menu-item" href="/#footer"><span>聯絡資訊</span></a></li>
+        </ul>
+    </div>
+</header>
+<main class="page-main"><nav class="crumbs" aria-label="麵包屑"><a href="/">首頁</a>／<a href="/articles/">專欄文章</a>／<span aria-current="page">機電 BIM 建模前的準備：清圖作業、材料設備確認與空間需求盤點</span></nav>
+
+<article class="post">
+<h1>機電 BIM 建模前的準備：清圖作業、材料設備確認與空間需求盤點</h1>
+<p class="post-meta">作者：陳冠貿｜戰神建築資訊整合工作室</p>
+<p>機電 BIM 模型的品質，很大一部分在建模之前就決定了。底圖沒有整理乾淨、管材規格沒有確認、空間需求沒有先問清楚，模型建得再快，後面檢討時還是要重做。這篇文章整理機電 BIM 建模前的兩大準備工作：專案與圖面整理，以及建模準備。</p>
+
+<h2>一、專案與圖面整理</h2>
+<h3>確認專案性質</h3>
+<p>專案執行前，要先確認合約的執行內容。業界的機電模型大致可以分成三類：</p>
+<ul class="fit">
+<li><strong>施工圖或設計圖抄圖建模</strong>：依照既有圖說建立模型。</li>
+<li><strong>各專案模型系統整合</strong>：把不同系統或不同單位的模型整合在一起。</li>
+<li><strong>BIM 工程規劃及整合</strong>：從規劃階段就介入，包含整合檢討與方案提出。</li>
+</ul>
+<p>不同類型需要的投入和交付成果不同，先確認清楚，才能正確安排後續工作。</p>
+<h3>清圖作業</h3>
+<p>清圖前要先取得專案發包圖說，並檢查圖資是否遺漏。接著在 CAD 軟體中進行清圖：</p>
+<ol class="talk-steps">
+<li><strong>建立基準點</strong>：找出模型專案的基準點，例如以柱心作為基準。</li>
+<li><strong>清除建築底圖</strong>：關閉或清除不需要的建築底圖圖層，只保留機電需要的資訊。</li>
+<li><strong>抓取基準點建立圖塊</strong>：以基準點為插入點，把整理好的圖面做成圖塊。</li>
+<li><strong>開啟新檔並貼上圖塊</strong>：在新檔案中以原點插入圖塊，讓各系統圖面都對齊同一個基準點。</li>
+</ol>
+<p>清圖的目的，是讓空調、給排水、消防、電力等各系統的底圖都能精準套疊，後續建模與整合時不會因為基準不同而錯位。</p>
+<h3>資料歸檔</h3>
+<p>各系統清圖完成後，歸檔到各專案資料夾，並建立清圖相關的資料夾。原始發包圖保留不動，設計變更的圖面則押上日期，方便日後討論與版次更新時查找。</p>
+
+<h2>二、建模準備</h2>
+<h3>系統材料確認與設備型錄蒐集</h3>
+<p>建模前要確認各系統的採購與規格資訊，常見的系統包括：</p>
+<ul class="fit">
+<li>電氣、弱電工程：線槽架、電管。</li>
+<li>消防工程：消防管、採水與撒水系統管路、泡沫管、電管。</li>
+<li>給水工程：冷水、熱水、揚水與中水系統，以及由外引入的給水管。</li>
+<li>排水工程：廢水、污水、透氣、雨水、壓力管。</li>
+<li>空調工程：冷卻水與冰水管路、冷媒管、冷凝排水管、各式風管等。</li>
+<li>其他系統：瓦斯、製程管路與特殊排氣等。</li>
+</ul>
+<p>管材方面，管路可能採用鍍鋅鋼管、塑膠管、鑄鐵管、不鏽鋼管或銅管等材質；電管有 EMT、RSG、匯流排與線槽等；風管則有方形、圓形與可撓式。不同管材有不同的配件與接合方式，例如消防管可能採用焊接或機械接頭。設備與器具也依專案而異，需要熟讀圖面才能掌握。</p>
+<p>這些資訊最好由業主以條列式清單或空白工程標單提供。空白標單通常可以看出盤體資訊、預埋管材，以及給水、雨水、污廢水各系統使用的管材。即使是有經驗的工程師，也不應自行判斷不確定的規格；標單中發現疑點，或核對發包圖後發現問題，都應立即提出確認，避免重工。</p>
+<p>準備階段常見的變數包括：設備型錄尚未完成送審而無法提供、設計變更導致管材調整或設備需求異動、管路銜接方式改變等。這些情況都要與負責的工程師討論，並正確記錄留存。</p>
+<h3>安裝工法與穿樑原則</h3>
+<p>機電施工工法可以從發包圖中的施工大樣圖得知。如果沒有大樣圖，就由工程師依經驗提出做法並與業主協調；兩者都沒有時，則透過會議討論或提出釋疑。</p>
+<p>穿樑開孔與結構行為的資訊，則從發包圖中的穿樑開孔原則取得；圖面沒有相關資訊時，需要與業主協調開會確認。穿樑開孔原則雖然各案相差不遠，但圖審時會特別重視，因此應由建築師針對專案提出。另外，結構形式也會影響設備能否安裝定位，例如格子樑的間距是否容得下大型設備，建模前都要先查清楚。</p>
+<h3>空間需求確認：事先發現、提前預防</h3>
+<p>規劃管路前，必須先讀過設計平面圖，大致掌握管路走向以及各區域的用途與需求。常見需要事先確認的空間需求包括：</p>
+<ul class="fit">
+<li>管道間：新增設備或系統異動時，管線是否有管道間可用。</li>
+<li>機房區：設備是否缺漏、機房高度是否足夠、設計路徑是否合理。</li>
+<li>生產區與倉儲區：天花板高度要求，是否有天車等設備需求。</li>
+<li>引進管與納管：基地地形高低差是否影響納管位置。</li>
+<li>特殊造型空間：某些造型下方不適合讓管路通過。</li>
+<li>樓層淨高：排水管等大型管線是否會影響整層淨高。</li>
+</ul>
+<p>這些需求往往要經過多次討論、提出多個方案才能議定，事先盤點才能避免缺漏。</p>
+
+<h2>準備工作做好，後面的整合才會順利</h2>
+<p>戰神建築資訊整合工作室在機電 BIM 建模前，會先完成圖面整理、規格確認與需求盤點，並把疑問整理成清單與業主和設計單位確認。模型建立的細節可參考<a href="/bim-modeling/">BIM建模</a>，整合檢討的服務內容可參考<a href="/mep-coordination/">機電整合</a>。</p>
+<p class="post-cta-line">想了解你的案子適合從哪個階段開始？歡迎<a href="#footer">與我們聯絡</a>，告訴我們目前的圖說與進度，我們會協助評估整合範圍。</p>
+<p class="related">延伸閱讀：<a href="/articles/">專欄文章列表</a><a href="/articles/mep-bim-integration-workflow/">機電 BIM 整合是什麼</a><a href="/articles/mep-bim-model-building/">機電 BIM 模型建置重點</a><a href="/articles/mep-drawing-review-clash-detection/">管線衝突檢討在看什麼</a><a href="/articles/csd-drawings-openings-plant-room/">CSD 整合圖、穿樑開孔與機房規劃</a></p>
+</article>
+
+<aside class="cta">
+    <h2>聯絡取得報價</h2>
+    <p>來信 <a href="mailto:martin7654123@gmail.com">martin7654123@gmail.com</a>，或從 LINE 加入好友。電話 <a href="tel:0978079502">0978079502</a>，週一至週五 09:00～18:00（中午 12:00–13:30 休息）。地址在嘉義市東區公園街125號。</p>
+    <div class="cta-actions">
+        <a href="mailto:martin7654123@gmail.com?subject=%E5%8F%96%E5%BE%97%E5%A0%B1%E5%83%B9">來信取得報價</a>
+        <a href="https://line.me/ti/p/0ZIgjH_8kC" target="_blank" rel="noopener noreferrer">加入 LINE</a>
+    </div>
+</aside>
+
+
+
+</main>
+<div class="rightfloat">
+    <ul>
+        <li><a class="line-btn" href="https://line.me/ti/p/0ZIgjH_8kC" target="_blank" rel="noopener noreferrer"><i class="font-icon icon-line"></i><b>加入好友</b></a></li>
+        <li><a class="call-btn" href="tel:0978079502"><i class="font-icon icon-call"></i><b>來電諮詢</b></a></li>
+        <li><a class="quotation-btn" href="mailto:martin7654123@gmail.com?subject=%E5%8F%96%E5%BE%97%E5%A0%B1%E5%83%B9"><i class="font-icon icon-quotation"></i><b>取得報價</b></a></li>
+        <li class="gotop"><a class="gotop-btn" href="#top"><i class="font-icon icon-gotop"></i></a></li>
+    </ul>
+</div>
+<div id="footer" class="footer">
+    <div class="foot-logo"><img src="/images/foot-logo.png" alt="戰神建築資訊整合工作室" width="135" height="154" loading="lazy"></div>
+    <div class="foot-info">
+        <p class="numeral">聯絡</p>
+        <div class="title">戰神建築資訊整合工作室</div>
+        <ul>
+            <li><div class="tit">信箱：</div><div class="txt"><a href="mailto:martin7654123@gmail.com">martin7654123@gmail.com</a></div></li>
+            <li><div class="tit">地址：</div><div class="txt">嘉義市東區公園街125號</div></li>
+            <li><div class="tit">電話：</div><div class="txt"><a href="tel:0978079502">0978079502</a></div></li>
+            <li><div class="tit">時間：</div><div class="txt">週一至週五 09:00～18:00（12:00–13:30 休息）</div></li>
+        </ul>
+    </div>
+    <div class="copy"><p>Copyright © 2023 | BIM Inc. | All Rights Reserved.</p></div>
+</div>
+</div>
+<script src="/script/site.js" defer></script>
+</body>
+</html>

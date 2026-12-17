@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>管線衝突檢討在看什麼？機電工程圖整合檢討的重點與常見問題類型｜戰神建築資訊整合工作室</title>
+    <meta name="description" content="管線衝突檢討不只是找管線相撞。說明 BIM 機電整合檢討的目的與範圍，包括管路與結構衝突、設備尺寸與樑深、樓層淨高、進排氣短循環、圖說誤植與缺漏、維運與搬運動線等問題類型。">
+    <link rel="canonical" href="https://martinbimstudio.github.io/articles/mep-drawing-review-clash-detection/">
+    <link rel="alternate" hreflang="zh-Hant-TW" href="https://martinbimstudio.github.io/articles/mep-drawing-review-clash-detection/">
+    <link rel="alternate" hreflang="x-default" href="https://martinbimstudio.github.io/articles/mep-drawing-review-clash-detection/">
+    <link rel="icon" href="/images/logo.png" type="image/png">
+    <link rel="apple-touch-icon" href="/images/logo.png">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="zh_TW">
+    <meta property="og:site_name" content="戰神建築資訊整合工作室">
+    <meta property="og:title" content="管線衝突檢討在看什麼？機電工程圖整合檢討的重點與常見問題類型｜戰神建築資訊整合工作室">
+    <meta property="og:description" content="管線衝突檢討不只是找管線相撞。說明 BIM 機電整合檢討的目的與範圍，包括管路與結構衝突、設備尺寸與樑深、樓層淨高、進排氣短循環、圖說誤植與缺漏、維運與搬運動線等問題類型。">
+    <meta property="og:url" content="https://martinbimstudio.github.io/articles/mep-drawing-review-clash-detection/">
+    <meta property="og:image" content="https://martinbimstudio.github.io/images/banner.jpg">
+    <meta property="og:image:width" content="1920">
+    <meta property="og:image:height" content="1080">
+    <meta property="og:image:alt" content="戰神建築資訊整合工作室主視覺，幾何建築造型">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="管線衝突檢討在看什麼？機電工程圖整合檢討的重點與常見問題類型｜戰神建築資訊整合工作室">
+    <meta name="twitter:description" content="管線衝突檢討不只是找管線相撞。說明 BIM 機電整合檢討的目的與範圍，包括管路與結構衝突、設備尺寸與樑深、樓層淨高、進排氣短循環、圖說誤植與缺漏、維運與搬運動線等問題類型。">
+    <meta name="twitter:image" content="https://martinbimstudio.github.io/images/banner.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&amp;family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=Noto+Serif+TC:wght@500;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style/style.css">
+    <link rel="stylesheet" href="/style/pages.css">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://martinbimstudio.github.io/#website",
+      "url": "https://martinbimstudio.github.io/",
+      "name": "戰神建築資訊整合工作室",
+      "inLanguage": "zh-Hant-TW",
+      "publisher": {
+        "@id": "https://martinbimstudio.github.io/#org"
+      }
+    },
+    {
+      "@type": [
+        "ProfessionalService",
+        "LocalBusiness"
+      ],
+      "@id": "https://martinbimstudio.github.io/#org",
+      "name": "戰神建築資訊整合工作室",
+      "alternateName": "Martin BIM Integration Studio",
+      "url": "https://martinbimstudio.github.io/",
+      "image": "https://martinbimstudio.github.io/images/banner.jpg",
+      "email": "martin7654123@gmail.com",
+      "telephone": "+886978079502",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "東區公園街125號",
+        "addressLocality": "嘉義市",
+        "addressCountry": "TW"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Taiwan"
+        },
+        {
+          "@type": "City",
+          "name": "嘉義市"
+        },
+        {
+          "@type": "City",
+          "name": "高雄市"
+        },
+        {
+          "@type": "City",
+          "name": "台中市"
+        },
+        {
+          "@type": "City",
+          "name": "台北市"
+        }
+      ],
+      "sameAs": [
+        "https://line.me/ti/p/0ZIgjH_8kC"
+      ],
+      "founder": {
+        "@id": "https://martinbimstudio.github.io/#martin"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://martinbimstudio.github.io/#martin",
+      "name": "陳冠貿",
+      "alternateName": "Martin Chen",
+      "jobTitle": "建築師／技術總監",
+      "worksFor": {
+        "@id": "https://martinbimstudio.github.io/#org"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://martinbimstudio.github.io/articles/mep-drawing-review-clash-detection/#article",
+      "headline": "管線衝突檢討在看什麼？機電工程圖整合檢討的重點與常見問題類型",
+      "description": "管線衝突檢討不只是找管線相撞。說明 BIM 機電整合檢討的目的與範圍，包括管路與結構衝突、設備尺寸與樑深、樓層淨高、進排氣短循環、圖說誤植與缺漏、維運與搬運動線等問題類型。",
+      "inLanguage": "zh-Hant-TW",
+      "datePublished": "2026-12-17",
+      "dateModified": "2026-12-17",
+      "author": {
+        "@id": "https://martinbimstudio.github.io/#martin"
+      },
+      "publisher": {
+        "@id": "https://martinbimstudio.github.io/#org"
+      },
+      "image": "https://martinbimstudio.github.io/images/banner.jpg",
+      "keywords": "管線衝突檢討, 機電BIM, BIM 機電整合, 淨高檢討, CSD 整合圖",
+      "mainEntityOfPage": {
+        "@id": "https://martinbimstudio.github.io/articles/mep-drawing-review-clash-detection/#webpage"
+      },
+      "isPartOf": {
+        "@id": "https://martinbimstudio.github.io/articles/#webpage"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://martinbimstudio.github.io/articles/mep-drawing-review-clash-detection/#webpage",
+      "url": "https://martinbimstudio.github.io/articles/mep-drawing-review-clash-detection/",
+      "name": "管線衝突檢討在看什麼？機電工程圖整合檢討的重點與常見問題類型｜戰神建築資訊整合工作室",
+      "description": "管線衝突檢討不只是找管線相撞。說明 BIM 機電整合檢討的目的與範圍，包括管路與結構衝突、設備尺寸與樑深、樓層淨高、進排氣短循環、圖說誤植與缺漏、維運與搬運動線等問題類型。",
+      "inLanguage": "zh-Hant-TW",
+      "isPartOf": {
+        "@id": "https://martinbimstudio.github.io/#website"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首頁",
+          "item": "https://martinbimstudio.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "專欄文章",
+          "item": "https://martinbimstudio.github.io/articles/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "管線衝突檢討在看什麼？機電工程圖整合檢討的重點與常見問題類型",
+          "item": "https://martinbimstudio.github.io/articles/mep-drawing-review-clash-detection/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+    
+</head>
+
+<body class="subpage">
+<div id="top" class="wrapper">
+<header class="header">
+    <div class="menu-btn" role="button" tabindex="0" aria-label="開啟選單"><i class="font-icon font-menu"></i></div>
+    <div class="menu-logo"><a href="/"><img src="/images/menu-logo.svg" alt="戰神建築資訊整合工作室" width="283" height="283"></a></div>
+    <div class="nav">
+        <div class="close"><a class="close-btn" href="#top" aria-label="關閉選單"><i class="font-icon font-close"></i></a></div>
+        <ul class="menu">
+            <li><a class="menu-item" href="/"><span>首頁</span></a></li><li><a class="menu-item" href="/bim-modeling/"><span>BIM建模</span></a></li><li><a class="menu-item" href="/mep-coordination/"><span>機電整合</span></a></li><li><a class="menu-item" href="/bim-consulting/"><span>BIM顧問</span></a></li><li><a class="menu-item" href="/vr-720/"><span>720度環景</span></a></li><li><a class="menu-item" href="/projects/"><span>作品實績</span></a></li><li><a class="menu-item" href="/about/"><span>關於我們</span></a></li><li><a class="menu-item" href="/talks/"><span>講座分享</span></a></li><li><a class="menu-item" href="/articles/" aria-current="page"><span>專欄文章</span></a></li><li><a class="menu-item" href="/#footer"><span>聯絡資訊</span></a></li>
+        </ul>
+    </div>
+</header>
+<main class="page-main"><nav class="crumbs" aria-label="麵包屑"><a href="/">首頁</a>／<a href="/articles/">專欄文章</a>／<span aria-current="page">管線衝突檢討在看什麼？機電工程圖整合檢討的重點與常見問題類型</span></nav>
+
+<article class="post">
+<h1>管線衝突檢討在看什麼？機電工程圖整合檢討的重點與常見問題類型</h1>
+<p class="post-meta">作者：陳冠貿｜戰神建築資訊整合工作室</p>
+<p>很多人以為管線衝突檢討，就是用軟體跑一次碰撞檢查，找出兩支管子有沒有撞在一起。實際上，機電工程圖的整合檢討範圍更廣：管線和結構的關係、設備能不能放得下、樓層淨高夠不夠、系統之間會不會互相影響、圖說有沒有誤植或缺漏，甚至設備日後怎麼搬進機房、怎麼維修，都是檢討的內容。</p>
+
+<h2>整合檢討的目的</h2>
+<p>工程整合的目的，是事先發現問題、提前預防。檢討範圍包括穿樑處的開孔、管道間、機房、各類引進管與納管位置，以及管線轉折收頭的樓層容易出問題的區域。把等衝突都處理完，再把結果彙整成 CSD 整合圖，提交審查。透過 BIM 整合，能在動工之前就把問題找出來，並提出對應的處理方式，避免到了現場才修改。</p>
+
+<h2>常見的問題類型</h2>
+<figure class="dgm">
+<svg viewBox="0 0 920 300" role="img" aria-labelledby="dgm-h-t" xmlns="http://www.w3.org/2000/svg">
+<title id="dgm-h-t">剖面示意：風管、排水管與電纜架在樑下共用同一段高度，整合後調整排列以保留樓層淨高</title>
+<g font-family="'Noto Serif TC', serif" font-size="15" fill="#e8e0d2">
+<text x="220" y="26" text-anchor="middle" fill="#b9ae9c">整合前：管線各自配置，互相卡住</text>
+<text x="700" y="26" text-anchor="middle" fill="#b9ae9c">整合後：依系統分層排列，保留淨高</text>
+<!-- left -->
+<rect x="40" y="44" width="360" height="14" fill="#6f6558"/>
+<rect x="40" y="58" width="34" height="70" fill="#6f6558"/><rect x="366" y="58" width="34" height="70" fill="#6f6558"/>
+<rect x="40" y="250" width="360" height="12" fill="#6f6558"/>
+<rect x="120" y="120" width="150" height="46" fill="none" stroke="#c4a36a" stroke-width="2"/><text x="195" y="148" text-anchor="middle" font-size="13">風管</text>
+<circle cx="250" cy="150" r="24" fill="none" stroke="#d98b6a" stroke-width="2"/><text x="300" y="190" font-size="13" fill="#d98b6a">排水管</text>
+<rect x="90" y="150" width="70" height="16" fill="none" stroke="#8fb3c9" stroke-width="2"/><text x="70" y="190" font-size="13" fill="#8fb3c9">電纜架</text>
+<line x1="330" y1="128" x2="330" y2="250" stroke="#b9ae9c" stroke-dasharray="4 4"/><text x="336" y="215" font-size="12" fill="#b9ae9c">淨高不足</text>
+<circle cx="250" cy="146" r="12" fill="none" stroke="#d98b6a" stroke-width="1.5" stroke-dasharray="3 3"/>
+<!-- right -->
+<rect x="520" y="44" width="360" height="14" fill="#6f6558"/>
+<rect x="520" y="58" width="34" height="70" fill="#6f6558"/><rect x="846" y="58" width="34" height="70" fill="#6f6558"/>
+<rect x="520" y="250" width="360" height="12" fill="#6f6558"/>
+<rect x="566" y="66" width="64" height="14" fill="none" stroke="#8fb3c9" stroke-width="2"/><text x="566" y="98" font-size="13" fill="#8fb3c9">電纜架</text>
+<rect x="650" y="64" width="130" height="40" fill="none" stroke="#c4a36a" stroke-width="2"/><text x="715" y="89" text-anchor="middle" font-size="13">風管</text>
+<circle cx="812" cy="80" r="14" fill="none" stroke="#d98b6a" stroke-width="2"/><text x="790" y="116" font-size="13" fill="#d98b6a">排水管</text>
+<line x1="520" y1="128" x2="880" y2="128" stroke="#c4a36a" stroke-dasharray="5 4"/><text x="700" y="146" text-anchor="middle" font-size="12" fill="#c4a36a">天花板位置</text>
+<line x1="830" y1="128" x2="830" y2="250" stroke="#b9ae9c" stroke-dasharray="4 4"/><text x="760" y="215" font-size="12" fill="#b9ae9c">保留淨高</text>
+</g>
+</svg>
+<figcaption>示意圖：同一段天花板空間裡，管線排列方式決定了最後能留下多少淨高。</figcaption>
+</figure>
+<h3>管路與結構衝突</h3>
+<p>排水或雨水管群可能需要穿越地樑，但如果地樑不允許開設所需尺寸的孔洞，原設計路徑就無法施工。這時要重新檢討路徑，例如避開不能開孔的結構、改由其他位置向上接入管道間，或在戶外另外安排管排位置並做好遮蔽。另外，管路也可能經過後續分期施工的開挖區，需要提前修正路徑。</p>
+<h3>設備尺寸與安裝空間</h3>
+<p>吊掛式空調箱通常希望設置在樑深空間內，以爭取樓層淨高。但如果設備長度大於樑的間距，就無法藏入樑深，會影響淨高。這類問題需要協助業主提出釋疑，請相關技師回覆，再配合設計變更檢討設備尺寸與風管、水管配置。機房設備也可能出現實際尺寸比圖面大、放不進去，或缺少油槽、消音設備等配套設備的情況，需要依實際設備資料重新配置。</p>
+<h3>樓層淨高</h3>
+<p>大型排水管若配置在淨高本來就有限的樓層，會壓縮整層的使用高度。檢討時可以評估把管路移到淨高較充裕的樓層，再與技師協調確認。</p>
+<h3>系統之間的相互影響</h3>
+<p>有些問題不是物理上的碰撞，而是系統運作上的干擾。例如排煙風管的排放位置靠近發電機房的進氣口，未來可能產生短循環。這時要調整排放位置或增設外牆開口，並整理成疑義與替代方案，交由建築師判斷。空調外氣百葉若誤植在消防排煙窗的位置，也需要重新檢討外氣開口，並協調外牆開孔。</p>
+<h3>引進管與基地條件</h3>
+<p>電信、電力等引進管會受到基地地形高低差影響。原設計的引進路徑如果經過不利的位置，可能產生防水疑慮，需要修正路徑並確認施工詳圖。</p>
+<h3>圖說缺漏</h3>
+<p>整合時也常發現設計圖沒有交代的地方，例如車道截水溝沒有設置排水系統。這類缺漏要補上管線規劃，並確認與既有排水主幹管的銜接。</p>
+<h3>設備位置與維運</h3>
+<p>設備位置除了要能安裝，也要考慮日後維護。例如設置在戶外容易鏽蝕的設備，可以改設於室內並預留檢修方式；屋頂管路如果路徑經過水池或與其他系統設備衝突，也要重新規劃路徑並配合設備選樣。</p>
+<h3>設備搬運動線</h3>
+<p>大型設備要能搬進機房。檢討時要確認設備加上搬運機具後的總高度，是否能通過門或樑下空間。如果原規劃的動線高度不足，可以評估改由其他開口進入，或建議增設門扇或捲門。</p>
+
+<h2>施工細節的提醒</h2>
+<p>除了大型衝突，整合檢討也會整理施工時容易忽略的細節，例如：</p>
+<ul class="fit">
+<li>防火區劃的隔間需要做到頂，隔間頂部附近不宜配管；若風管必須穿過，要事先告知承商準備補強料件。</li>
+<li>屋外污廢水管除了洩水坡度，也要保留施工誤差的裕度，避免後續定位問題。</li>
+<li>建築模型若尚未包含防水層與壓層，配管高程要預留這些厚度。</li>
+<li>雨水、污排水管進入截水溝時，管底與溝底之間要保留適當距離，避免末端淤積造成倒灌。</li>
+</ul>
+
+<h2>檢討之後：提出方案並協調確認</h2>
+<p>整合檢討的價值，不只在於找出問題，更在於提出可行的修正方案，並透過工程會議、釋疑或與建築師、技師協調來確認。每一項修正都會反映到模型與整合圖上，讓施工前的資訊一致。</p>
+<p>戰神建築資訊整合工作室提供管線衝突檢討與機電整合服務，協助業主、設計單位與承包商在施工前解決問題。服務內容請見<a href="/mep-coordination/">機電整合</a>；若尚未建立模型，可先參考<a href="/bim-modeling/">BIM建模</a>。</p>
+<p class="post-cta-line">想了解你的案子適合從哪個階段開始？歡迎<a href="#footer">與我們聯絡</a>，告訴我們目前的圖說與進度，我們會協助評估整合範圍。</p>
+<p class="related">延伸閱讀：<a href="/articles/">專欄文章列表</a><a href="/articles/mep-bim-integration-workflow/">機電 BIM 整合是什麼</a><a href="/articles/drawing-review-and-modeling-preparation/">機電 BIM 建模前的準備</a><a href="/articles/mep-bim-model-building/">機電 BIM 模型建置重點</a><a href="/articles/csd-drawings-openings-plant-room/">CSD 整合圖、穿樑開孔與機房規劃</a></p>
+</article>
+
+<aside class="cta">
+    <h2>聯絡取得報價</h2>
+    <p>來信 <a href="mailto:martin7654123@gmail.com">martin7654123@gmail.com</a>，或從 LINE 加入好友。電話 <a href="tel:0978079502">0978079502</a>，週一至週五 09:00～18:00（中午 12:00–13:30 休息）。地址在嘉義市東區公園街125號。</p>
+    <div class="cta-actions">
+        <a href="mailto:martin7654123@gmail.com?subject=%E5%8F%96%E5%BE%97%E5%A0%B1%E5%83%B9">來信取得報價</a>
+        <a href="https://line.me/ti/p/0ZIgjH_8kC" target="_blank" rel="noopener noreferrer">加入 LINE</a>
+    </div>
+</aside>
+
+
+
+</main>
+<div class="rightfloat">
+    <ul>
+        <li><a class="line-btn" href="https://line.me/ti/p/0ZIgjH_8kC" target="_blank" rel="noopener noreferrer"><i class="font-icon icon-line"></i><b>加入好友</b></a></li>
+        <li><a class="call-btn" href="tel:0978079502"><i class="font-icon icon-call"></i><b>來電諮詢</b></a></li>
+        <li><a class="quotation-btn" href="mailto:martin7654123@gmail.com?subject=%E5%8F%96%E5%BE%97%E5%A0%B1%E5%83%B9"><i class="font-icon icon-quotation"></i><b>取得報價</b></a></li>
+        <li class="gotop"><a class="gotop-btn" href="#top"><i class="font-icon icon-gotop"></i></a></li>
+    </ul>
+</div>
+<div id="footer" class="footer">
+    <div class="foot-logo"><img src="/images/foot-logo.png" alt="戰神建築資訊整合工作室" width="135" height="154" loading="lazy"></div>
+    <div class="foot-info">
+        <p class="numeral">聯絡</p>
+        <div class="title">戰神建築資訊整合工作室</div>
+        <ul>
+            <li><div class="tit">信箱：</div><div class="txt"><a href="mailto:martin7654123@gmail.com">martin7654123@gmail.com</a></div></li>
+            <li><div class="tit">地址：</div><div class="txt">嘉義市東區公園街125號</div></li>
+            <li><div class="tit">電話：</div><div class="txt"><a href="tel:0978079502">0978079502</a></div></li>
+            <li><div class="tit">時間：</div><div class="txt">週一至週五 09:00～18:00（12:00–13:30 休息）</div></li>
+        </ul>
+    </div>
+    <div class="copy"><p>Copyright © 2023 | BIM Inc. | All Rights Reserved.</p></div>
+</div>
+</div>
+<script src="/script/site.js" defer></script>
+</body>
+</html>

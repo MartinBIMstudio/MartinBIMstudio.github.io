@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>機電 BIM 整合是什麼？從圖面整理到 CSD 整合圖的完整流程｜戰神建築資訊整合工作室</title>
+    <meta name="description" content="機電 BIM 整合怎麼進行？說明專案與圖面整理、建模準備、機電模型建置、工程圖檢討到 CSD 整合圖送審的流程，以及對業主、設計與承包商的價值。">
+    <link rel="canonical" href="https://martinbimstudio.github.io/articles/mep-bim-integration-workflow/">
+    <link rel="alternate" hreflang="zh-Hant-TW" href="https://martinbimstudio.github.io/articles/mep-bim-integration-workflow/">
+    <link rel="alternate" hreflang="x-default" href="https://martinbimstudio.github.io/articles/mep-bim-integration-workflow/">
+    <link rel="icon" href="/images/logo.png" type="image/png">
+    <link rel="apple-touch-icon" href="/images/logo.png">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="zh_TW">
+    <meta property="og:site_name" content="戰神建築資訊整合工作室">
+    <meta property="og:title" content="機電 BIM 整合是什麼？從圖面整理到 CSD 整合圖的完整流程｜戰神建築資訊整合工作室">
+    <meta property="og:description" content="機電 BIM 整合怎麼進行？說明專案與圖面整理、建模準備、機電模型建置、工程圖檢討到 CSD 整合圖送審的流程，以及對業主、設計與承包商的價值。">
+    <meta property="og:url" content="https://martinbimstudio.github.io/articles/mep-bim-integration-workflow/">
+    <meta property="og:image" content="https://martinbimstudio.github.io/images/banner.jpg">
+    <meta property="og:image:width" content="1920">
+    <meta property="og:image:height" content="1080">
+    <meta property="og:image:alt" content="戰神建築資訊整合工作室主視覺，幾何建築造型">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="機電 BIM 整合是什麼？從圖面整理到 CSD 整合圖的完整流程｜戰神建築資訊整合工作室">
+    <meta name="twitter:description" content="機電 BIM 整合怎麼進行？說明專案與圖面整理、建模準備、機電模型建置、工程圖檢討到 CSD 整合圖送審的流程，以及對業主、設計與承包商的價值。">
+    <meta name="twitter:image" content="https://martinbimstudio.github.io/images/banner.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&amp;family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=Noto+Serif+TC:wght@500;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style/style.css">
+    <link rel="stylesheet" href="/style/pages.css">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://martinbimstudio.github.io/#website",
+      "url": "https://martinbimstudio.github.io/",
+      "name": "戰神建築資訊整合工作室",
+      "inLanguage": "zh-Hant-TW",
+      "publisher": {
+        "@id": "https://martinbimstudio.github.io/#org"
+      }
+    },
+    {
+      "@type": [
+        "ProfessionalService",
+        "LocalBusiness"
+      ],
+      "@id": "https://martinbimstudio.github.io/#org",
+      "name": "戰神建築資訊整合工作室",
+      "alternateName": "Martin BIM Integration Studio",
+      "url": "https://martinbimstudio.github.io/",
+      "image": "https://martinbimstudio.github.io/images/banner.jpg",
+      "email": "martin7654123@gmail.com",
+      "telephone": "+886978079502",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "東區公園街125號",
+        "addressLocality": "嘉義市",
+        "addressCountry": "TW"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Taiwan"
+        },
+        {
+          "@type": "City",
+          "name": "嘉義市"
+        },
+        {
+          "@type": "City",
+          "name": "高雄市"
+        },
+        {
+          "@type": "City",
+          "name": "台中市"
+        },
+        {
+          "@type": "City",
+          "name": "台北市"
+        }
+      ],
+      "sameAs": [
+        "https://line.me/ti/p/0ZIgjH_8kC"
+      ],
+      "founder": {
+        "@id": "https://martinbimstudio.github.io/#martin"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://martinbimstudio.github.io/#martin",
+      "name": "陳冠貿",
+      "alternateName": "Martin Chen",
+      "jobTitle": "建築師／技術總監",
+      "worksFor": {
+        "@id": "https://martinbimstudio.github.io/#org"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://martinbimstudio.github.io/articles/mep-bim-integration-workflow/#article",
+      "headline": "機電 BIM 整合是什麼？從圖面整理到 CSD 整合圖的完整流程",
+      "description": "機電 BIM 整合怎麼進行？說明專案與圖面整理、建模準備、機電模型建置、工程圖檢討到 CSD 整合圖送審的流程，以及對業主、設計與承包商的價值。",
+      "inLanguage": "zh-Hant-TW",
+      "datePublished": "2026-12-17",
+      "dateModified": "2026-12-17",
+      "author": {
+        "@id": "https://martinbimstudio.github.io/#martin"
+      },
+      "publisher": {
+        "@id": "https://martinbimstudio.github.io/#org"
+      },
+      "image": "https://martinbimstudio.github.io/images/banner.jpg",
+      "keywords": "機電BIM, BIM 機電整合, 管線衝突檢討, CSD 整合圖",
+      "mainEntityOfPage": {
+        "@id": "https://martinbimstudio.github.io/articles/mep-bim-integration-workflow/#webpage"
+      },
+      "isPartOf": {
+        "@id": "https://martinbimstudio.github.io/articles/#webpage"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://martinbimstudio.github.io/articles/mep-bim-integration-workflow/#webpage",
+      "url": "https://martinbimstudio.github.io/articles/mep-bim-integration-workflow/",
+      "name": "機電 BIM 整合是什麼？從圖面整理到 CSD 整合圖的完整流程｜戰神建築資訊整合工作室",
+      "description": "機電 BIM 整合怎麼進行？說明專案與圖面整理、建模準備、機電模型建置、工程圖檢討到 CSD 整合圖送審的流程，以及對業主、設計與承包商的價值。",
+      "inLanguage": "zh-Hant-TW",
+      "isPartOf": {
+        "@id": "https://martinbimstudio.github.io/#website"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首頁",
+          "item": "https://martinbimstudio.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "專欄文章",
+          "item": "https://martinbimstudio.github.io/articles/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "機電 BIM 整合是什麼？從圖面整理到 CSD 整合圖的完整流程",
+          "item": "https://martinbimstudio.github.io/articles/mep-bim-integration-workflow/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+    
+</head>
+
+<body class="subpage">
+<div id="top" class="wrapper">
+<header class="header">
+    <div class="menu-btn" role="button" tabindex="0" aria-label="開啟選單"><i class="font-icon font-menu"></i></div>
+    <div class="menu-logo"><a href="/"><img src="/images/menu-logo.svg" alt="戰神建築資訊整合工作室" width="283" height="283"></a></div>
+    <div class="nav">
+        <div class="close"><a class="close-btn" href="#top" aria-label="關閉選單"><i class="font-icon font-close"></i></a></div>
+        <ul class="menu">
+            <li><a class="menu-item" href="/"><span>首頁</span></a></li><li><a class="menu-item" href="/bim-modeling/"><span>BIM建模</span></a></li><li><a class="menu-item" href="/mep-coordination/"><span>機電整合</span></a></li><li><a class="menu-item" href="/bim-consulting/"><span>BIM顧問</span></a></li><li><a class="menu-item" href="/vr-720/"><span>720度環景</span></a></li><li><a class="menu-item" href="/projects/"><span>作品實績</span></a></li><li><a class="menu-item" href="/about/"><span>關於我們</span></a></li><li><a class="menu-item" href="/talks/"><span>講座分享</span></a></li><li><a class="menu-item" href="/articles/" aria-current="page"><span>專欄文章</span></a></li><li><a class="menu-item" href="/#footer"><span>聯絡資訊</span></a></li>
+        </ul>
+    </div>
+</header>
+<main class="page-main"><nav class="crumbs" aria-label="麵包屑"><a href="/">首頁</a>／<a href="/articles/">專欄文章</a>／<span aria-current="page">機電 BIM 整合是什麼？從圖面整理到 CSD 整合圖的完整流程</span></nav>
+
+<article class="post">
+<h1>機電 BIM 整合是什麼？從圖面整理到 CSD 整合圖的完整流程</h1>
+<p class="post-meta">作者：陳冠貿｜戰神建築資訊整合工作室</p>
+<p>一棟建築的天花板裡，同時要塞進空調風管、冰水管、給排水管、消防管、電纜架和弱電線槽，還要避開樑、柱和結構牆。只要各系統各畫各的圖，問題通常要到現場施工時才會被發現，結果就是拆掉重做、工期延誤，追加費用也跟著來。機電 BIM 整合就是在施工前，把這些系統放進同一個三維模型裡，先找出衝突、提出修正方案，再整理成各方都能看懂的整合圖。</p>
+<p>戰神建築資訊整合工作室提供完整的 BIM 機電整合服務，從前期的圖面整理到最後的整合圖送審，都可以依案子的階段與範圍承接。這篇文章先說明整個流程，後續文章再分別深入每一個階段。</p>
+
+<h2>為什麼需要 BIM 機電整合</h2>
+<h3>對業主與設計單位：提早看見問題</h3>
+<p>三維模型可以把設計理念和空間規劃直接呈現出來，讓業主更容易理解設計師的想法。很多在平面圖上看不出來的問題，例如機房高度不夠、管道間放不下管線，在模型裡一眼就能判斷。問題越早被發現，後面需要修改圖說或變更設計的次數就越少，省下的是時間和金錢。</p>
+<h3>對承包商：讓做法在施工前就一致</h3>
+<p>完整的 BIM 模型可以針對管道間、機房、引進管、納管和轉折收管等複雜區域，即時產出施工用的平面與剖面圖，必要時再加上 3D 完成圖。業主和承包商看的是同一份資訊，就不會像傳統的 2D 檢討那樣，雙方對上下關係的理解不一致，到了現場才發現要拆改，最後不是承包商追加費用，就是業主承擔不拆改的後果。</p>
+
+<h2>機電 BIM 整合的工作流程</h2>
+<figure class="dgm">
+<svg viewBox="0 0 920 150" role="img" aria-labelledby="dgm-flow-t" xmlns="http://www.w3.org/2000/svg">
+<title id="dgm-flow-t">機電 BIM 整合工作流程：專案與圖面整理、建模準備、模型建置、工程圖檢討、CSD 整合圖送審</title>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c4a36a"/></marker></defs>
+<g font-family="'Noto Serif TC', serif" font-size="17" text-anchor="middle" fill="#e8e0d2">
+<rect x="8" y="40" width="160" height="70" rx="4" fill="none" stroke="#c4a36a"/><text x="88" y="70">專案與圖面整理</text><text x="88" y="94" font-size="13" fill="#b9ae9c">確認性質・清圖・歸檔</text>
+<rect x="192" y="40" width="160" height="70" rx="4" fill="none" stroke="#c4a36a"/><text x="272" y="70">建模準備</text><text x="272" y="94" font-size="13" fill="#b9ae9c">材料・工法・空間需求</text>
+<rect x="376" y="40" width="160" height="70" rx="4" fill="none" stroke="#c4a36a"/><text x="456" y="70">模型建置</text><text x="456" y="94" font-size="13" fill="#b9ae9c">設備・管線・系統分類</text>
+<rect x="560" y="40" width="160" height="70" rx="4" fill="none" stroke="#c4a36a"/><text x="640" y="70">工程圖檢討</text><text x="640" y="94" font-size="13" fill="#b9ae9c">衝突・淨高・開孔</text>
+<rect x="744" y="40" width="168" height="70" rx="4" fill="rgba(196,163,106,0.14)" stroke="#c4a36a"/><text x="828" y="70">CSD 整合圖</text><text x="828" y="94" font-size="13" fill="#b9ae9c">整理衝突後送審</text>
+</g>
+<g stroke="#c4a36a" stroke-width="1.5"><line x1="168" y1="75" x2="188" y2="75" marker-end="url(#ar)"/><line x1="352" y1="75" x2="372" y2="75" marker-end="url(#ar)"/><line x1="536" y1="75" x2="556" y2="75" marker-end="url(#ar)"/><line x1="720" y1="75" x2="740" y2="75" marker-end="url(#ar)"/></g>
+</svg>
+<figcaption>機電 BIM 整合的五個階段，前一階段的資料品質會直接影響後面的檢討結果。</figcaption>
+</figure>
+<h3>一、專案與圖面整理</h3>
+<p>開始前先確認合約的執行內容，判斷這個案子的機電模型屬於哪一種類型：依施工圖或設計圖抄圖建模、各系統模型的整合，或是更完整的 BIM 工程規劃及整合。接著取得發包圖說，檢查圖資是否遺漏，並進行清圖作業，把建築底圖整理乾淨、統一基準點。清圖完成後依系統歸檔，設計變更也標上日期，方便日後討論與追蹤版本。</p>
+<h3>二、建模準備</h3>
+<p>建模前要先確認各系統的管材、管配件與設備規格，資料來源通常是業主提供的空白工程標單和設備型錄。同時要確認安裝工法與穿樑開孔原則，並事先讀過設計平面圖，掌握管路走向、各區域用途、天花板高度和特殊需求。這些資訊如果沒有先確認，模型建好後往往要大幅修改。</p>
+<h3>三、模型建置</h3>
+<p>以建築模型為基礎建立樓層，連結清圖後的 CAD 底圖，再依系統分類建置各樓層視圖。接著放置設備、繪製管線、線槽架與風管，鋪設燈具、探測器、風口等終端器具，並把設備與管路正確連接。最後製作視圖樣板，用篩選規則讓各系統以不同顏色顯示，方便閱讀與檢討。</p>
+<h3>四、工程圖檢討</h3>
+<p>模型完成後進入整合檢討，範圍涵蓋穿樑處的開孔、管道間、機房、各類引進管與納管位置，以及管線轉折收頭的樓層。檢討的精神是「事先發現、提前預防」：把管線與結構、設備與空間、不同系統之間的衝突找出來，提出修正方案，並透過會議或釋疑與業主、建築師和技師確認。</p>
+<h3>五、產出 CSD 整合圖</h3>
+<p>等衝突都處理完，再把結果彙整成 CSD 整合圖，提交審查。整合圖把各系統的管線位置、高程和相互關係整理在同一張圖上，作為施工前的共同依據。</p>
+
+<h2>機電 BIM 整合能帶來什麼</h2>
+<ul class="fit">
+<li>在施工前找出管線衝突、淨高不足、開孔不可行等問題，減少現場拆改。</li>
+<li>讓業主、設計單位與承包商以同一份模型溝通，降低理解落差。</li>
+<li>針對管道間、機房等複雜區域提供平面、剖面與 3D 視圖，方便施工。</li>
+<li>把檢討過程中的修正方案與確認紀錄留下來，成為後續施工與維運的依據。</li>
+</ul>
+
+<h2>我們可以為你做的事</h2>
+<p>不論你是業主、建築師、營造廠或機電承包商，都可以依需求委託其中一個階段或整個流程：圖面整理與清圖、機電 BIM 建模、管線衝突檢討、機房與管道間規劃，以及 CSD 整合圖的整理。服務內容可參考<a href="/mep-coordination/">機電整合</a>與<a href="/bim-modeling/">BIM建模</a>，若需要先規劃各階段的交付內容，也可以參考<a href="/bim-consulting/">BIM顧問</a>。</p>
+<p class="post-cta-line">想了解你的案子適合從哪個階段開始？歡迎<a href="#footer">與我們聯絡</a>，告訴我們目前的圖說與進度，我們會協助評估整合範圍。</p>
+<p class="related">延伸閱讀：<a href="/articles/">專欄文章列表</a><a href="/articles/drawing-review-and-modeling-preparation/">機電 BIM 建模前的準備</a><a href="/articles/mep-bim-model-building/">機電 BIM 模型建置重點</a><a href="/articles/mep-drawing-review-clash-detection/">管線衝突檢討在看什麼</a><a href="/articles/csd-drawings-openings-plant-room/">CSD 整合圖、穿樑開孔與機房規劃</a></p>
+</article>
+
+<aside class="cta">
+    <h2>聯絡取得報價</h2>
+    <p>來信 <a href="mailto:martin7654123@gmail.com">martin7654123@gmail.com</a>，或從 LINE 加入好友。電話 <a href="tel:0978079502">0978079502</a>，週一至週五 09:00～18:00（中午 12:00–13:30 休息）。地址在嘉義市東區公園街125號。</p>
+    <div class="cta-actions">
+        <a href="mailto:martin7654123@gmail.com?subject=%E5%8F%96%E5%BE%97%E5%A0%B1%E5%83%B9">來信取得報價</a>
+        <a href="https://line.me/ti/p/0ZIgjH_8kC" target="_blank" rel="noopener noreferrer">加入 LINE</a>
+    </div>
+</aside>
+
+
+
+</main>
+<div class="rightfloat">
+    <ul>
+        <li><a class="line-btn" href="https://line.me/ti/p/0ZIgjH_8kC" target="_blank" rel="noopener noreferrer"><i class="font-icon icon-line"></i><b>加入好友</b></a></li>
+        <li><a class="call-btn" href="tel:0978079502"><i class="font-icon icon-call"></i><b>來電諮詢</b></a></li>
+        <li><a class="quotation-btn" href="mailto:martin7654123@gmail.com?subject=%E5%8F%96%E5%BE%97%E5%A0%B1%E5%83%B9"><i class="font-icon icon-quotation"></i><b>取得報價</b></a></li>
+        <li class="gotop"><a class="gotop-btn" href="#top"><i class="font-icon icon-gotop"></i></a></li>
+    </ul>
+</div>
+<div id="footer" class="footer">
+    <div class="foot-logo"><img src="/images/foot-logo.png" alt="戰神建築資訊整合工作室" width="135" height="154" loading="lazy"></div>
+    <div class="foot-info">
+        <p class="numeral">聯絡</p>
+        <div class="title">戰神建築資訊整合工作室</div>
+        <ul>
+            <li><div class="tit">信箱：</div><div class="txt"><a href="mailto:martin7654123@gmail.com">martin7654123@gmail.com</a></div></li>
+            <li><div class="tit">地址：</div><div class="txt">嘉義市東區公園街125號</div></li>
+            <li><div class="tit">電話：</div><div class="txt"><a href="tel:0978079502">0978079502</a></div></li>
+            <li><div class="tit">時間：</div><div class="txt">週一至週五 09:00～18:00（12:00–13:30 休息）</div></li>
+        </ul>
+    </div>
+    <div class="copy"><p>Copyright © 2023 | BIM Inc. | All Rights Reserved.</p></div>
+</div>
+</div>
+<script src="/script/site.js" defer></script>
+</body>
+</html>
