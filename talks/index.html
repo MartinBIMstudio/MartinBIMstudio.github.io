@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI 講座分享｜建築與設計 AI 創新藍圖：BIM 數據整合與 AI 輔助成本管理｜戰神建築資訊整合工作室</title>
+    <meta name="description" content="陳冠貿於 2026 年 6 月 7 日在台北茹曦酒店「2026 建築與設計 AI 創新藍圖」分享營建 AI 應用：選 AI 工具的六個判斷、BIM 模型作為數位資產，以及用 Navisworks 與 MCP 讓工程標單與模型數量即時連動檢核的六步驟。">
+    <link rel="canonical" href="https://martinbimstudio.github.io/talks/">
+    <link rel="alternate" hreflang="zh-Hant-TW" href="https://martinbimstudio.github.io/talks/">
+    <link rel="alternate" hreflang="x-default" href="https://martinbimstudio.github.io/talks/">
+    <link rel="icon" href="/images/logo.png" type="image/png">
+    <link rel="apple-touch-icon" href="/images/logo.png">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="zh_TW">
+    <meta property="og:site_name" content="戰神建築資訊整合工作室">
+    <meta property="og:title" content="AI 講座分享｜建築與設計 AI 創新藍圖：BIM 數據整合與 AI 輔助成本管理｜戰神建築資訊整合工作室">
+    <meta property="og:description" content="陳冠貿於 2026 年 6 月 7 日在台北茹曦酒店「2026 建築與設計 AI 創新藍圖」分享營建 AI 應用：選 AI 工具的六個判斷、BIM 模型作為數位資產，以及用 Navisworks 與 MCP 讓工程標單與模型數量即時連動檢核的六步驟。">
+    <meta property="og:url" content="https://martinbimstudio.github.io/talks/">
+    <meta property="og:image" content="https://martinbimstudio.github.io/images/talks/talk-cover.webp">
+    <meta property="og:image:width" content="1400">
+    <meta property="og:image:height" content="787">
+    <meta property="og:image:alt" content="講座簡報封面：2026 建築與設計 AI 創新藍圖">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="AI 講座分享｜建築與設計 AI 創新藍圖：BIM 數據整合與 AI 輔助成本管理｜戰神建築資訊整合工作室">
+    <meta name="twitter:description" content="陳冠貿於 2026 年 6 月 7 日在台北茹曦酒店「2026 建築與設計 AI 創新藍圖」分享營建 AI 應用：選 AI 工具的六個判斷、BIM 模型作為數位資產，以及用 Navisworks 與 MCP 讓工程標單與模型數量即時連動檢核的六步驟。">
+    <meta name="twitter:image" content="https://martinbimstudio.github.io/images/talks/talk-cover.webp">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&amp;family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=Noto+Serif+TC:wght@500;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style/style.css">
+    <link rel="stylesheet" href="/style/pages.css">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://martinbimstudio.github.io/#website",
+      "url": "https://martinbimstudio.github.io/",
+      "name": "戰神建築資訊整合工作室",
+      "inLanguage": "zh-Hant-TW",
+      "publisher": {
+        "@id": "https://martinbimstudio.github.io/#org"
+      }
+    },
+    {
+      "@type": [
+        "ProfessionalService",
+        "LocalBusiness"
+      ],
+      "@id": "https://martinbimstudio.github.io/#org",
+      "name": "戰神建築資訊整合工作室",
+      "alternateName": "Martin BIM Integration Studio",
+      "url": "https://martinbimstudio.github.io/",
+      "image": "https://martinbimstudio.github.io/images/banner.jpg",
+      "email": "martin7654123@gmail.com",
+      "telephone": "+886978079502",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "東區公園街125號",
+        "addressLocality": "嘉義市",
+        "addressCountry": "TW"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Taiwan"
+        },
+        {
+          "@type": "City",
+          "name": "嘉義市"
+        },
+        {
+          "@type": "City",
+          "name": "高雄市"
+        },
+        {
+          "@type": "City",
+          "name": "台中市"
+        },
+        {
+          "@type": "City",
+          "name": "台北市"
+        }
+      ],
+      "sameAs": [
+        "https://line.me/ti/p/0ZIgjH_8kC"
+      ],
+      "founder": {
+        "@id": "https://martinbimstudio.github.io/#martin"
+      },
+      "employee": [
+        {
+          "@id": "https://martinbimstudio.github.io/#martin"
+        },
+        {
+          "@id": "https://martinbimstudio.github.io/#kurt"
+        }
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://martinbimstudio.github.io/#martin",
+      "name": "陳冠貿",
+      "alternateName": "Martin Chen",
+      "jobTitle": "建築師／技術總監",
+      "worksFor": {
+        "@id": "https://martinbimstudio.github.io/#org"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://martinbimstudio.github.io/#kurt",
+      "name": "Kurt Pollock",
+      "jobTitle": "資深合夥人／主持建築師",
+      "hasCredential": {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "LEED AP BD+C"
+      },
+      "worksFor": {
+        "@id": "https://martinbimstudio.github.io/#org"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://martinbimstudio.github.io/talks/#webpage",
+      "url": "https://martinbimstudio.github.io/talks/",
+      "name": "AI 講座分享｜建築與設計 AI 創新藍圖：BIM 數據整合與 AI 輔助成本管理｜戰神建築資訊整合工作室",
+      "description": "陳冠貿於 2026 年 6 月 7 日在台北茹曦酒店「2026 建築與設計 AI 創新藍圖」分享營建 AI 應用：選 AI 工具的六個判斷、BIM 模型作為數位資產，以及用 Navisworks 與 MCP 讓工程標單與模型數量即時連動檢核的六步驟。",
+      "inLanguage": "zh-Hant-TW",
+      "isPartOf": {
+        "@id": "https://martinbimstudio.github.io/#website"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://martinbimstudio.github.io/images/talks/talk-cover.webp",
+        "width": 1400,
+        "height": 787
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首頁",
+          "item": "https://martinbimstudio.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "講座分享",
+          "item": "https://martinbimstudio.github.io/talks/"
+        }
+      ]
+    },
+    {
+      "@type": "Event",
+      "name": "2026 建築與設計 AI 創新藍圖｜BIM 數據整合與 AI 輔助成本管理實務",
+      "description": "35 分鐘趨勢沙龍：從概念發想到工程協作的工作流程革命，介紹 BIM 數據整合與 AI 輔助成本管理的工作流程。",
+      "startDate": "2026-06-07T14:00:00+08:00",
+      "endDate": "2026-06-07T16:00:00+08:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "location": {
+        "@type": "Place",
+        "name": "茹曦酒店",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "台北市",
+          "addressCountry": "TW"
+        }
+      },
+      "performer": {
+        "@id": "https://martinbimstudio.github.io/#martin"
+      },
+      "image": "https://martinbimstudio.github.io/images/talks/talk-cover.webp",
+      "url": "https://martinbimstudio.github.io/talks/",
+      "inLanguage": "zh-Hant-TW"
+    }
+  ]
+}
+</script>
+    
+</head>
+
+<body class="subpage">
+<div id="top" class="wrapper">
+<header class="header">
+    <div class="menu-btn" role="button" tabindex="0" aria-label="開啟選單"><i class="font-icon font-menu"></i></div>
+    <div class="menu-logo"><a href="/"><img src="/images/menu-logo.svg" alt="戰神建築資訊整合工作室" width="283" height="283"></a></div>
+    <div class="nav">
+        <div class="close"><a class="close-btn" href="#top" aria-label="關閉選單"><i class="font-icon font-close"></i></a></div>
+        <ul class="menu">
+            <li><a class="menu-item" href="/"><span>首頁</span></a></li><li><a class="menu-item" href="/bim-modeling/"><span>BIM建模</span></a></li><li><a class="menu-item" href="/mep-coordination/"><span>機電整合</span></a></li><li><a class="menu-item" href="/bim-consulting/"><span>BIM顧問</span></a></li><li><a class="menu-item" href="/vr-720/"><span>720度環景</span></a></li><li><a class="menu-item" href="/projects/"><span>作品實績</span></a></li><li><a class="menu-item" href="/about/"><span>關於我們</span></a></li><li><a class="menu-item" href="/talks/" aria-current="page"><span>講座分享</span></a></li><li><a class="menu-item" href="/#footer"><span>聯絡資訊</span></a></li>
+        </ul>
+    </div>
+</header>
+<main class="page-main"><nav class="crumbs" aria-label="麵包屑"><a href="/">首頁</a>／<span aria-current="page">講座分享</span></nav>
+
+<h1>講座分享：建築與設計 AI 創新藍圖</h1>
+<figure class="talk-figure">
+<img src="/images/talks/talk-cover.webp" alt="講座簡報封面：2026 建築與設計 AI 創新藍圖，從概念發想到工程協作的工作流程革命" width="1400" height="787">
+<figcaption>「2026 建築與設計 AI 創新藍圖」簡報封面</figcaption>
+</figure>
+<p>2026 年 6 月 7 日，陳冠貿在台北茹曦酒店的「2026 建築與設計 AI 創新藍圖」活動中，以「35 分鐘趨勢沙龍」的形式分享〈BIM 數據整合與 AI 輔助成本管理實務〉。這場分享不把 AI 當成單一工具來展示，而是談 AI 如何從概念發想，一路進入工程協作、模型資料與標單檢核，最後影響營建團隊做決策的方式。</p>
+<ul class="fit talk-meta">
+<li>主題：建築與設計 AI 創新藍圖｜BIM 數據整合與 AI 輔助成本管理實務</li>
+<li>時間：2026 年 6 月 7 日 14:00–16:00</li>
+<li>地點：台北｜茹曦酒店</li>
+<li>形式：35 分鐘趨勢沙龍</li>
+<li>講者：陳冠貿｜BIM Manager／建築師／AI × 工程資料整合</li>
+</ul>
+
+<h2>核心理念：AI 與 BIM 是工具，流程才是競爭力</h2>
+<p>分享想給聽眾的不是更多 AI 工具清單。工具每天都在變，真正重要的是判斷力：什麼任務適合交給 AI、什麼資料需要先整理、什麼結果必須被驗證，以及 AI 應該放在工作流程的哪一個節點。</p>
+<p>AI 的價值不是產生更多版本，而是改善決策品質。如果流程仍靠人工找資料、人工比對、人工修正，AI 只會讓混亂跑得更快。講座也點出營建產業（AEC）常見的痛點：提案版本爆炸、需求反覆修改、圖面、模型與標單不同步、數量追不上變更、跨專業協調成本高，以及成果交付後難以再被利用。這些問題不只出現在科技廠房，也存在於住宅、商辦、室內裝修、公共工程與業主端審查。</p>
+
+<h2>選 AI 工具，看六件事</h2>
+<figure class="talk-figure">
+<img src="/images/talks/ai-tool-selection.webp" alt="簡報投影片：選 AI 工具看六件事，輸入資料、輸出結果、可驗證性、可整合性、權限邊界、團隊複製性" width="1400" height="787" loading="lazy">
+<figcaption>選 AI 工具的六個判斷</figcaption>
+</figure>
+<ul class="fit">
+<li><strong>輸入資料</strong>：文字、PDF、圖面、模型、表格、照片。</li>
+<li><strong>輸出結果</strong>：草案、視覺、判斷、數量、報表、程式。</li>
+<li><strong>可驗證性</strong>：來源、規則、過程與錯誤能不能回查。</li>
+<li><strong>可整合性</strong>：能否接 Excel、BIM、API、GitHub、MCP。</li>
+<li><strong>權限邊界</strong>：AI 能讀什麼、改什麼、輸出到哪裡。</li>
+<li><strong>團隊複製性</strong>：能不能變成 SOP，而不是個人技巧。</li>
+</ul>
+
+<h2>AEC 專業者的 AI 工具地圖</h2>
+<figure class="talk-figure">
+<img src="/images/talks/aec-ai-tool-map.webp" alt="簡報投影片：AEC 專業者的 AI 工具地圖，分為研究整理、提案視覺、設計推演、工程協作、自動化與 Agent" width="1400" height="787" loading="lazy">
+<figcaption>依工作類型分類的 AI 工具地圖</figcaption>
+</figure>
+<p>工具分類是為了幫助選擇，不是為了追逐清單。講座把營建專業常用的 AI 工具分成五類：</p>
+<ul class="fit">
+<li><strong>研究整理</strong>：ChatGPT、Claude、Gemini、Perplexity、NotebookLM</li>
+<li><strong>提案視覺</strong>：Midjourney、Krea、Firefly、Runway、image-to-video</li>
+<li><strong>設計推演</strong>：Autodesk Forma、Rhino + Grasshopper、Dynamo、simulation workflow</li>
+<li><strong>工程協作</strong>：Navisworks、Autodesk Construction Cloud、Power BI、Speckle、Excel</li>
+<li><strong>自動化與 Agent</strong>：Revit API、Python、GitHub Copilot、Antigravity、MCP</li>
+</ul>
+<p>其中 Antigravity 這類工具被定位為建立流程的工作助手，而不只是聊天工具：它可以建立專案資料夾與任務脈絡、讀取標單、報告、腳本與說明文件、產生可追蹤的程式與檢核步驟，把一次性的 AI 問答整理成團隊可以重複使用的流程。</p>
+
+<h2>AI 進入 AEC 的三個入口</h2>
+<ul class="fit">
+<li><strong>提案與設計前期</strong>：概念發想、視覺提案、多版本方案產出。</li>
+<li><strong>設計檢核與報價</strong>：把美感、規範、面積、成本與施工條件放到同一個討論場，評估施工可行性、把空間需求轉成可檢核項目，並提前辨識成本敏感項目與規範風險。</li>
+<li><strong>工程與協作流程</strong>：圖面、模型、標單、資料整合與跨部門協作。</li>
+</ul>
+<p>到了工程階段，AI 的價值在於少犯錯、快檢核、可追溯，這是建築與設計 AI 從「會生成」走向「能交付」的分水嶺。講座的一句話是：「AI 不替你下結論；AI 幫你建立檢核的依據。」</p>
+
+<h2>BIM 模型是數位資產</h2>
+<p>BIM 模型不該只是 3D 圖紙，而是數位資產。數位資產的標準是查得到、算得到、對得到、追得到：物件與系統分類可被查詢、參數與數量可被檢核、模型與標單可建立對應、變更與差異可回溯。做到這些，BIM 才能進一步支援成本管理與工程決策。</p>
+<p>講座以科技廠房作為示範場景，因為它系統密度高、跨專業協調強；方法本身也能延伸到商辦與室內裝修、醫院與實驗室、住宅開發、公共工程，以及業主端審查顧問與承包商交付內容。</p>
+
+<h2>為什麼模型與標單常常對不起來</h2>
+<p>報價前，團隊收到的通常不是答案，而是一包分散資料：Excel 工程標單、2D 圖說、3D 模型、規範文件與補充說明各自存在。工程標單不只是一份 Excel，而是一種資料結構，包含項次、系統分類、工項名稱、規格說明、單位、數量，以及備註與例外條件。AI 要能幫忙，第一步不是叫它算，而是讓它看懂欄位、單位與分類。</p>
+<p>模型與標單對不起來的斷點，不是單一人員造成，而是資料結構天然不同：</p>
+<ul class="fit">
+<li>命名不一致：標單分類與模型物件名稱不是同一套語言。</li>
+<li>參數不完整：族群、系統、樓層、區域欄位缺漏。</li>
+<li>單位不同：支、米、平方米、組、式的計算邏輯不同。</li>
+<li>2D 補充資訊：圖面中有模型未建或未分類的內容。</li>
+<li>非原生物件：IFC、NWC、SketchUp、Rhino 幾何缺語意。</li>
+<li>變更無追蹤：設計更新後數量差異難以快速回查。</li>
+</ul>
+
+<h2>Navisworks 與 MCP：串起模型與數量</h2>
+<p>Navisworks Manage 不是建模軟體，而是把 Revit、IFC、NWC、CAD 等模型整合到同一個審查工作台的工具。它可以整合多專業模型、用 Clash Detective 抓衝突、用 Quantification 連接工項與模型數量（Takeoff），也能用 TimeLiner 做 4D 施工模擬。在這套流程中，它的角色是把 BOQ、Selection Sets 與 Quantification 接成可檢核的成本管理流程。</p>
+<p>MCP（Model Context Protocol）讓 AI 平台透過 MCP Server 呼叫 Navisworks Add-in，形成「AI 平台 → MCP Server → Navisworks Add-in」的三層架構。AI 因此可以透過受控工具讀取模型資訊、建立選集、抓取屬性與做視覺控制。重點在邊界：讀取不等於任意修改，涉及選取、上色、隱藏等操作都需要專業者確認。講座現場提供了範例專案 <a href="https://github.com/MartinBIMstudio/NAVISWORK_MCP" target="_blank" rel="noopener noreferrer">MartinBIMstudio / NAVISWORK_MCP</a>，讓大家了解 MCP Server 如何應用工具。</p>
+
+<h2>從空白標單到模型數量檢核的 6 步驟</h2>
+<figure class="talk-figure">
+<img src="/images/talks/boq-model-six-steps.webp" alt="簡報投影片：從空白標單到模型數量檢核的 6 步驟，讀取 Excel 標單、分析資料結構、匯入 Quantification、建立模型選集、對應與檢核、匯出報告" width="1400" height="787" loading="lazy">
+<figcaption>BOQ → Navisworks → MCP → Report 的六步驟</figcaption>
+</figure>
+<ol class="talk-steps">
+<li><strong>讀取 Excel 標單</strong>：理解欄位與系統分類。</li>
+<li><strong>分析資料結構</strong>：辨識單位、工項與風險欄位。AI 先讀懂標單，再協助找出空白、重複、異常值與可疑數量，並由專業人士定義對應規則。</li>
+<li><strong>匯入 Quantification</strong>：讓 BOQ 結構進入 Navisworks 的模型檢核環境，讓數量、項目與選集進入同一個檢核場。</li>
+<li><strong>建立模型選集</strong>：依標單系統分類與代碼區分物件，把標單分類翻譯成模型物件群組。</li>
+<li><strong>對應與檢核</strong>：將 Selection Sets 分配至 Quantification，讓模型與工程標單同步。</li>
+<li><strong>匯出報告</strong>：輸出同步抓取數量的工程標單。</li>
+</ol>
+<figure class="talk-figure">
+<img src="/images/talks/selection-sets.webp" alt="簡報投影片：Selection Sets 把標單分類翻譯成模型物件群組，依系統、代碼、空間與用途建立選集" width="1400" height="787" loading="lazy">
+<figcaption>Selection Sets 依系統、代碼、空間與用途建立模型物件群組</figcaption>
+</figure>
+<p>真實專案的模型不會永遠乾淨，常有來自 IFC、NWC、Rhino、SketchUp 或 CAD 的非 Revit 原生物件。這些物件的幾何可以量測，但語意與參數不足。MCP 的價值是協助抓取工具輸出的物件集與數量報告，再由專業者確認規則與例外，而不是讓 AI 自己猜數量。</p>
+
+<h2>最後輸出的不是表格，而是決策依據</h2>
+<p>成本管理的核心不是算一次，而是讓差異可以被討論、追蹤、修正。好的輸出應包含：</p>
+<ul class="fit">
+<li>檢核後的工程標單</li>
+<li>標單數量與模型數量的比較</li>
+<li>差異百分比與風險等級</li>
+<li>模型對應截圖與選集規則</li>
+<li>需人工確認的例外項目</li>
+</ul>
+
+<h2>結語：把趨勢變成可以落地的流程</h2>
+<p>「不是更努力，而是用對方法，讓 BIM、AI、標單與工程決策接在一起。」講座希望大家帶走的不是某一個軟體技巧，而是一套可以升級團隊工作方式的架構：建立 BOQ → Navisworks → MCP → Report 的工作流程，學會判斷哪些資料適合交給 AI、哪些必須人工確認，並讓 AI 成為團隊競爭力，而不是單點技巧。</p>
+<p>這場 35 分鐘的沙龍也預告了更完整的三小時課程〈BIM 數據整合與 AI 輔助成本管理實務〉，會從 BOQ 欄位、單位與分類開始，進入 Navisworks Quantification，再透過 MCP 串接 Excel、模型選集與檢核規則，最後輸出 BOQ 與模型之間的差異報告。</p>
+
+<p class="related">相關頁面：<a href="/bim-modeling/">BIM建模</a><a href="/mep-coordination/">機電整合</a><a href="/bim-consulting/">BIM顧問</a><a href="/about/">關於我們</a></p>
+
+<aside class="cta">
+    <h2>聯絡取得報價</h2>
+    <p>來信 <a href="mailto:martin7654123@gmail.com">martin7654123@gmail.com</a>，或從 LINE 加入好友。電話 <a href="tel:0978079502">0978079502</a>，週一至週五 09:00～18:00（中午 12:00–13:30 休息）。地址在嘉義市東區公園街125號。</p>
+    <div class="cta-actions">
+        <a href="mailto:martin7654123@gmail.com?subject=%E5%8F%96%E5%BE%97%E5%A0%B1%E5%83%B9">來信取得報價</a>
+        <a href="https://line.me/ti/p/0ZIgjH_8kC" target="_blank" rel="noopener noreferrer">加入 LINE</a>
+    </div>
+</aside>
+
+
+</main>
+<div class="rightfloat">
+    <ul>
+        <li><a class="line-btn" href="https://line.me/ti/p/0ZIgjH_8kC" target="_blank" rel="noopener noreferrer"><i class="font-icon icon-line"></i><b>加入好友</b></a></li>
+        <li><a class="call-btn" href="tel:0978079502"><i class="font-icon icon-call"></i><b>來電諮詢</b></a></li>
+        <li><a class="quotation-btn" href="mailto:martin7654123@gmail.com?subject=%E5%8F%96%E5%BE%97%E5%A0%B1%E5%83%B9"><i class="font-icon icon-quotation"></i><b>取得報價</b></a></li>
+        <li class="gotop"><a class="gotop-btn" href="#top"><i class="font-icon icon-gotop"></i></a></li>
+    </ul>
+</div>
+<div id="footer" class="footer">
+    <div class="foot-logo"><img src="/images/foot-logo.png" alt="戰神建築資訊整合工作室" width="135" height="154" loading="lazy"></div>
+    <div class="foot-info">
+        <p class="numeral">聯絡</p>
+        <div class="title">戰神建築資訊整合工作室</div>
+        <ul>
+            <li><div class="tit">信箱：</div><div class="txt"><a href="mailto:martin7654123@gmail.com">martin7654123@gmail.com</a></div></li>
+            <li><div class="tit">地址：</div><div class="txt">嘉義市東區公園街125號</div></li>
+            <li><div class="tit">電話：</div><div class="txt"><a href="tel:0978079502">0978079502</a></div></li>
+            <li><div class="tit">時間：</div><div class="txt">週一至週五 09:00～18:00（12:00–13:30 休息）</div></li>
+        </ul>
+    </div>
+    <div class="copy"><p>Copyright © 2023 | BIM Inc. | All Rights Reserved.</p></div>
+</div>
+</div>
+<script src="/script/site.js" defer></script>
+</body>
+</html>

@@ -153,3 +153,21 @@
     .person { grid-template-columns: 1fr; }
     .person img { max-width: 160px; }
 }
+
+.talk-figure { margin: 18px 0 24px; }
+.talk-figure img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border: 1px solid var(--line);
+    background: #100e0c;
+}
+.talk-figure figcaption {
+    margin-top: 6px;
+    font-size: 14px;
+    color: var(--marble-dim);
+    letter-spacing: 0.04em;
+}
+.page-main ol.talk-steps { margin: 8px 0 0; padding-left: 1.4em; }
+.page-main ol.talk-steps li { padding: 4px 0; }
+.page-main ul.talk-meta { margin-top: 4px; }
