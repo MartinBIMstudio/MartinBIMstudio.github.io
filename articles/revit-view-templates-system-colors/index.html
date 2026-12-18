@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>視圖樣板與系統分色：讓機電 BIM 整合圖一眼看懂各系統｜戰神建築資訊整合工作室</title>
+    <meta name="description" content="Revit 視圖樣板與篩選規則怎麼用來做機電系統分色？說明複製樣板、依系統類型建立篩選、加入樣板並套用分色計畫表的流程，以及分色在整合檢討與整合圖中的用途。">
+    <link rel="canonical" href="https://martinbimstudio.github.io/articles/revit-view-templates-system-colors/">
+    <link rel="alternate" hreflang="zh-Hant-TW" href="https://martinbimstudio.github.io/articles/revit-view-templates-system-colors/">
+    <link rel="alternate" hreflang="x-default" href="https://martinbimstudio.github.io/articles/revit-view-templates-system-colors/">
+    <link rel="icon" href="/images/logo.png" type="image/png">
+    <link rel="apple-touch-icon" href="/images/logo.png">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="zh_TW">
+    <meta property="og:site_name" content="戰神建築資訊整合工作室">
+    <meta property="og:title" content="視圖樣板與系統分色：讓機電 BIM 整合圖一眼看懂各系統｜戰神建築資訊整合工作室">
+    <meta property="og:description" content="Revit 視圖樣板與篩選規則怎麼用來做機電系統分色？說明複製樣板、依系統類型建立篩選、加入樣板並套用分色計畫表的流程，以及分色在整合檢討與整合圖中的用途。">
+    <meta property="og:url" content="https://martinbimstudio.github.io/articles/revit-view-templates-system-colors/">
+    <meta property="og:image" content="https://martinbimstudio.github.io/images/banner.jpg">
+    <meta property="og:image:width" content="1920">
+    <meta property="og:image:height" content="1080">
+    <meta property="og:image:alt" content="戰神建築資訊整合工作室主視覺，幾何建築造型">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="視圖樣板與系統分色：讓機電 BIM 整合圖一眼看懂各系統｜戰神建築資訊整合工作室">
+    <meta name="twitter:description" content="Revit 視圖樣板與篩選規則怎麼用來做機電系統分色？說明複製樣板、依系統類型建立篩選、加入樣板並套用分色計畫表的流程，以及分色在整合檢討與整合圖中的用途。">
+    <meta name="twitter:image" content="https://martinbimstudio.github.io/images/banner.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&amp;family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=Noto+Serif+TC:wght@500;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style/style.css">
+    <link rel="stylesheet" href="/style/pages.css">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://martinbimstudio.github.io/#website",
+      "url": "https://martinbimstudio.github.io/",
+      "name": "戰神建築資訊整合工作室",
+      "inLanguage": "zh-Hant-TW",
+      "publisher": {
+        "@id": "https://martinbimstudio.github.io/#org"
+      }
+    },
+    {
+      "@type": [
+        "ProfessionalService",
+        "LocalBusiness"
+      ],
+      "@id": "https://martinbimstudio.github.io/#org",
+      "name": "戰神建築資訊整合工作室",
+      "alternateName": "Martin BIM Integration Studio",
+      "url": "https://martinbimstudio.github.io/",
+      "image": "https://martinbimstudio.github.io/images/banner.jpg",
+      "email": "martin7654123@gmail.com",
+      "telephone": "+886978079502",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "東區公園街125號",
+        "addressLocality": "嘉義市",
+        "addressCountry": "TW"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Taiwan"
+        },
+        {
+          "@type": "City",
+          "name": "嘉義市"
+        },
+        {
+          "@type": "City",
+          "name": "高雄市"
+        },
+        {
+          "@type": "City",
+          "name": "台中市"
+        },
+        {
+          "@type": "City",
+          "name": "台北市"
+        }
+      ],
+      "sameAs": [
+        "https://line.me/ti/p/0ZIgjH_8kC"
+      ],
+      "founder": {
+        "@id": "https://martinbimstudio.github.io/#martin"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://martinbimstudio.github.io/#martin",
+      "name": "陳冠貿",
+      "alternateName": "Martin Chen",
+      "jobTitle": "建築師／技術總監",
+      "worksFor": {
+        "@id": "https://martinbimstudio.github.io/#org"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://martinbimstudio.github.io/articles/revit-view-templates-system-colors/#article",
+      "headline": "視圖樣板與系統分色：讓機電 BIM 整合圖一眼看懂各系統",
+      "description": "Revit 視圖樣板與篩選規則怎麼用來做機電系統分色？說明複製樣板、依系統類型建立篩選、加入樣板並套用分色計畫表的流程，以及分色在整合檢討與整合圖中的用途。",
+      "inLanguage": "zh-Hant-TW",
+      "datePublished": "2026-12-18",
+      "dateModified": "2026-12-18",
+      "author": {
+        "@id": "https://martinbimstudio.github.io/#martin"
+      },
+      "publisher": {
+        "@id": "https://martinbimstudio.github.io/#org"
+      },
+      "image": "https://martinbimstudio.github.io/images/banner.jpg",
+      "keywords": "Revit 視圖樣板, 篩選規則, 系統分色, 機電BIM, CSD 整合圖",
+      "articleSection": "建模與圖面實務",
+      "mainEntityOfPage": {
+        "@id": "https://martinbimstudio.github.io/articles/revit-view-templates-system-colors/#webpage"
+      },
+      "isPartOf": {
+        "@id": "https://martinbimstudio.github.io/articles/#webpage"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://martinbimstudio.github.io/articles/revit-view-templates-system-colors/#webpage",
+      "url": "https://martinbimstudio.github.io/articles/revit-view-templates-system-colors/",
+      "name": "視圖樣板與系統分色：讓機電 BIM 整合圖一眼看懂各系統｜戰神建築資訊整合工作室",
+      "description": "Revit 視圖樣板與篩選規則怎麼用來做機電系統分色？說明複製樣板、依系統類型建立篩選、加入樣板並套用分色計畫表的流程，以及分色在整合檢討與整合圖中的用途。",
+      "inLanguage": "zh-Hant-TW",
+      "isPartOf": {
+        "@id": "https://martinbimstudio.github.io/#website"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首頁",
+          "item": "https://martinbimstudio.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "專欄文章",
+          "item": "https://martinbimstudio.github.io/articles/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "視圖樣板與系統分色：讓機電 BIM 整合圖一眼看懂各系統",
+          "item": "https://martinbimstudio.github.io/articles/revit-view-templates-system-colors/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+    
+</head>
+
+<body class="subpage">
+<div id="top" class="wrapper">
+<header class="header">
+    <div class="menu-btn" role="button" tabindex="0" aria-label="開啟選單"><i class="font-icon font-menu"></i></div>
+    <div class="menu-logo"><a href="/"><img src="/images/menu-logo.svg" alt="戰神建築資訊整合工作室" width="283" height="283"></a></div>
+    <div class="nav">
+        <div class="close"><a class="close-btn" href="#top" aria-label="關閉選單"><i class="font-icon font-close"></i></a></div>
+        <ul class="menu">
+            <li><a class="menu-item" href="/"><span>首頁</span></a></li><li><a class="menu-item" href="/bim-modeling/"><span>BIM建模</span></a></li><li><a class="menu-item" href="/mep-coordination/"><span>機電整合</span></a></li><li><a class="menu-item" href="/bim-consulting/"><span>BIM顧問</span></a></li><li><a class="menu-item" href="/vr-720/"><span>720度環景</span></a></li><li><a class="menu-item" href="/projects/"><span>作品實績</span></a></li><li><a class="menu-item" href="/about/"><span>關於我們</span></a></li><li><a class="menu-item" href="/talks/"><span>講座分享</span></a></li><li><a class="menu-item" href="/articles/" aria-current="page"><span>專欄文章</span></a></li><li><a class="menu-item" href="/articles/"><span>專欄文章</span></a></li><li><a class="menu-item" href="/#footer"><span>聯絡資訊</span></a></li>
+        </ul>
+    </div>
+</header>
+<main class="page-main"><nav class="crumbs" aria-label="麵包屑"><a href="/">首頁</a>／<a href="/articles/">專欄文章</a>／<span aria-current="page">視圖樣板與系統分色</span></nav>
+
+<article class="post">
+<p class="cat-badge">建模與圖面實務</p>
+<h1>視圖樣板與系統分色：讓機電 BIM 整合圖一眼看懂各系統</h1>
+<p class="post-meta">作者：陳冠貿｜戰神建築資訊整合工作室</p>
+<p>機電模型整合了空調、給排水、消防、電力、弱電等多個系統，全部疊在同一張視圖上時，很容易變成一團難以閱讀的線條。</p>
+<p>視圖樣板與篩選規則，就是用來解決這個問題的工具：它能統一圖面的顯示方式，並讓每個系統以固定的顏色呈現。</p>
+<p>這篇文章說明視圖樣板與系統分色的做法、篩選規則的設定方式，以及分色在整合檢討中的用途。</p>
+
+<h2>為什麼需要視圖樣板與系統分色</h2>
+<figure class="dgm">
+<svg viewBox="0 0 920 320" role="img" aria-labelledby="t58" xmlns="http://www.w3.org/2000/svg"><title id="t58">整合視圖未分色與依系統分色後的比較</title><rect width="920" height="320" fill="#141210"/><text x="230" y="34" font-size="18" fill="#d98b6a" text-anchor="middle" font-weight="600" font-family="'Noto Serif TC','Noto Sans TC',serif" >未分色：系統難以分辨</text><text x="690" y="34" font-size="18" fill="#8fbf6a" text-anchor="middle" font-weight="600" font-family="'Noto Serif TC','Noto Sans TC',serif" >分色後：各系統一目了然</text><path d="M60 90 H200 V170 H400" fill="none" stroke="#9a9286" stroke-width="5"/><path d="M60 130 H240 V210 H400" fill="none" stroke="#9a9286" stroke-width="5"/><path d="M60 220 H160 V110 H300 V230 H400" fill="none" stroke="#9a9286" stroke-width="5"/><path d="M80 250 H360" fill="none" stroke="#9a9286" stroke-width="5"/><path d="M520 90 H660 V170 H860" fill="none" stroke="#4f8fd6" stroke-width="5"/><path d="M520 130 H700 V210 H860" fill="none" stroke="#3fb8c9" stroke-width="5"/><path d="M520 220 H620 V110 H760 V230 H860" fill="none" stroke="#d9534f" stroke-width="5"/><path d="M540 250 H820" fill="none" stroke="#e0b44a" stroke-width="5"/><line x1="460" y1="20" x2="460" y2="300" stroke="#c4a36a" stroke-opacity="0.35"/></svg>
+<figcaption>示意圖：分色後，整合視圖中的各個系統可以快速辨識，檢討會議更容易溝通。</figcaption>
+</figure>
+<div class="vcards vc3"><div class="vcard"><h3>一致性</h3><p>各樓層、各視圖使用相同的顯示設定，圖面風格一致。</p></div><div class="vcard"><h3>可讀性</h3><p>不同系統以不同顏色呈現，閱讀與檢討更快速。</p></div><div class="vcard"><h3>效率</h3><p>設定好的樣板可以套用到多個視圖，不必逐一調整。</p></div></div>
+
+<h2>製作流程</h2>
+<figure class="dgm">
+<svg viewBox="0 0 920 170" role="img" aria-labelledby="t63" xmlns="http://www.w3.org/2000/svg"><title id="t63">視圖樣板與系統分色的製作流程</title><rect width="920" height="170" fill="#141210"/><rect x="8.0" y="52" width="163.2" height="86" rx="6" fill="none" stroke="#c4a36a" stroke-width="1.6" /><circle cx="26.0" cy="70" r="11" fill="#c4a36a"/><text x="26.0" y="75" font-size="13" fill="#0c0b0a" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >1</text><text x="89.6" y="98" font-size="17" fill="#e8e2d6" text-anchor="middle" font-weight="600" font-family="'Noto Serif TC','Noto Sans TC',serif" >複製視圖樣板</text><text x="89.6" y="122" font-size="12.5" fill="#c4bbae" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >建立專案專用樣板</text><defs><marker id="ar59" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c4a36a"/></marker></defs><line x1="174.2" y1="95" x2="190.2" y2="95" stroke="#c4a36a" stroke-width="2"  marker-end="url(#ar59)"/><rect x="193.2" y="52" width="163.2" height="86" rx="6" fill="none" stroke="#c4a36a" stroke-width="1.6" /><circle cx="211.2" cy="70" r="11" fill="#c4a36a"/><text x="211.2" y="75" font-size="13" fill="#0c0b0a" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >2</text><text x="274.79999999999995" y="98" font-size="17" fill="#e8e2d6" text-anchor="middle" font-weight="600" font-family="'Noto Serif TC','Noto Sans TC',serif" >建立篩選規則</text><text x="274.79999999999995" y="122" font-size="12.5" fill="#c4bbae" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >依系統類型設定條件</text><defs><marker id="ar60" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c4a36a"/></marker></defs><line x1="359.4" y1="95" x2="375.4" y2="95" stroke="#c4a36a" stroke-width="2"  marker-end="url(#ar60)"/><rect x="378.4" y="52" width="163.2" height="86" rx="6" fill="none" stroke="#c4a36a" stroke-width="1.6" /><circle cx="396.4" cy="70" r="11" fill="#c4a36a"/><text x="396.4" y="75" font-size="13" fill="#0c0b0a" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >3</text><text x="460.0" y="98" font-size="17" fill="#e8e2d6" text-anchor="middle" font-weight="600" font-family="'Noto Serif TC','Noto Sans TC',serif" >加入樣板篩選</text><text x="460.0" y="122" font-size="12.5" fill="#c4bbae" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >把篩選加入樣板</text><defs><marker id="ar61" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c4a36a"/></marker></defs><line x1="544.5999999999999" y1="95" x2="560.5999999999999" y2="95" stroke="#c4a36a" stroke-width="2"  marker-end="url(#ar61)"/><rect x="563.5999999999999" y="52" width="163.2" height="86" rx="6" fill="none" stroke="#c4a36a" stroke-width="1.6" /><circle cx="581.5999999999999" cy="70" r="11" fill="#c4a36a"/><text x="581.5999999999999" y="75" font-size="13" fill="#0c0b0a" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >4</text><text x="645.1999999999999" y="98" font-size="17" fill="#e8e2d6" text-anchor="middle" font-weight="600" font-family="'Noto Serif TC','Noto Sans TC',serif" >套用分色</text><text x="645.1999999999999" y="122" font-size="12.5" fill="#c4bbae" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >依分色計畫表上色</text><defs><marker id="ar62" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c4a36a"/></marker></defs><line x1="729.8" y1="95" x2="745.8" y2="95" stroke="#c4a36a" stroke-width="2"  marker-end="url(#ar62)"/><rect x="748.8" y="52" width="163.2" height="86" rx="6" fill="rgba(196,163,106,0.14)" stroke="#c4a36a" stroke-width="1.6" /><circle cx="766.8" cy="70" r="11" fill="#c4a36a"/><text x="766.8" y="75" font-size="13" fill="#0c0b0a" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >5</text><text x="830.4" y="98" font-size="17" fill="#e8e2d6" text-anchor="middle" font-weight="600" font-family="'Noto Serif TC','Noto Sans TC',serif" >套用到視圖</text><text x="830.4" y="122" font-size="12.5" fill="#c4bbae" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >各樓層整合視圖一致</text></svg>
+<figcaption>從複製樣板到套用分色，讓各樓層的整合視圖有一致的顯示方式。</figcaption>
+</figure>
+<ol class="tl"><li><span class="tl-n">1</span><div><strong>複製視圖樣板</strong><p>在視圖樣板管理中，複製一個既有樣板，命名為專案的整合樣板後套用。</p></div></li><li><span class="tl-n">2</span><div><strong>進入篩選設定</strong><p>在樣板中開啟可見性設定的篩選頁籤，進入篩選規則的編輯畫面。</p></div></li><li><span class="tl-n">3</span><div><strong>建立篩選項目</strong><p>為每個系統建立篩選項目，例如空調的送風、回風、排氣與冰水回水。可以複製既有項目再修改名稱。</p></div></li><li><span class="tl-n">4</span><div><strong>設定篩選規則</strong><p>選擇相關品類，並設定條件為「系統類型等於指定系統」。其他系統依相同方式設定。</p></div></li><li><span class="tl-n">5</span><div><strong>加入樣板</strong><p>回到篩選頁籤，將建立好的篩選系統逐一加入，直到所有系統都加入為止。</p></div></li><li><span class="tl-n">6</span><div><strong>套用分色</strong><p>依照分色計畫表，為每個篩選設定顏色，完成整合樣板。</p></div></li></ol>
+
+<h2>篩選規則怎麼設定</h2>
+<figure class="dgm">
+<svg viewBox="0 0 920 300" role="img" aria-labelledby="t67" xmlns="http://www.w3.org/2000/svg"><title id="t67">篩選規則組成示意：選擇品類，設定系統類型等於某個系統，再套用顏色</title><rect width="920" height="300" fill="#141210"/><text x="460" y="34" font-size="18" fill="#c4a36a" text-anchor="middle" font-weight="600" font-family="'Noto Serif TC','Noto Sans TC',serif" >篩選規則的組成：品類＋條件＋系統類型</text><rect x="20" y="90" width="200" height="110" rx="6" fill="rgba(255,255,255,0.02)" stroke="#4f8fd6" stroke-width="1.6" /><text x="120" y="132" font-size="18" fill="#e8e2d6" text-anchor="middle" font-weight="600" font-family="'Noto Serif TC','Noto Sans TC',serif" >品類</text><text x="120" y="164" font-size="14" fill="#c4bbae" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >風管、風管配件、風管管件</text><defs><marker id="ar64" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c4a36a"/></marker></defs><line x1="222" y1="145" x2="244" y2="145" stroke="#c4a36a" stroke-width="2"  marker-end="url(#ar64)"/><rect x="246" y="90" width="200" height="110" rx="6" fill="rgba(255,255,255,0.02)" stroke="#c4a36a" stroke-width="1.6" /><text x="346" y="132" font-size="18" fill="#e8e2d6" text-anchor="middle" font-weight="600" font-family="'Noto Serif TC','Noto Sans TC',serif" >篩選條件</text><text x="346" y="164" font-size="14" fill="#c4bbae" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >系統類型　等於</text><defs><marker id="ar65" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c4a36a"/></marker></defs><line x1="448" y1="145" x2="470" y2="145" stroke="#c4a36a" stroke-width="2"  marker-end="url(#ar65)"/><rect x="472" y="90" width="200" height="110" rx="6" fill="rgba(255,255,255,0.02)" stroke="#8fbf6a" stroke-width="1.6" /><text x="572" y="132" font-size="18" fill="#e8e2d6" text-anchor="middle" font-weight="600" font-family="'Noto Serif TC','Noto Sans TC',serif" >系統類型</text><text x="572" y="164" font-size="14" fill="#c4bbae" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >AC-RA（回風）</text><defs><marker id="ar66" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c4a36a"/></marker></defs><line x1="674" y1="145" x2="696" y2="145" stroke="#c4a36a" stroke-width="2"  marker-end="url(#ar66)"/><rect x="698" y="90" width="200" height="110" rx="6" fill="rgba(255,255,255,0.02)" stroke="#8fbf6a" stroke-width="1.6" /><text x="798" y="132" font-size="18" fill="#e8e2d6" text-anchor="middle" font-weight="600" font-family="'Noto Serif TC','Noto Sans TC',serif" >顯示結果</text><text x="798" y="164" font-size="14" fill="#c4bbae" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >套用指定顏色</text><text x="460" y="250" font-size="14" fill="#c4bbae" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >每個系統建立一條規則，其他系統依相同方式設定</text></svg>
+<figcaption>示意圖：篩選規則由品類、條件與系統類型組成，用來挑出屬於某個系統的元件。</figcaption>
+</figure>
+<p>篩選規則的關鍵是「系統類型」。只要建模時每段管線都正確指定了系統類型，篩選就能準確挑出屬於該系統的元件。如果建模時系統類型設定錯誤，分色結果也會跟著出錯，這也是建模階段要特別注意系統類型的原因。</p>
+
+<h2>系統分色計畫表</h2>
+<figure class="dgm">
+<svg viewBox="0 0 920 452" role="img" aria-labelledby="t68" xmlns="http://www.w3.org/2000/svg"><title id="t68">系統分色計畫表示意：每個系統代碼對應一種顏色</title><rect width="920" height="452" fill="#141210"/><text x="460" y="34" font-size="18" fill="#c4a36a" text-anchor="middle" font-weight="600" font-family="'Noto Serif TC','Noto Sans TC',serif" >系統分色計畫表示意（顏色僅為示意）</text><rect x="30" y="56" width="860" height="36" fill="rgba(196,163,106,0.14)"/><text x="120" y="80" font-size="15" fill="#e8e2d6" text-anchor="middle" font-weight="600" font-family="'Noto Serif TC','Noto Sans TC',serif" >顏色</text><text x="300" y="80" font-size="15" fill="#e8e2d6" text-anchor="middle" font-weight="600" font-family="'Noto Serif TC','Noto Sans TC',serif" >系統代碼</text><text x="520" y="80" font-size="15" fill="#e8e2d6" text-anchor="middle" font-weight="600" font-family="'Noto Serif TC','Noto Sans TC',serif" >系統</text><text x="740" y="80" font-size="15" fill="#e8e2d6" text-anchor="middle" font-weight="600" font-family="'Noto Serif TC','Noto Sans TC',serif" >說明</text><rect x="80" y="100" width="80" height="18" fill="#4f8fd6" fill-opacity="0.75"/><text x="300" y="115" font-size="15" fill="#e8e2d6" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >AC-SA</text><text x="520" y="115" font-size="15" fill="#e8e2d6" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >送風</text><text x="740" y="115" font-size="13" fill="#c4bbae" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >依專案分色計畫訂定</text><rect x="30" y="126" width="860" height="34" fill="rgba(255,255,255,0.02)"/><rect x="80" y="134" width="80" height="18" fill="#8fbf6a" fill-opacity="0.75"/><text x="300" y="149" font-size="15" fill="#e8e2d6" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >AC-RA</text><text x="520" y="149" font-size="15" fill="#e8e2d6" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >回風</text><text x="740" y="149" font-size="13" fill="#c4bbae" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >依專案分色計畫訂定</text><rect x="80" y="168" width="80" height="18" fill="#b58ad6" fill-opacity="0.75"/><text x="300" y="183" font-size="15" fill="#e8e2d6" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >AC-EA</text><text x="520" y="183" font-size="15" fill="#e8e2d6" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >排氣</text><text x="740" y="183" font-size="13" fill="#c4bbae" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >依專案分色計畫訂定</text><rect x="30" y="194" width="860" height="34" fill="rgba(255,255,255,0.02)"/><rect x="80" y="202" width="80" height="18" fill="#3fb8c9" fill-opacity="0.75"/><text x="300" y="217" font-size="15" fill="#e8e2d6" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >AC-CHR</text><text x="520" y="217" font-size="15" fill="#e8e2d6" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >冰水回水</text><text x="740" y="217" font-size="13" fill="#c4bbae" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >依專案分色計畫訂定</text><rect x="80" y="236" width="80" height="18" fill="#3fb8c9" fill-opacity="0.75"/><text x="300" y="251" font-size="15" fill="#e8e2d6" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >AC-CHS</text><text x="520" y="251" font-size="15" fill="#e8e2d6" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >冰水供水</text><text x="740" y="251" font-size="13" fill="#c4bbae" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >依專案分色計畫訂定</text><rect x="30" y="262" width="860" height="34" fill="rgba(255,255,255,0.02)"/><rect x="80" y="270" width="80" height="18" fill="#2f7fbf" fill-opacity="0.75"/><text x="300" y="285" font-size="15" fill="#e8e2d6" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >AC-CWS</text><text x="520" y="285" font-size="15" fill="#e8e2d6" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >冷卻水</text><text x="740" y="285" font-size="13" fill="#c4bbae" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >依專案分色計畫訂定</text><rect x="80" y="304" width="80" height="18" fill="#d9534f" fill-opacity="0.75"/><text x="300" y="319" font-size="15" fill="#e8e2d6" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >FP</text><text x="520" y="319" font-size="15" fill="#e8e2d6" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >消防</text><text x="740" y="319" font-size="13" fill="#c4bbae" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >依專案分色計畫訂定</text><rect x="30" y="330" width="860" height="34" fill="rgba(255,255,255,0.02)"/><rect x="80" y="338" width="80" height="18" fill="#e0b44a" fill-opacity="0.75"/><text x="300" y="353" font-size="15" fill="#e8e2d6" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >EE</text><text x="520" y="353" font-size="15" fill="#e8e2d6" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >電力</text><text x="740" y="353" font-size="13" fill="#c4bbae" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >依專案分色計畫訂定</text><rect x="80" y="372" width="80" height="18" fill="#5aa9e6" fill-opacity="0.75"/><text x="300" y="387" font-size="15" fill="#e8e2d6" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >CW</text><text x="520" y="387" font-size="15" fill="#e8e2d6" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >給水</text><text x="740" y="387" font-size="13" fill="#c4bbae" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >依專案分色計畫訂定</text><rect x="30" y="398" width="860" height="34" fill="rgba(255,255,255,0.02)"/><rect x="80" y="406" width="80" height="18" fill="#c98a4b" fill-opacity="0.75"/><text x="300" y="421" font-size="15" fill="#e8e2d6" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >SP</text><text x="520" y="421" font-size="15" fill="#e8e2d6" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >排水</text><text x="740" y="421" font-size="13" fill="#c4bbae" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >依專案分色計畫訂定</text></svg>
+<figcaption>示意圖：分色計畫表把系統代碼對應到顏色，讓整合圖上一眼就能分辨系統。</figcaption>
+</figure>
+<p>分色計畫表應在專案開始時與團隊約定，並在整個專案中保持一致。整合圖、檢討截圖和簡報都使用同一套顏色，各方溝通時才不會混淆。</p>
+<div class="sysbadges"><span class="sysbadge"><i style="background:#4f8fd6"></i>空調送風</span><span class="sysbadge"><i style="background:#8fbf6a"></i>空調回風</span><span class="sysbadge"><i style="background:#b58ad6"></i>排氣</span><span class="sysbadge"><i style="background:#3fb8c9"></i>冰水</span><span class="sysbadge"><i style="background:#2f7fbf"></i>冷卻水</span><span class="sysbadge"><i style="background:#5aa9e6"></i>給水</span><span class="sysbadge"><i style="background:#c98a4b"></i>排水</span><span class="sysbadge"><i style="background:#d9534f"></i>消防</span><span class="sysbadge"><i style="background:#e0b44a"></i>電力</span><span class="sysbadge"><i style="background:#d9d27a"></i>弱電</span></div>
+
+<h2>套用到整合視圖</h2>
+<p>完成的整合樣板可以套用到各樓層的整合視圖，也可以作為產出整合圖的基礎。檢討會議中，與會者可以依照顏色快速找到討論的系統，並對照剖面確認高程。</p>
+
+<h2>常見問題</h2>
+<div class="twrap"><table class="vtable"><thead><tr><th>情況</th><th>可能原因</th><th>處理方式</th></tr></thead><tbody><tr><td>某些管線沒有被分色</td><td>系統類型未設定或設定錯誤</td><td>檢查該管線的系統類型</td></tr><tr><td>同一系統出現不同顏色</td><td>篩選條件重複或互相覆蓋</td><td>整理篩選規則與順序</td></tr><tr><td>不同樓層顯示不一致</td><td>視圖未套用相同樣板</td><td>將整合樣板套用到各視圖</td></tr><tr><td>底圖顏色干擾判讀</td><td>底圖未淡化</td><td>將連結底圖改為半色調</td></tr></tbody></table></div>
+
+<h2>讓模型看得懂，整合才有效率</h2>
+<p>戰神建築資訊整合工作室會為專案建立一致的視圖樣板與系統分色，讓模型與整合圖清楚易讀，方便業主、設計單位與承包商共同檢討。</p>
+<p>服務內容請見<a href="/mep-coordination/">機電整合</a>與<a href="/bim-modeling/">BIM建模</a>；建模時的系統類型設定，請見<a href="/articles/revit-mep-modeling-practice/">Revit 機電建模實務</a>。</p>
+<p class="post-cta-line">想了解你的案子適合從哪個階段開始？歡迎<a href="#footer">與我們聯絡</a>，告訴我們目前的圖說與進度，我們會協助評估整合範圍。</p>
+<p class="related">同分類文章：<a href="/articles/">專欄文章列表</a><a href="/articles/mep-bim-model-building/">機電 BIM 模型建置重點</a><a href="/articles/cad-cleanup-revit-setup/">CAD 清圖與 Revit 底圖設定</a><a href="/articles/revit-mep-modeling-practice/">Revit 機電建模實務</a></p>
+<p class="related">其他文章：<a href="/articles/mep-bim-integration-workflow/">機電 BIM 整合是什麼</a><a href="/articles/drawing-review-and-modeling-preparation/">機電 BIM 建模前的準備</a><a href="/articles/mep-drawing-review-clash-detection/">管線衝突檢討在看什麼</a><a href="/articles/common-clash-scenarios/">常見衝突情境與解決方式</a><a href="/articles/csd-drawings-openings-plant-room/">CSD 整合圖、穿樑開孔與機房規劃</a><a href="/articles/mep-construction-detail-checklist/">機電施工細節檢核清單</a></p>
+</article>
+
+<aside class="cta">
+    <h2>聯絡取得報價</h2>
+    <p>來信 <a href="mailto:martin7654123@gmail.com">martin7654123@gmail.com</a>，或從 LINE 加入好友。電話 <a href="tel:0978079502">0978079502</a>，週一至週五 09:00～18:00（中午 12:00–13:30 休息）。地址在嘉義市東區公園街125號。</p>
+    <div class="cta-actions">
+        <a href="mailto:martin7654123@gmail.com?subject=%E5%8F%96%E5%BE%97%E5%A0%B1%E5%83%B9">來信取得報價</a>
+        <a href="https://line.me/ti/p/0ZIgjH_8kC" target="_blank" rel="noopener noreferrer">加入 LINE</a>
+    </div>
+</aside>
+
+
+
+</main>
+<div class="rightfloat">
+    <ul>
+        <li><a class="line-btn" href="https://line.me/ti/p/0ZIgjH_8kC" target="_blank" rel="noopener noreferrer"><i class="font-icon icon-line"></i><b>加入好友</b></a></li>
+        <li><a class="call-btn" href="tel:0978079502"><i class="font-icon icon-call"></i><b>來電諮詢</b></a></li>
+        <li><a class="quotation-btn" href="mailto:martin7654123@gmail.com?subject=%E5%8F%96%E5%BE%97%E5%A0%B1%E5%83%B9"><i class="font-icon icon-quotation"></i><b>取得報價</b></a></li>
+        <li class="gotop"><a class="gotop-btn" href="#top"><i class="font-icon icon-gotop"></i></a></li>
+    </ul>
+</div>
+<div id="footer" class="footer">
+    <div class="foot-logo"><img src="/images/foot-logo.png" alt="戰神建築資訊整合工作室" width="135" height="154" loading="lazy"></div>
+    <div class="foot-info">
+        <p class="numeral">聯絡</p>
+        <div class="title">戰神建築資訊整合工作室</div>
+        <ul>
+            <li><div class="tit">信箱：</div><div class="txt"><a href="mailto:martin7654123@gmail.com">martin7654123@gmail.com</a></div></li>
+            <li><div class="tit">地址：</div><div class="txt">嘉義市東區公園街125號</div></li>
+            <li><div class="tit">電話：</div><div class="txt"><a href="tel:0978079502">0978079502</a></div></li>
+            <li><div class="tit">時間：</div><div class="txt">週一至週五 09:00～18:00（12:00–13:30 休息）</div></li>
+        </ul>
+    </div>
+    <div class="copy"><p>Copyright © 2023 | BIM Inc. | All Rights Reserved.</p></div>
+</div>
+</div>
+<script src="/script/site.js" defer></script>
+</body>
+</html>

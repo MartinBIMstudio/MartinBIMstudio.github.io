@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Revit 機電建模實務：設備、管線、保溫、終端器具與設備接管的重點整理｜戰神建築資訊整合工作室</title>
+    <meta name="description" content="Revit 機電建模要注意什麼？整理建模前的設備用材確認、系統類型設定、立管與管徑變化、管路保溫、電纜架與風管、終端器具對齊天花板高度，以及依大樣圖完成設備接管的實務重點。">
+    <link rel="canonical" href="https://martinbimstudio.github.io/articles/revit-mep-modeling-practice/">
+    <link rel="alternate" hreflang="zh-Hant-TW" href="https://martinbimstudio.github.io/articles/revit-mep-modeling-practice/">
+    <link rel="alternate" hreflang="x-default" href="https://martinbimstudio.github.io/articles/revit-mep-modeling-practice/">
+    <link rel="icon" href="/images/logo.png" type="image/png">
+    <link rel="apple-touch-icon" href="/images/logo.png">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="zh_TW">
+    <meta property="og:site_name" content="戰神建築資訊整合工作室">
+    <meta property="og:title" content="Revit 機電建模實務：設備、管線、保溫、終端器具與設備接管的重點整理｜戰神建築資訊整合工作室">
+    <meta property="og:description" content="Revit 機電建模要注意什麼？整理建模前的設備用材確認、系統類型設定、立管與管徑變化、管路保溫、電纜架與風管、終端器具對齊天花板高度，以及依大樣圖完成設備接管的實務重點。">
+    <meta property="og:url" content="https://martinbimstudio.github.io/articles/revit-mep-modeling-practice/">
+    <meta property="og:image" content="https://martinbimstudio.github.io/images/banner.jpg">
+    <meta property="og:image:width" content="1920">
+    <meta property="og:image:height" content="1080">
+    <meta property="og:image:alt" content="戰神建築資訊整合工作室主視覺，幾何建築造型">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Revit 機電建模實務：設備、管線、保溫、終端器具與設備接管的重點整理｜戰神建築資訊整合工作室">
+    <meta name="twitter:description" content="Revit 機電建模要注意什麼？整理建模前的設備用材確認、系統類型設定、立管與管徑變化、管路保溫、電纜架與風管、終端器具對齊天花板高度，以及依大樣圖完成設備接管的實務重點。">
+    <meta name="twitter:image" content="https://martinbimstudio.github.io/images/banner.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&amp;family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=Noto+Serif+TC:wght@500;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style/style.css">
+    <link rel="stylesheet" href="/style/pages.css">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://martinbimstudio.github.io/#website",
+      "url": "https://martinbimstudio.github.io/",
+      "name": "戰神建築資訊整合工作室",
+      "inLanguage": "zh-Hant-TW",
+      "publisher": {
+        "@id": "https://martinbimstudio.github.io/#org"
+      }
+    },
+    {
+      "@type": [
+        "ProfessionalService",
+        "LocalBusiness"
+      ],
+      "@id": "https://martinbimstudio.github.io/#org",
+      "name": "戰神建築資訊整合工作室",
+      "alternateName": "Martin BIM Integration Studio",
+      "url": "https://martinbimstudio.github.io/",
+      "image": "https://martinbimstudio.github.io/images/banner.jpg",
+      "email": "martin7654123@gmail.com",
+      "telephone": "+886978079502",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "東區公園街125號",
+        "addressLocality": "嘉義市",
+        "addressCountry": "TW"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Taiwan"
+        },
+        {
+          "@type": "City",
+          "name": "嘉義市"
+        },
+        {
+          "@type": "City",
+          "name": "高雄市"
+        },
+        {
+          "@type": "City",
+          "name": "台中市"
+        },
+        {
+          "@type": "City",
+          "name": "台北市"
+        }
+      ],
+      "sameAs": [
+        "https://line.me/ti/p/0ZIgjH_8kC"
+      ],
+      "founder": {
+        "@id": "https://martinbimstudio.github.io/#martin"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://martinbimstudio.github.io/#martin",
+      "name": "陳冠貿",
+      "alternateName": "Martin Chen",
+      "jobTitle": "建築師／技術總監",
+      "worksFor": {
+        "@id": "https://martinbimstudio.github.io/#org"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://martinbimstudio.github.io/articles/revit-mep-modeling-practice/#article",
+      "headline": "Revit 機電建模實務：設備、管線、保溫、終端器具與設備接管的重點整理",
+      "description": "Revit 機電建模要注意什麼？整理建模前的設備用材確認、系統類型設定、立管與管徑變化、管路保溫、電纜架與風管、終端器具對齊天花板高度，以及依大樣圖完成設備接管的實務重點。",
+      "inLanguage": "zh-Hant-TW",
+      "datePublished": "2026-12-18",
+      "dateModified": "2026-12-18",
+      "author": {
+        "@id": "https://martinbimstudio.github.io/#martin"
+      },
+      "publisher": {
+        "@id": "https://martinbimstudio.github.io/#org"
+      },
+      "image": "https://martinbimstudio.github.io/images/banner.jpg",
+      "keywords": "Revit 機電建模, 機電BIM, 管路保溫, 終端器具, BIM建模",
+      "articleSection": "建模與圖面實務",
+      "mainEntityOfPage": {
+        "@id": "https://martinbimstudio.github.io/articles/revit-mep-modeling-practice/#webpage"
+      },
+      "isPartOf": {
+        "@id": "https://martinbimstudio.github.io/articles/#webpage"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://martinbimstudio.github.io/articles/revit-mep-modeling-practice/#webpage",
+      "url": "https://martinbimstudio.github.io/articles/revit-mep-modeling-practice/",
+      "name": "Revit 機電建模實務：設備、管線、保溫、終端器具與設備接管的重點整理｜戰神建築資訊整合工作室",
+      "description": "Revit 機電建模要注意什麼？整理建模前的設備用材確認、系統類型設定、立管與管徑變化、管路保溫、電纜架與風管、終端器具對齊天花板高度，以及依大樣圖完成設備接管的實務重點。",
+      "inLanguage": "zh-Hant-TW",
+      "isPartOf": {
+        "@id": "https://martinbimstudio.github.io/#website"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首頁",
+          "item": "https://martinbimstudio.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "專欄文章",
+          "item": "https://martinbimstudio.github.io/articles/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Revit 機電建模實務：設備、管線、保溫、終端器具與設備接管的重點整理",
+          "item": "https://martinbimstudio.github.io/articles/revit-mep-modeling-practice/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+    
+</head>
+
+<body class="subpage">
+<div id="top" class="wrapper">
+<header class="header">
+    <div class="menu-btn" role="button" tabindex="0" aria-label="開啟選單"><i class="font-icon font-menu"></i></div>
+    <div class="menu-logo"><a href="/"><img src="/images/menu-logo.svg" alt="戰神建築資訊整合工作室" width="283" height="283"></a></div>
+    <div class="nav">
+        <div class="close"><a class="close-btn" href="#top" aria-label="關閉選單"><i class="font-icon font-close"></i></a></div>
+        <ul class="menu">
+            <li><a class="menu-item" href="/"><span>首頁</span></a></li><li><a class="menu-item" href="/bim-modeling/"><span>BIM建模</span></a></li><li><a class="menu-item" href="/mep-coordination/"><span>機電整合</span></a></li><li><a class="menu-item" href="/bim-consulting/"><span>BIM顧問</span></a></li><li><a class="menu-item" href="/vr-720/"><span>720度環景</span></a></li><li><a class="menu-item" href="/projects/"><span>作品實績</span></a></li><li><a class="menu-item" href="/about/"><span>關於我們</span></a></li><li><a class="menu-item" href="/talks/"><span>講座分享</span></a></li><li><a class="menu-item" href="/articles/" aria-current="page"><span>專欄文章</span></a></li><li><a class="menu-item" href="/articles/"><span>專欄文章</span></a></li><li><a class="menu-item" href="/#footer"><span>聯絡資訊</span></a></li>
+        </ul>
+    </div>
+</header>
+<main class="page-main"><nav class="crumbs" aria-label="麵包屑"><a href="/">首頁</a>／<a href="/articles/">專欄文章</a>／<span aria-current="page">Revit 機電建模實務</span></nav>
+
+<article class="post">
+<p class="cat-badge">建模與圖面實務</p>
+<h1>Revit 機電建模實務：設備、管線、保溫、終端器具與設備接管的重點整理</h1>
+<p class="post-meta">作者：陳冠貿｜戰神建築資訊整合工作室</p>
+<p>機電 BIM 模型的價值，在於它能被拿來檢討。要做到這一點，模型裡的設備、管線和器具都必須有正確的系統、尺寸、材質與高程。</p>
+<p>這篇文章從實務角度整理 Revit 機電建模的重點：從確認設備用材開始，到設備放置、管線建置、終端器具鋪設與設備接管，以及建模時常見的細節與注意事項。</p>
+
+<h2>建模的主要順序</h2>
+<figure class="dgm">
+<svg viewBox="0 0 920 170" role="img" aria-labelledby="t51" xmlns="http://www.w3.org/2000/svg"><title id="t51">機電模型建置的主要順序</title><rect width="920" height="170" fill="#141210"/><rect x="8.0" y="52" width="163.2" height="86" rx="6" fill="none" stroke="#c4a36a" stroke-width="1.6" /><circle cx="26.0" cy="70" r="11" fill="#c4a36a"/><text x="26.0" y="75" font-size="13" fill="#0c0b0a" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >1</text><text x="89.6" y="98" font-size="17" fill="#e8e2d6" text-anchor="middle" font-weight="600" font-family="'Noto Serif TC','Noto Sans TC',serif" >確認設備用材</text><text x="89.6" y="122" font-size="12.5" fill="#c4bbae" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >標單・送審資料</text><defs><marker id="ar47" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c4a36a"/></marker></defs><line x1="174.2" y1="95" x2="190.2" y2="95" stroke="#c4a36a" stroke-width="2"  marker-end="url(#ar47)"/><rect x="193.2" y="52" width="163.2" height="86" rx="6" fill="none" stroke="#c4a36a" stroke-width="1.6" /><circle cx="211.2" cy="70" r="11" fill="#c4a36a"/><text x="211.2" y="75" font-size="13" fill="#0c0b0a" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >2</text><text x="274.79999999999995" y="98" font-size="17" fill="#e8e2d6" text-anchor="middle" font-weight="600" font-family="'Noto Serif TC','Noto Sans TC',serif" >放置設備</text><text x="274.79999999999995" y="122" font-size="12.5" fill="#c4bbae" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >載入族群・定位</text><defs><marker id="ar48" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c4a36a"/></marker></defs><line x1="359.4" y1="95" x2="375.4" y2="95" stroke="#c4a36a" stroke-width="2"  marker-end="url(#ar48)"/><rect x="378.4" y="52" width="163.2" height="86" rx="6" fill="none" stroke="#c4a36a" stroke-width="1.6" /><circle cx="396.4" cy="70" r="11" fill="#c4a36a"/><text x="396.4" y="75" font-size="13" fill="#0c0b0a" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >3</text><text x="460.0" y="98" font-size="17" fill="#e8e2d6" text-anchor="middle" font-weight="600" font-family="'Noto Serif TC','Noto Sans TC',serif" >建立管線</text><text x="460.0" y="122" font-size="12.5" fill="#c4bbae" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >系統・尺寸・高程</text><defs><marker id="ar49" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c4a36a"/></marker></defs><line x1="544.5999999999999" y1="95" x2="560.5999999999999" y2="95" stroke="#c4a36a" stroke-width="2"  marker-end="url(#ar49)"/><rect x="563.5999999999999" y="52" width="163.2" height="86" rx="6" fill="none" stroke="#c4a36a" stroke-width="1.6" /><circle cx="581.5999999999999" cy="70" r="11" fill="#c4a36a"/><text x="581.5999999999999" y="75" font-size="13" fill="#0c0b0a" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >4</text><text x="645.1999999999999" y="98" font-size="17" fill="#e8e2d6" text-anchor="middle" font-weight="600" font-family="'Noto Serif TC','Noto Sans TC',serif" >鋪設終端器具</text><text x="645.1999999999999" y="122" font-size="12.5" fill="#c4bbae" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >對齊天花板</text><defs><marker id="ar50" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c4a36a"/></marker></defs><line x1="729.8" y1="95" x2="745.8" y2="95" stroke="#c4a36a" stroke-width="2"  marker-end="url(#ar50)"/><rect x="748.8" y="52" width="163.2" height="86" rx="6" fill="rgba(196,163,106,0.14)" stroke="#c4a36a" stroke-width="1.6" /><circle cx="766.8" cy="70" r="11" fill="#c4a36a"/><text x="766.8" y="75" font-size="13" fill="#0c0b0a" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >5</text><text x="830.4" y="98" font-size="17" fill="#e8e2d6" text-anchor="middle" font-weight="600" font-family="'Noto Serif TC','Noto Sans TC',serif" >設備接管</text><text x="830.4" y="122" font-size="12.5" fill="#c4bbae" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >依大樣圖連接</text></svg>
+<figcaption>先確認資料，再依序放置設備、建立管線、鋪設終端器具並完成接管。</figcaption>
+</figure>
+
+<h2>建模前：確認設備與用材</h2>
+<p>放置任何元件之前，先確認設備與用材。管材可以從工程標單查得，例如空調系統的冷卻水管與冰水管使用哪一種鋼管；設備則要取得送審資料，依照實際規格建模。</p>
+<div class="chk chk2"><p class="chk-title">建模前確認清單</p><ul><li>管路材質與使用區域是否與標單一致</li><li>設備尺寸是否依送審資料或型錄確認</li><li>管路是否有保溫需求</li><li>終端器具的型號與尺寸是否確認</li></ul></div>
+
+<h2>設備放置</h2>
+<p>將需要的設備族群載入專案，再依平面位置放置並確認安裝高程。設備族群應盡量符合實際尺寸，因為設備大小會直接影響機房配置、維修空間與搬運動線的檢討。</p>
+
+<h2>管線建置</h2>
+<h3>設定系統類型與高程</h3>
+<p>繪製管路時，要先設定正確的系統類型，再設定假設高程，沿著平面圖繪製。系統類型不只是名稱，也是後續篩選、分色與整合圖判讀的依據。</p>
+<figure class="dgm">
+<svg viewBox="0 0 920 270" role="img" aria-labelledby="t52" xmlns="http://www.w3.org/2000/svg"><title id="t52">建模時常見的系統類型代碼範例：冰水供水、冰水回水、冷卻水供水、冷卻水回水、送風、回風、排氣、電力</title><rect width="920" height="270" fill="#141210"/><text x="460" y="34" font-size="18" fill="#c4a36a" text-anchor="middle" font-weight="600" font-family="'Noto Serif TC','Noto Sans TC',serif" >建模時常見的系統類型代碼（範例）</text><rect x="24" y="60" width="204" height="74" rx="6" fill="rgba(255,255,255,0.02)" stroke="#3fb8c9" stroke-width="1.6" /><rect x="24" y="60" width="204" height="6" fill="#3fb8c9"/><text x="126" y="102" font-size="19" fill="#e8e2d6" text-anchor="middle" font-weight="600" font-family="'Noto Serif TC','Noto Sans TC',serif" >AC-CHS</text><text x="126" y="124" font-size="14" fill="#c4bbae" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >冰水供水</text><rect x="246" y="60" width="204" height="74" rx="6" fill="rgba(255,255,255,0.02)" stroke="#3fb8c9" stroke-width="1.6" /><rect x="246" y="60" width="204" height="6" fill="#3fb8c9"/><text x="348" y="102" font-size="19" fill="#e8e2d6" text-anchor="middle" font-weight="600" font-family="'Noto Serif TC','Noto Sans TC',serif" >AC-CHR</text><text x="348" y="124" font-size="14" fill="#c4bbae" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >冰水回水</text><rect x="468" y="60" width="204" height="74" rx="6" fill="rgba(255,255,255,0.02)" stroke="#2f7fbf" stroke-width="1.6" /><rect x="468" y="60" width="204" height="6" fill="#2f7fbf"/><text x="570" y="102" font-size="19" fill="#e8e2d6" text-anchor="middle" font-weight="600" font-family="'Noto Serif TC','Noto Sans TC',serif" >AC-CWS</text><text x="570" y="124" font-size="14" fill="#c4bbae" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >冷卻水供水</text><rect x="690" y="60" width="204" height="74" rx="6" fill="rgba(255,255,255,0.02)" stroke="#2f7fbf" stroke-width="1.6" /><rect x="690" y="60" width="204" height="6" fill="#2f7fbf"/><text x="792" y="102" font-size="19" fill="#e8e2d6" text-anchor="middle" font-weight="600" font-family="'Noto Serif TC','Noto Sans TC',serif" >AC-CWR</text><text x="792" y="124" font-size="14" fill="#c4bbae" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >冷卻水回水</text><rect x="24" y="152" width="204" height="74" rx="6" fill="rgba(255,255,255,0.02)" stroke="#4f8fd6" stroke-width="1.6" /><rect x="24" y="152" width="204" height="6" fill="#4f8fd6"/><text x="126" y="194" font-size="19" fill="#e8e2d6" text-anchor="middle" font-weight="600" font-family="'Noto Serif TC','Noto Sans TC',serif" >AC-SA</text><text x="126" y="216" font-size="14" fill="#c4bbae" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >送風</text><rect x="246" y="152" width="204" height="74" rx="6" fill="rgba(255,255,255,0.02)" stroke="#8fbf6a" stroke-width="1.6" /><rect x="246" y="152" width="204" height="6" fill="#8fbf6a"/><text x="348" y="194" font-size="19" fill="#e8e2d6" text-anchor="middle" font-weight="600" font-family="'Noto Serif TC','Noto Sans TC',serif" >AC-RA</text><text x="348" y="216" font-size="14" fill="#c4bbae" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >回風</text><rect x="468" y="152" width="204" height="74" rx="6" fill="rgba(255,255,255,0.02)" stroke="#b58ad6" stroke-width="1.6" /><rect x="468" y="152" width="204" height="6" fill="#b58ad6"/><text x="570" y="194" font-size="19" fill="#e8e2d6" text-anchor="middle" font-weight="600" font-family="'Noto Serif TC','Noto Sans TC',serif" >AC-EA</text><text x="570" y="216" font-size="14" fill="#c4bbae" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >排氣</text><rect x="690" y="152" width="204" height="74" rx="6" fill="rgba(255,255,255,0.02)" stroke="#e0b44a" stroke-width="1.6" /><rect x="690" y="152" width="204" height="6" fill="#e0b44a"/><text x="792" y="194" font-size="19" fill="#e8e2d6" text-anchor="middle" font-weight="600" font-family="'Noto Serif TC','Noto Sans TC',serif" >EE</text><text x="792" y="216" font-size="14" fill="#c4bbae" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >電力</text><text x="460" y="252" font-size="14" fill="#c4bbae" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >正確指定系統類型，後續的篩選與分色才會正確</text></svg>
+<figcaption>系統類型是後續篩選與分色的依據，建模時就要正確指定。</figcaption>
+</figure>
+<h3>立管</h3>
+<p>立管負責連接上下樓層。做法是選取管路末端，往上或往下繪製，並設定目標高程後套用。立管位置通常會落在管道間，建模時要一起確認管道間是否放得下。</p>
+<h3>管徑與尺寸變化</h3>
+<p>同一支管如果出現不同管徑或尺寸，可以在變化的位置分割管路，修改其中一段的尺寸後再重新連接。風管也是相同的做法。</p>
+<h3>管路保溫</h3>
+<p>先從空白標單確認管路是否有保溫需求，再選取整段管路加入隔熱層，並設定隔熱層的材質與厚度。保溫層會增加管路的外徑，在淨高與衝突檢討時必須一起考慮。</p>
+<figure class="dgm">
+<svg viewBox="0 0 920 330" role="img" aria-labelledby="t54" xmlns="http://www.w3.org/2000/svg"><title id="t54">管線建置細節：立管、管徑變化與管路保溫</title><rect width="920" height="330" fill="#141210"/><rect x="14" y="20" width="290" height="290" rx="6" fill="rgba(255,255,255,0.02)" stroke="#c4a36a" stroke-width="1.6" /><text x="159" y="50" font-size="17" fill="#e8e2d6" text-anchor="middle" font-weight="600" font-family="'Noto Serif TC','Noto Sans TC',serif" >立管：連接上下樓層</text><rect x="318" y="20" width="290" height="290" rx="6" fill="rgba(255,255,255,0.02)" stroke="#c4a36a" stroke-width="1.6" /><text x="463" y="50" font-size="17" fill="#e8e2d6" text-anchor="middle" font-weight="600" font-family="'Noto Serif TC','Noto Sans TC',serif" >管徑變化：分割後修改</text><rect x="622" y="20" width="290" height="290" rx="6" fill="rgba(255,255,255,0.02)" stroke="#c4a36a" stroke-width="1.6" /><text x="767" y="50" font-size="17" fill="#e8e2d6" text-anchor="middle" font-weight="600" font-family="'Noto Serif TC','Noto Sans TC',serif" >管路保溫：依標單確認</text><line x1="60" y1="250" x2="200" y2="250" stroke="#3fb8c9" stroke-width="8"/><line x1="200" y1="250" x2="200" y2="100" stroke="#3fb8c9" stroke-width="8"/><line x1="200" y1="100" x2="270" y2="100" stroke="#3fb8c9" stroke-width="8"/><line x1="40" y1="270" x2="290" y2="270" stroke="#7a7064" stroke-width="4"/><line x1="40" y1="80" x2="290" y2="80" stroke="#7a7064" stroke-width="4"/><text x="150" y="296" font-size="13" fill="#c4bbae" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >由管路末端往上設定高程</text><rect x="340" y="160" width="110" height="60" fill="#4f8fd6" fill-opacity="0.18" stroke="#4f8fd6" stroke-width="2"/><path d="M450 160 L480 174 L480 206 L450 220 Z" fill="#4f8fd6" fill-opacity="0.18" stroke="#4f8fd6" stroke-width="2"/><rect x="480" y="174" width="120" height="32" fill="#4f8fd6" fill-opacity="0.18" stroke="#4f8fd6" stroke-width="2"/><line x1="450" y1="140" x2="450" y2="240" stroke="#e0554d" stroke-dasharray="4 3"/><text x="450" y="132" font-size="12" fill="#e0554d" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >分割位置</text><text x="395" y="196" font-size="13" fill="#e8e2d6" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >大尺寸</text><text x="540" y="195" font-size="13" fill="#e8e2d6" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >小尺寸</text><text x="470" y="296" font-size="13" fill="#c4bbae" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >同一管路不同尺寸，分割後修正</text><rect x="640" y="166" width="230" height="48" rx="24" fill="#9ad0c8" fill-opacity="0.12" stroke="#9ad0c8" stroke-width="2" stroke-dasharray="6 4"/><rect x="652" y="178" width="206" height="24" rx="12" fill="#3fb8c9" fill-opacity="0.25" stroke="#3fb8c9" stroke-width="2"/><text x="755" y="195" font-size="13" fill="#e8e2d6" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >管路</text><defs><marker id="ar53" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#9ad0c8"/></marker></defs><line x1="800" y1="140" x2="800" y2="164" stroke="#9ad0c8" stroke-width="2"  marker-end="url(#ar53)"/><text x="760" y="134" font-size="13" fill="#9ad0c8" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >隔熱層</text><text x="755" y="296" font-size="13" fill="#c4bbae" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >材質與厚度依標單設定</text></svg>
+<figcaption>立管、變徑與保溫是管線建模最常需要處理的三個細節。</figcaption>
+</figure>
+
+<h2>電纜架與風管</h2>
+<figure class="dgm">
+<svg viewBox="0 0 920 320" role="img" aria-labelledby="t55" xmlns="http://www.w3.org/2000/svg"><title id="t55">電纜架與風管建模示意：電纜架設定服務類型，風管確認類型、系統與尺寸</title><rect width="920" height="320" fill="#141210"/><text x="230" y="34" font-size="18" fill="#c4a36a" text-anchor="middle" font-weight="600" font-family="'Noto Serif TC','Noto Sans TC',serif" >電纜架：設定服務類型</text><text x="690" y="34" font-size="18" fill="#c4a36a" text-anchor="middle" font-weight="600" font-family="'Noto Serif TC','Noto Sans TC',serif" >風管：確認類型、系統與尺寸</text><path d="M70 200 L150 120 H400 L320 200 Z" fill="#e0b44a" fill-opacity="0.12" stroke="#e0b44a" stroke-width="2"/><path d="M70 200 V180 L150 100 H400 V120" fill="none" stroke="#e0b44a" stroke-width="2"/><path d="M320 200 V180 L400 100 V120" fill="none" stroke="#e0b44a" stroke-width="2"/><line x1="100" y1="200" x2="180" y2="120" stroke="#e0b44a" stroke-width="1.2"/><line x1="140" y1="200" x2="220" y2="120" stroke="#e0b44a" stroke-width="1.2"/><line x1="180" y1="200" x2="260" y2="120" stroke="#e0b44a" stroke-width="1.2"/><line x1="220" y1="200" x2="300" y2="120" stroke="#e0b44a" stroke-width="1.2"/><line x1="260" y1="200" x2="340" y2="120" stroke="#e0b44a" stroke-width="1.2"/><line x1="300" y1="200" x2="380" y2="120" stroke="#e0b44a" stroke-width="1.2"/><rect x="120" y="240" width="220" height="40" rx="6" fill="none" stroke="#c4a36a" stroke-width="1.6" /><text x="230" y="266" font-size="15" fill="#e0b44a" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >服務類型：電力系統</text><path d="M520 190 L600 120 H870 L790 190 Z" fill="#4f8fd6" fill-opacity="0.14" stroke="#4f8fd6" stroke-width="2"/><path d="M520 190 V130 L600 60 H870 V120" fill="none" stroke="#4f8fd6" stroke-width="2"/><path d="M790 190 V130 L870 60 V120" fill="none" stroke="#4f8fd6" stroke-width="2"/><text x="690" y="160" font-size="14" fill="#e8e2d6" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >送風系統</text><rect x="580" y="240" width="220" height="40" rx="6" fill="none" stroke="#c4a36a" stroke-width="1.6" /><text x="690" y="266" font-size="15" fill="#4f8fd6" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >類型・系統・尺寸</text><line x1="460" y1="20" x2="460" y2="300" stroke="#c4a36a" stroke-opacity="0.35"/></svg>
+<figcaption>示意圖：電纜架要設定服務類型以區分系統；風管則要確認類型、系統與尺寸。</figcaption>
+</figure>
+<p>電纜架要確認類型與尺寸，設定假設高程後沿著平面繪製，並在性質中設定服務類型，例如標示為電力系統，方便後續分類。</p>
+<p>風管則要確認風管類型、系統與尺寸。相同管路出現不同尺寸時，同樣使用分割後修正再連接的方式處理。</p>
+
+<h2>終端器具與天花板高度對齊</h2>
+<p>燈具、火警探測器、空調風口等終端器具的尺寸，可以從標單和設備型錄確認。鋪設的重點在於高程：器具必須依附在正確的天花板完成面上。</p>
+<ol class="tl"><li><span class="tl-n">1</span><div><strong>確認天花板高度</strong><p>先確認該區域的天花板完成面高度。</p></div></li><li><span class="tl-n">2</span><div><strong>建立剖面圖</strong><p>建立剖面圖，準備檢查與設定高程。</p></div></li><li><span class="tl-n">3</span><div><strong>建立參考平面</strong><p>在天花板完成面的高度建立參考平面，並命名以便日後查找。</p></div></li><li><span class="tl-n">4</span><div><strong>放置在工作平面上</strong><p>選擇器具並設定放置在工作平面上，再選取設定好的參考平面。</p></div></li><li><span class="tl-n">5</span><div><strong>依平面位置放置</strong><p>依照平面圖位置放置器具，並在剖面圖中檢查是否依附天花板完成面。</p></div></li></ol>
+<figure class="dgm">
+<svg viewBox="0 0 920 340" role="img" aria-labelledby="t56" xmlns="http://www.w3.org/2000/svg"><title id="t56">剖面示意：探測器應依附在天花板完成面，常見錯誤是懸空或高程不對</title><rect width="920" height="340" fill="#141210"/><rect x="60" y="40" width="800" height="14" fill="#5d554b"/><rect x="60" y="54" width="30" height="50" fill="#5d554b"/><rect x="830" y="54" width="30" height="50" fill="#5d554b"/><line x1="60" y1="220" x2="860" y2="220" stroke="#c4a36a" stroke-width="2"/><text x="70" y="214" font-size="13" fill="#c4a36a" text-anchor="start" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >天花板完成面</text><line x1="60" y1="212" x2="860" y2="212" stroke="#8fbf6a" stroke-dasharray="8 5"/><text x="850" y="204" font-size="13" fill="#8fbf6a" text-anchor="end" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >命名後的參考平面</text><circle cx="260" cy="228" r="13" fill="#d9534f" fill-opacity="0.55" stroke="#d9534f" stroke-width="2"/><text x="260" y="268" font-size="13" fill="#8fbf6a" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >正確：依附天花板</text><circle cx="520" cy="170" r="13" fill="#d9534f" fill-opacity="0.25" stroke="#d9534f" stroke-width="2" stroke-dasharray="4 3"/><line x1="520" y1="184" x2="520" y2="218" stroke="#e0554d" stroke-dasharray="3 3"/><text x="520" y="150" font-size="13" fill="#e0554d" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >錯誤：懸在半空</text><circle cx="720" cy="190" r="13" fill="#d9534f" fill-opacity="0.25" stroke="#d9534f" stroke-width="2" stroke-dasharray="4 3"/><text x="720" y="170" font-size="13" fill="#e0554d" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >錯誤：高程不對</text><rect x="60" y="310" width="800" height="12" fill="#5d554b"/><text x="460" y="300" font-size="14" fill="#c4bbae" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >在剖面圖中檢查探測器與燈具的高程</text></svg>
+<figcaption>示意圖：以命名清楚的參考平面作為工作平面，可以讓終端器具準確落在天花板完成面。</figcaption>
+</figure>
+<p>如果放置後在平面圖上看不到燈具或器具，通常是視圖範圍設定不足，到視圖性質中調整視圖範圍即可。</p>
+
+<h2>設備與管路連接</h2>
+<p>送風機、空調水泵等設備，要依照發包大樣圖的配置與風管、管路連接。大樣圖會交代閥件、過濾器、軟接等配件的位置與順序。</p>
+<figure class="dgm">
+<svg viewBox="0 0 920 300" role="img" aria-labelledby="t57" xmlns="http://www.w3.org/2000/svg"><title id="t57">空調水泵配管示意：水泵兩側配置關斷閥、軟接、逆止閥與過濾器</title><rect width="920" height="300" fill="#141210"/><text x="460" y="34" font-size="18" fill="#c4a36a" text-anchor="middle" font-weight="600" font-family="'Noto Serif TC','Noto Sans TC',serif" >空調水泵配管：依大樣圖連接閥件與配件</text><line x1="40" y1="160" x2="880" y2="160" stroke="#3fb8c9" stroke-width="6"/><path d="M122 142 L158 178 L158 142 L122 178 Z" fill="#141210" stroke="#e8e2d6" stroke-width="2"/><text x="140" y="215" font-size="13" fill="#c4bbae" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >關斷閥</text><rect x="230" y="146" width="34" height="28" fill="none" stroke="#c4a36a" stroke-width="2"/><path d="M236 146 q4 14 0 28" fill="none" stroke="#c4a36a"/><path d="M245 146 q4 14 0 28" fill="none" stroke="#c4a36a"/><path d="M254 146 q4 14 0 28" fill="none" stroke="#c4a36a"/><text x="247" y="215" font-size="13" fill="#c4bbae" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >軟接</text><circle cx="420" cy="160" r="48" fill="#3fb8c9" fill-opacity="0.2" stroke="#3fb8c9" stroke-width="2.5"/><path d="M400 136 L448 160 L400 184 Z" fill="#3fb8c9" fill-opacity="0.6"/><text x="420" y="232" font-size="14" fill="#e8e2d6" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >水泵</text><rect x="390" y="214" width="0" height="0"/><rect x="360" y="208" width="120" height="0" /><rect x="350" y="236" width="140" height="0"/><circle cx="560" cy="160" r="16" fill="#141210" stroke="#e8e2d6" stroke-width="2"/><text x="560" y="215" font-size="13" fill="#c4bbae" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >逆止閥</text><path d="M640 160 L670 160 L690 190" fill="none" stroke="#e8e2d6" stroke-width="3"/><line x1="620" y1="160" x2="700" y2="160" stroke="#3fb8c9" stroke-width="6"/><text x="670" y="222" font-size="13" fill="#c4bbae" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >Y 型過濾器</text><path d="M772 142 L808 178 L808 142 L772 178 Z" fill="#141210" stroke="#e8e2d6" stroke-width="2"/><text x="790" y="215" font-size="13" fill="#c4bbae" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >關斷閥</text><rect x="60" y="262" width="800" height="10" fill="#5d554b"/><text x="460" y="290" font-size="12" fill="#c4bbae" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >基礎座</text></svg>
+<figcaption>示意圖：設備接管要依發包大樣圖配置閥件與配件，並保留維修所需的空間。</figcaption>
+</figure>
+<p>接管方式會影響日後維修時能否拆卸設備，因此建模時應一併考慮閥件位置與維修空間。</p>
+
+<h2>建模常見注意事項</h2>
+<div class="twrap"><table class="vtable"><thead><tr><th>項目</th><th>注意事項</th></tr></thead><tbody><tr><td>系統類型</td><td>每段管線都要指定正確的系統類型，否則分色與統計會出錯</td></tr><tr><td>高程</td><td>管線與器具的高程要對應樓層與天花板，避免懸空或穿出樓板</td></tr><tr><td>保溫</td><td>有保溫的管路要把隔熱層厚度納入尺寸</td></tr><tr><td>變徑</td><td>尺寸變化處要正確分割與連接，避免管路斷開</td></tr><tr><td>設備尺寸</td><td>依送審資料建模，避免使用與實際不符的尺寸</td></tr><tr><td>接管</td><td>依大樣圖配置閥件與配件</td></tr></tbody></table></div>
+
+<h2>把模型做到可以檢討的程度</h2>
+<p>戰神建築資訊整合工作室依確認過的圖說、標單與設備資料建置機電模型，並處理系統分類、高程、保溫與接管等細節，讓模型能直接用於衝突檢討與整合出圖。</p>
+<p>服務內容請見<a href="/bim-modeling/">BIM建模</a>；建模完成後的系統分色，請見<a href="/articles/revit-view-templates-system-colors/">視圖樣板與系統分色</a>。</p>
+<p class="post-cta-line">想了解你的案子適合從哪個階段開始？歡迎<a href="#footer">與我們聯絡</a>，告訴我們目前的圖說與進度，我們會協助評估整合範圍。</p>
+<p class="related">同分類文章：<a href="/articles/">專欄文章列表</a><a href="/articles/mep-bim-model-building/">機電 BIM 模型建置重點</a><a href="/articles/cad-cleanup-revit-setup/">CAD 清圖與 Revit 底圖設定</a><a href="/articles/revit-view-templates-system-colors/">視圖樣板與系統分色</a></p>
+<p class="related">其他文章：<a href="/articles/mep-bim-integration-workflow/">機電 BIM 整合是什麼</a><a href="/articles/drawing-review-and-modeling-preparation/">機電 BIM 建模前的準備</a><a href="/articles/mep-drawing-review-clash-detection/">管線衝突檢討在看什麼</a><a href="/articles/common-clash-scenarios/">常見衝突情境與解決方式</a><a href="/articles/csd-drawings-openings-plant-room/">CSD 整合圖、穿樑開孔與機房規劃</a><a href="/articles/mep-construction-detail-checklist/">機電施工細節檢核清單</a></p>
+</article>
+
+<aside class="cta">
+    <h2>聯絡取得報價</h2>
+    <p>來信 <a href="mailto:martin7654123@gmail.com">martin7654123@gmail.com</a>，或從 LINE 加入好友。電話 <a href="tel:0978079502">0978079502</a>，週一至週五 09:00～18:00（中午 12:00–13:30 休息）。地址在嘉義市東區公園街125號。</p>
+    <div class="cta-actions">
+        <a href="mailto:martin7654123@gmail.com?subject=%E5%8F%96%E5%BE%97%E5%A0%B1%E5%83%B9">來信取得報價</a>
+        <a href="https://line.me/ti/p/0ZIgjH_8kC" target="_blank" rel="noopener noreferrer">加入 LINE</a>
+    </div>
+</aside>
+
+
+
+</main>
+<div class="rightfloat">
+    <ul>
+        <li><a class="line-btn" href="https://line.me/ti/p/0ZIgjH_8kC" target="_blank" rel="noopener noreferrer"><i class="font-icon icon-line"></i><b>加入好友</b></a></li>
+        <li><a class="call-btn" href="tel:0978079502"><i class="font-icon icon-call"></i><b>來電諮詢</b></a></li>
+        <li><a class="quotation-btn" href="mailto:martin7654123@gmail.com?subject=%E5%8F%96%E5%BE%97%E5%A0%B1%E5%83%B9"><i class="font-icon icon-quotation"></i><b>取得報價</b></a></li>
+        <li class="gotop"><a class="gotop-btn" href="#top"><i class="font-icon icon-gotop"></i></a></li>
+    </ul>
+</div>
+<div id="footer" class="footer">
+    <div class="foot-logo"><img src="/images/foot-logo.png" alt="戰神建築資訊整合工作室" width="135" height="154" loading="lazy"></div>
+    <div class="foot-info">
+        <p class="numeral">聯絡</p>
+        <div class="title">戰神建築資訊整合工作室</div>
+        <ul>
+            <li><div class="tit">信箱：</div><div class="txt"><a href="mailto:martin7654123@gmail.com">martin7654123@gmail.com</a></div></li>
+            <li><div class="tit">地址：</div><div class="txt">嘉義市東區公園街125號</div></li>
+            <li><div class="tit">電話：</div><div class="txt"><a href="tel:0978079502">0978079502</a></div></li>
+            <li><div class="tit">時間：</div><div class="txt">週一至週五 09:00～18:00（12:00–13:30 休息）</div></li>
+        </ul>
+    </div>
+    <div class="copy"><p>Copyright © 2023 | BIM Inc. | All Rights Reserved.</p></div>
+</div>
+</div>
+<script src="/script/site.js" defer></script>
+</body>
+</html>

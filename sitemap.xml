@@ -42,32 +42,57 @@
   </url>
   <url>
     <loc>https://martinbimstudio.github.io/articles/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
   </url>
   <url>
     <loc>https://martinbimstudio.github.io/articles/mep-bim-integration-workflow/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
   </url>
   <url>
     <loc>https://martinbimstudio.github.io/articles/drawing-review-and-modeling-preparation/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
   </url>
   <url>
     <loc>https://martinbimstudio.github.io/articles/mep-bim-model-building/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
   </url>
   <url>
     <loc>https://martinbimstudio.github.io/articles/mep-drawing-review-clash-detection/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
   </url>
   <url>
     <loc>https://martinbimstudio.github.io/articles/csd-drawings-openings-plant-room/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://martinbimstudio.github.io/articles/cad-cleanup-revit-setup/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://martinbimstudio.github.io/articles/revit-mep-modeling-practice/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://martinbimstudio.github.io/articles/revit-view-templates-system-colors/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://martinbimstudio.github.io/articles/common-clash-scenarios/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://martinbimstudio.github.io/articles/mep-construction-detail-checklist/</loc>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
   </url>
 </urlset>

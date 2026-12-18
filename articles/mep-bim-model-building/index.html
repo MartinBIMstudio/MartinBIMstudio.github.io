@@ -107,7 +107,7 @@
       "description": "機電 BIM 模型怎麼建？說明以建築模型建立樓層、連結清圖底圖、確認設備與用材、放置設備與繪製管線、鋪設燈具與探測器、連接設備管路，以及用篩選規則製作系統分色視圖樣板。",
       "inLanguage": "zh-Hant-TW",
       "datePublished": "2026-12-17",
-      "dateModified": "2026-12-17",
+      "dateModified": "2026-12-18",
       "author": {
         "@id": "https://martinbimstudio.github.io/#martin"
       },
@@ -116,6 +116,7 @@
       },
       "image": "https://martinbimstudio.github.io/images/banner.jpg",
       "keywords": "機電BIM, BIM建模, Revit 機電模型, 系統分類, BIM 機電整合",
+      "articleSection": "建模與圖面實務",
       "mainEntityOfPage": {
         "@id": "https://martinbimstudio.github.io/articles/mep-bim-model-building/#webpage"
       },
@@ -171,52 +172,70 @@
     <div class="nav">
         <div class="close"><a class="close-btn" href="#top" aria-label="關閉選單"><i class="font-icon font-close"></i></a></div>
         <ul class="menu">
-            <li><a class="menu-item" href="/"><span>首頁</span></a></li><li><a class="menu-item" href="/bim-modeling/"><span>BIM建模</span></a></li><li><a class="menu-item" href="/mep-coordination/"><span>機電整合</span></a></li><li><a class="menu-item" href="/bim-consulting/"><span>BIM顧問</span></a></li><li><a class="menu-item" href="/vr-720/"><span>720度環景</span></a></li><li><a class="menu-item" href="/projects/"><span>作品實績</span></a></li><li><a class="menu-item" href="/about/"><span>關於我們</span></a></li><li><a class="menu-item" href="/talks/"><span>講座分享</span></a></li><li><a class="menu-item" href="/articles/" aria-current="page"><span>專欄文章</span></a></li><li><a class="menu-item" href="/#footer"><span>聯絡資訊</span></a></li>
+            <li><a class="menu-item" href="/"><span>首頁</span></a></li><li><a class="menu-item" href="/bim-modeling/"><span>BIM建模</span></a></li><li><a class="menu-item" href="/mep-coordination/"><span>機電整合</span></a></li><li><a class="menu-item" href="/bim-consulting/"><span>BIM顧問</span></a></li><li><a class="menu-item" href="/vr-720/"><span>720度環景</span></a></li><li><a class="menu-item" href="/projects/"><span>作品實績</span></a></li><li><a class="menu-item" href="/about/"><span>關於我們</span></a></li><li><a class="menu-item" href="/talks/"><span>講座分享</span></a></li><li><a class="menu-item" href="/articles/" aria-current="page"><span>專欄文章</span></a></li><li><a class="menu-item" href="/articles/"><span>專欄文章</span></a></li><li><a class="menu-item" href="/#footer"><span>聯絡資訊</span></a></li>
         </ul>
     </div>
 </header>
-<main class="page-main"><nav class="crumbs" aria-label="麵包屑"><a href="/">首頁</a>／<a href="/articles/">專欄文章</a>／<span aria-current="page">機電 BIM 模型建置重點：設備、管線、終端器具與系統分色樣板</span></nav>
+<main class="page-main"><nav class="crumbs" aria-label="麵包屑"><a href="/">首頁</a>／<a href="/articles/">專欄文章</a>／<span aria-current="page">機電 BIM 模型建置重點</span></nav>
 
 <article class="post">
+<p class="cat-badge">建模與圖面實務</p>
 <h1>機電 BIM 模型建置重點：設備、管線、終端器具與系統分色樣板</h1>
 <p class="post-meta">作者：陳冠貿｜戰神建築資訊整合工作室</p>
-<p>準備工作完成後，就進入機電 BIM 模型建置。這個階段不只是把圖面上的線「畫成立體」，而是要讓模型裡的每一個設備、每一段管線都有正確的系統、尺寸、材質與高程，後面的管線衝突檢討和整合圖才能有可靠的依據。這篇文章說明機電模型建置的主要步驟與注意事項。</p>
+<p>準備工作完成後，就進入機電 BIM 模型建置。</p>
+<p>這個階段不只是把圖面上的線「畫成立體」，而是要讓模型裡的每一個設備、每一段管線都有正確的系統、尺寸、材質與高程，後面的管線衝突檢討和整合圖才能有可靠的依據。</p>
+<p>這篇文章說明機電模型建置的主要步驟與注意事項。</p>
 
 <h2>載入建築模型並建立樓層平面</h2>
-<p>機電模型通常以建築模型為基礎。做法是把建築模型以連結的方式載入，再透過複製與監視功能，把建築的樓層複製到機電模型中，確保兩邊的樓層高程一致。接著依樓層建立樓板平面圖，作為後續建模的工作視圖。</p>
+<p>機電模型通常以建築模型為基礎。做法是把建築模型以連結的方式載入，再透過複製與監視功能，把建築的樓層複製到機電模型中，確保兩邊的樓層高程一致。</p>
+<p>接著依樓層建立樓板平面圖，作為後續建模的工作視圖。</p>
+<figure class="dgm">
+<svg viewBox="0 0 920 360" role="img" aria-labelledby="t26" xmlns="http://www.w3.org/2000/svg"><title id="t26">以建築模型的樓層為基礎，在機電模型中複製樓層，並依系統建立工作視圖</title><rect width="920" height="360" fill="#141210"/><text x="220" y="34" font-size="18" fill="#c4a36a" text-anchor="middle" font-weight="600" font-family="'Noto Serif TC','Noto Sans TC',serif" >建築模型：樓層</text><text x="700" y="34" font-size="18" fill="#c4a36a" text-anchor="middle" font-weight="600" font-family="'Noto Serif TC','Noto Sans TC',serif" >機電模型：複製樓層並依系統分視圖</text><line x1="60" y1="80" x2="380" y2="80" stroke="#7a7064" stroke-width="6"/><text x="66" y="72" font-size="13" fill="#c4bbae" text-anchor="start" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >屋頂層</text><line x1="40" y1="80" x2="56" y2="80" stroke="#c4a36a"/><line x1="60" y1="160" x2="380" y2="160" stroke="#7a7064" stroke-width="6"/><text x="66" y="152" font-size="13" fill="#c4bbae" text-anchor="start" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >二層</text><line x1="40" y1="160" x2="56" y2="160" stroke="#c4a36a"/><line x1="60" y1="240" x2="380" y2="240" stroke="#7a7064" stroke-width="6"/><text x="66" y="232" font-size="13" fill="#c4bbae" text-anchor="start" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >一層</text><line x1="40" y1="240" x2="56" y2="240" stroke="#c4a36a"/><line x1="40" y1="60" x2="40" y2="270" stroke="#c4a36a"/><defs><marker id="ar25" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c4a36a"/></marker></defs><line x1="392" y1="170" x2="520" y2="170" stroke="#c4a36a" stroke-width="2"  marker-end="url(#ar25)"/><text x="456" y="156" font-size="13" fill="#c4a36a" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >複製／監視</text><line x1="560" y1="64" x2="860" y2="64" stroke="#4f8fd6" stroke-width="3"/><line x1="560" y1="80" x2="860" y2="80" stroke="#5aa9e6" stroke-width="3"/><line x1="560" y1="96" x2="860" y2="96" stroke="#e0b44a" stroke-width="3"/><text x="566" y="56" font-size="13" fill="#c4bbae" text-anchor="start" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >屋頂層</text><line x1="560" y1="144" x2="860" y2="144" stroke="#4f8fd6" stroke-width="3"/><line x1="560" y1="160" x2="860" y2="160" stroke="#5aa9e6" stroke-width="3"/><line x1="560" y1="176" x2="860" y2="176" stroke="#e0b44a" stroke-width="3"/><text x="566" y="136" font-size="13" fill="#c4bbae" text-anchor="start" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >二層</text><line x1="560" y1="224" x2="860" y2="224" stroke="#4f8fd6" stroke-width="3"/><line x1="560" y1="240" x2="860" y2="240" stroke="#5aa9e6" stroke-width="3"/><line x1="560" y1="256" x2="860" y2="256" stroke="#e0b44a" stroke-width="3"/><text x="566" y="216" font-size="13" fill="#c4bbae" text-anchor="start" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >一層</text><text x="700" y="320" font-size="14" fill="#c4bbae" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >同一樓層依系統分成不同工作視圖</text><text x="220" y="320" font-size="14" fill="#c4bbae" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >樓層高程與建築模型一致</text></svg>
+<figcaption>先讓機電模型的樓層高程與建築模型一致，再依系統分視圖，是建模的第一步。</figcaption>
+</figure>
 
 <h2>連結清圖底圖並依系統分類</h2>
-<p>清圖完成的 CAD 底圖會連結到對應的樓層平面。匯入時要注意圖紙的單位與定位設定，完成後可以把底圖改成半色調顯示，讓模型中的管線更容易辨識。為了方便各系統作業，可以複製樓層平面並以系統別命名，同時設定視圖的領域，讓每個系統都有自己的工作視圖。</p>
+<p>清圖完成的 CAD 底圖會連結到對應的樓層平面。匯入時要注意圖紙的單位與定位設定，完成後可以把底圖改成半色調顯示，讓模型中的管線更容易辨識。</p>
+<p>為了方便各系統作業，可以複製樓層平面並以系統別命名，同時設定視圖的領域，讓每個系統都有自己的工作視圖。</p>
 
 <h2>建模前確認設備與用材</h2>
-<p>放置元件前，要再次確認設備與用材。例如從標單中查得空調用管路的材質與使用區域，並取得設備的送審資料，依照實際規格建模。設備尺寸若與設計圖不同，會直接影響機房配置與淨高，因此要以確認過的資料為準。</p>
+<p>放置元件前，要再次確認設備與用材。例如從標單中查得空調用管路的材質與使用區域，並取得設備的送審資料，依照實際規格建模。</p>
+<p>設備尺寸若與設計圖不同，會直接影響機房配置與淨高，因此要以確認過的資料為準。</p>
 
 <h2>放置設備並建立管線</h2>
 <h3>設備放置</h3>
 <p>將需要的設備族群載入模型，依平面位置放置，並確認安裝高程。</p>
 <h3>管路、線槽架與風管</h3>
-<p>繪製管線時，要設定正確的系統類型與假設高程，再沿著平面圖繪製。幾個常見的細節：</p>
-<ul class="fit">
-<li><strong>立管</strong>：從管路末端延伸並設定目標高程，建立上下樓層之間的立管。</li>
-<li><strong>管徑變化</strong>：同一支管出現不同管徑時，在變徑位置分割管路、修改尺寸後再重新連接。</li>
-<li><strong>管路保溫</strong>：先從標單確認管路是否有保溫需求，再為管路加入指定材質與厚度的隔熱層。</li>
-<li><strong>線槽架</strong>：確認類型與尺寸後繪製，並設定服務類型，區分電力或其他系統。</li>
-<li><strong>風管</strong>：確認風管類型、系統與尺寸，同樣要注意管徑變化處的分割與連接。</li>
-</ul>
+<p>繪製管線時，要設定正確的系統類型與假設高程，再沿著平面圖繪製。</p>
+<figure class="dgm">
+<svg viewBox="0 0 920 330" role="img" aria-labelledby="t28" xmlns="http://www.w3.org/2000/svg"><title id="t28">管線建置細節：立管、管徑變化與管路保溫</title><rect width="920" height="330" fill="#141210"/><rect x="14" y="20" width="290" height="290" rx="6" fill="rgba(255,255,255,0.02)" stroke="#c4a36a" stroke-width="1.6" /><text x="159" y="50" font-size="17" fill="#e8e2d6" text-anchor="middle" font-weight="600" font-family="'Noto Serif TC','Noto Sans TC',serif" >立管：連接上下樓層</text><rect x="318" y="20" width="290" height="290" rx="6" fill="rgba(255,255,255,0.02)" stroke="#c4a36a" stroke-width="1.6" /><text x="463" y="50" font-size="17" fill="#e8e2d6" text-anchor="middle" font-weight="600" font-family="'Noto Serif TC','Noto Sans TC',serif" >管徑變化：分割後修改</text><rect x="622" y="20" width="290" height="290" rx="6" fill="rgba(255,255,255,0.02)" stroke="#c4a36a" stroke-width="1.6" /><text x="767" y="50" font-size="17" fill="#e8e2d6" text-anchor="middle" font-weight="600" font-family="'Noto Serif TC','Noto Sans TC',serif" >管路保溫：依標單確認</text><line x1="60" y1="250" x2="200" y2="250" stroke="#3fb8c9" stroke-width="8"/><line x1="200" y1="250" x2="200" y2="100" stroke="#3fb8c9" stroke-width="8"/><line x1="200" y1="100" x2="270" y2="100" stroke="#3fb8c9" stroke-width="8"/><line x1="40" y1="270" x2="290" y2="270" stroke="#7a7064" stroke-width="4"/><line x1="40" y1="80" x2="290" y2="80" stroke="#7a7064" stroke-width="4"/><text x="150" y="296" font-size="13" fill="#c4bbae" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >由管路末端往上設定高程</text><rect x="340" y="160" width="110" height="60" fill="#4f8fd6" fill-opacity="0.18" stroke="#4f8fd6" stroke-width="2"/><path d="M450 160 L480 174 L480 206 L450 220 Z" fill="#4f8fd6" fill-opacity="0.18" stroke="#4f8fd6" stroke-width="2"/><rect x="480" y="174" width="120" height="32" fill="#4f8fd6" fill-opacity="0.18" stroke="#4f8fd6" stroke-width="2"/><line x1="450" y1="140" x2="450" y2="240" stroke="#e0554d" stroke-dasharray="4 3"/><text x="450" y="132" font-size="12" fill="#e0554d" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >分割位置</text><text x="395" y="196" font-size="13" fill="#e8e2d6" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >大尺寸</text><text x="540" y="195" font-size="13" fill="#e8e2d6" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >小尺寸</text><text x="470" y="296" font-size="13" fill="#c4bbae" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >同一管路不同尺寸，分割後修正</text><rect x="640" y="166" width="230" height="48" rx="24" fill="#9ad0c8" fill-opacity="0.12" stroke="#9ad0c8" stroke-width="2" stroke-dasharray="6 4"/><rect x="652" y="178" width="206" height="24" rx="12" fill="#3fb8c9" fill-opacity="0.25" stroke="#3fb8c9" stroke-width="2"/><text x="755" y="195" font-size="13" fill="#e8e2d6" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >管路</text><defs><marker id="ar27" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#9ad0c8"/></marker></defs><line x1="800" y1="140" x2="800" y2="164" stroke="#9ad0c8" stroke-width="2"  marker-end="url(#ar27)"/><text x="760" y="134" font-size="13" fill="#9ad0c8" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >隔熱層</text><text x="755" y="296" font-size="13" fill="#c4bbae" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >材質與厚度依標單設定</text></svg>
+<figcaption>立管、變徑與保溫是管線建模最常需要處理的三個細節。</figcaption>
+</figure>
+<div class="vcards vc2"><div class="vcard"><h3>立管</h3><p>從管路末端延伸並設定目標高程，建立上下樓層之間的立管。</p></div><div class="vcard"><h3>管徑變化</h3><p>同一支管出現不同管徑時，在變徑位置分割管路、修改尺寸後再重新連接。</p></div><div class="vcard"><h3>管路保溫</h3><p>先從標單確認是否有保溫需求，再加入指定材質與厚度的隔熱層。</p></div><div class="vcard"><h3>線槽架</h3><p>確認類型與尺寸後繪製，並設定服務類型，區分電力或其他系統。</p></div><div class="vcard"><h3>風管</h3><p>確認風管類型、系統與尺寸，同樣要注意尺寸變化處的分割與連接。</p></div><div class="vcard"><h3>系統類型</h3><p>冰水供水、冰水回水、冷卻水等管路要指定正確的系統類型，後續分色才會正確。</p></div></div>
 
 <h2>終端器具鋪設</h2>
-<p>燈具、火警探測器、空調風口等終端器具的尺寸，可以從標單和設備型錄確認。鋪設時最重要的是高程：器具必須依附在正確的天花板完成面上。做法是先確認該區的天花板完成面高度，在剖面圖中檢查高程；需要時建立參考平面作為工作平面，再把器具放置在工作平面上，並檢查器具是否確實貼齊天花板。如果放置後在平面圖上看不到器具，通常是視圖範圍設定不足，調整視圖範圍即可。</p>
+<p>燈具、火警探測器、空調風口等終端器具的尺寸，可以從標單和設備型錄確認。鋪設時最重要的是高程：器具必須依附在正確的天花板完成面上。</p>
+<figure class="dgm">
+<svg viewBox="0 0 920 340" role="img" aria-labelledby="t29" xmlns="http://www.w3.org/2000/svg"><title id="t29">剖面示意：燈具與探測器依附在天花板完成面，並以參考平面控制高程</title><rect width="920" height="340" fill="#141210"/><rect x="60" y="40" width="800" height="14" fill="#5d554b"/><rect x="60" y="54" width="34" height="60" fill="#5d554b"/><rect x="826" y="54" width="34" height="60" fill="#5d554b"/><line x1="60" y1="210" x2="860" y2="210" stroke="#c4a36a" stroke-width="2"/><text x="70" y="204" font-size="13" fill="#c4a36a" text-anchor="start" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >天花板完成面</text><line x1="60" y1="204" x2="860" y2="204" stroke="#8fbf6a" stroke-dasharray="8 5"/><text x="850" y="196" font-size="13" fill="#8fbf6a" text-anchor="end" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >參考平面（工作平面）</text><rect x="200" y="210" width="70" height="12" fill="#e0b44a" fill-opacity="0.6" stroke="#e0b44a"/><rect x="420" y="210" width="70" height="12" fill="#e0b44a" fill-opacity="0.6" stroke="#e0b44a"/><text x="235" y="244" font-size="13" fill="#e0b44a" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >燈具</text><circle cx="640" cy="218" r="12" fill="#d9534f" fill-opacity="0.5" stroke="#d9534f" stroke-width="2"/><text x="640" y="252" font-size="13" fill="#d9534f" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >探測器</text><line x1="790" y1="54" x2="790" y2="210" stroke="#c4bbae" stroke-width="1.4"/><line x1="784" y1="54" x2="796" y2="54" stroke="#c4bbae" stroke-width="1.4"/><line x1="784" y1="210" x2="796" y2="210" stroke="#c4bbae" stroke-width="1.4"/><text x="798" y="137.0" font-size="13" fill="#c4bbae" text-anchor="start" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >樓層至天花板高度</text><rect x="60" y="310" width="800" height="12" fill="#5d554b"/><text x="460" y="296" font-size="14" fill="#c4bbae" text-anchor="middle" font-weight="normal" font-family="'Noto Serif TC','Noto Sans TC',serif" >剖面圖中檢查器具是否貼齊天花板完成面</text></svg>
+<figcaption>終端器具的高程要用剖面圖確認，確保燈具與探測器確實依附在天花板完成面。</figcaption>
+</figure>
+<p>做法是先確認該區的天花板完成面高度，在剖面圖中檢查高程；需要時建立參考平面作為工作平面，再把器具放置在工作平面上。</p>
+<p>如果放置後在平面圖上看不到器具，通常是視圖範圍設定不足，調整視圖範圍即可。</p>
 
 <h2>設備與管路連接</h2>
-<p>送風機、空調水泵等設備必須依照發包大樣圖的配置，與風管、管路正確連接，包括閥件、軟接和配件的位置。設備與管路的連接方式會影響日後的維修空間與施工可行性，因此要對照大樣圖確認。</p>
+<p>送風機、空調水泵等設備必須依照發包大樣圖的配置，與風管、管路正確連接，包括閥件、過濾器、軟接和配件的位置。</p>
+<p>設備與管路的連接方式會影響日後的維修空間與施工可行性，因此要對照大樣圖確認。</p>
 
 <h2>製作系統分色視圖樣板</h2>
-<p>系統一多，模型畫面很快就會變得難以閱讀。視圖樣板可以統一圖面的顯示方式，並透過篩選規則讓不同系統以不同顏色呈現。例如空調系統可以分成送風、迴風、排氣、冰水回水等，依系統類型建立篩選條件，再依照分色計畫表指定顏色。完成後的總套樣板，可以套用到各樓層的整合視圖，讓檢討會議中的每個系統都一目了然。</p>
+<p>系統一多，模型畫面很快就會變得難以閱讀。視圖樣板可以統一圖面的顯示方式，並透過篩選規則讓不同系統以不同顏色呈現。</p>
+<p>例如空調系統可以分成送風、迴風、排氣、冰水回水等，依系統類型建立篩選條件，再依照分色計畫表指定顏色。詳細做法請見<a href="/articles/revit-view-templates-system-colors/">視圖樣板與系統分色</a>。</p>
 
 <h2>好的模型，是整合檢討的基礎</h2>
-<p>戰神建築資訊整合工作室依確認過的圖說與規格建置機電 BIM 模型，並整理系統分類與視圖樣板，讓模型能直接用於後續的管線衝突檢討與整合出圖。更多說明請見<a href="/bim-modeling/">BIM建模</a>與<a href="/mep-coordination/">機電整合</a>。</p>
+<p>戰神建築資訊整合工作室依確認過的圖說與規格建置機電 BIM 模型，並整理系統分類與視圖樣板，讓模型能直接用於後續的管線衝突檢討與整合出圖。</p>
+<p>更多說明請見<a href="/bim-modeling/">BIM建模</a>與<a href="/mep-coordination/">機電整合</a>；建模操作的細節也可以參考<a href="/articles/revit-mep-modeling-practice/">Revit 機電建模實務</a>。</p>
 <p class="post-cta-line">想了解你的案子適合從哪個階段開始？歡迎<a href="#footer">與我們聯絡</a>，告訴我們目前的圖說與進度，我們會協助評估整合範圍。</p>
-<p class="related">延伸閱讀：<a href="/articles/">專欄文章列表</a><a href="/articles/mep-bim-integration-workflow/">機電 BIM 整合是什麼</a><a href="/articles/drawing-review-and-modeling-preparation/">機電 BIM 建模前的準備</a><a href="/articles/mep-drawing-review-clash-detection/">管線衝突檢討在看什麼</a><a href="/articles/csd-drawings-openings-plant-room/">CSD 整合圖、穿樑開孔與機房規劃</a></p>
+<p class="related">同分類文章：<a href="/articles/">專欄文章列表</a><a href="/articles/cad-cleanup-revit-setup/">CAD 清圖與 Revit 底圖設定</a><a href="/articles/revit-mep-modeling-practice/">Revit 機電建模實務</a><a href="/articles/revit-view-templates-system-colors/">視圖樣板與系統分色</a></p>
+<p class="related">其他文章：<a href="/articles/mep-bim-integration-workflow/">機電 BIM 整合是什麼</a><a href="/articles/drawing-review-and-modeling-preparation/">機電 BIM 建模前的準備</a><a href="/articles/mep-drawing-review-clash-detection/">管線衝突檢討在看什麼</a><a href="/articles/common-clash-scenarios/">常見衝突情境與解決方式</a><a href="/articles/csd-drawings-openings-plant-room/">CSD 整合圖、穿樑開孔與機房規劃</a><a href="/articles/mep-construction-detail-checklist/">機電施工細節檢核清單</a></p>
 </article>
 
 <aside class="cta">
