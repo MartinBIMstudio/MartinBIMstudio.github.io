@@ -77,13 +77,23 @@ $(function () {
         nodes.forEach(function (el) { el.classList.add("in"); });
         return;
     }
+    // threshold is a ratio of the element itself, so a section much taller than the
+    // screen (e.g. #portfolio stacked in one column on phones) can never reach 0.12
+    // and would stay invisible. Treat such tall blocks as shown once a screen-sized
+    // slice of them is visible.
     var observer = new IntersectionObserver(function (entries) {
         entries.forEach(function (entry) {
-            if (entry.isIntersecting) {
+            if (!entry.isIntersecting) return;
+            var rootH = entry.rootBounds ? entry.rootBounds.height : window.innerHeight;
+            var tall = entry.boundingClientRect.height * 0.12 > rootH * 0.5;
+            var show = tall
+                ? entry.intersectionRect.height >= Math.min(rootH * 0.5, entry.boundingClientRect.height)
+                : entry.intersectionRatio >= 0.12;
+            if (show) {
                 entry.target.classList.add("in");
                 observer.unobserve(entry.target);
             }
         });
-    }, { threshold: 0.12, rootMargin: "0px 0px -8% 0px" });
+    }, { threshold: [0, 0.02, 0.05, 0.08, 0.12, 0.2], rootMargin: "0px 0px -8% 0px" });
     nodes.forEach(function (el) { observer.observe(el); });
 });
