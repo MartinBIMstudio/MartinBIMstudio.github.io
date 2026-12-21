@@ -28,7 +28,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&amp;family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=Noto+Serif+TC:wght@500;600;700&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/style/style.css?v=20261221">
-    <link rel="stylesheet" href="/style/pages.css?v=20261221">
+    <link rel="stylesheet" href="/style/pages.css?v=20261221b">
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -121,7 +121,7 @@
       "description": "機電 BIM 建模前的 CAD 清圖怎麼做？說明建立基準點、清除建築底圖、以圖塊統一基準、資料歸檔與版本管理，以及在 Revit 中複製建築樓層、連結 CAD 底圖、半色調顯示與系統分視圖。",
       "inLanguage": "zh-Hant-TW",
       "datePublished": "2026-12-18",
-      "dateModified": "2026-12-18",
+      "dateModified": "2026-12-21",
       "author": {
         "@id": "https://martinbimstudio.github.io/#martin"
       },
@@ -218,6 +218,8 @@
 <p>清圖的核心觀念是「統一基準」。每個系統都用同一個基準點重建圖面，之後不論是把底圖連結到 Revit，或是把不同系統套疊在一起檢討，位置關係才會正確。</p>
 <div class="keyline">基準點一旦錯了，後面所有的套疊、衝突檢討和整合圖都會跟著錯。清圖階段多花一點時間確認基準，遠比建模後再修正來得省事。</div>
 
+<figure class="talk-figure"><img src="/images/articles/ppt/ppt-d1.jpg" alt="清圖前的機電發包圖，建築底圖與空調風管疊在一起" width="1400" height="515" loading="lazy"><figcaption>清圖前：建築底圖、標註與空調風管都疊在一起，很難直接拿來建模。</figcaption></figure>
+<figure class="talk-figure"><img src="/images/articles/ppt/ppt-d2.jpg" alt="清圖後只保留機電系統圖塊並設定基準點" width="1400" height="511" loading="lazy"><figcaption>清圖後：只留下該系統的圖塊，並以柱心為基準點貼到 0,0,0。</figcaption></figure>
 <h2>資料歸檔與版本管理</h2>
 <p>各系統清圖完成後，要歸檔到專案資料夾中，並建立清圖專用的資料夾。歸檔時建議注意：</p>
 <div class="chk chk2"><p class="chk-title">歸檔原則</p><ul><li>原始發包圖保留不動，另外存放清圖成果</li><li>設計變更的圖面在檔名中押上日期</li><li>同一系統不同樓層分開存放，方便查找</li><li>版次更新時保留舊版，便於比對差異</li></ul></div>
@@ -238,10 +240,13 @@
 <h2>常見問題與注意事項</h2>
 <div class="twrap"><table class="vtable"><thead><tr><th>情況</th><th>可能原因</th><th>處理方式</th></tr></thead><tbody><tr><td>底圖與模型位置對不上</td><td>基準點不同或插入點錯誤</td><td>回到清圖階段，以統一基準點重建圖塊</td></tr><tr><td>底圖比例不對</td><td>匯入單位設定錯誤</td><td>確認 CAD 與 Revit 的單位設定</td></tr><tr><td>平面上看不清楚管線</td><td>底圖線條太重</td><td>將底圖改為半色調</td></tr><tr><td>樓層高程與建築不同</td><td>自行建立樓層</td><td>以複製／監視方式取得建築樓層</td></tr><tr><td>找不到正確版本的圖</td><td>歸檔未標示日期或版次</td><td>設計變更押上日期並保留舊版</td></tr></tbody></table></div>
 
+<aside class="case-box"><p class="case-label">實際案例</p><h3>基準點對齊，結構與機電才套得起來</h3><p>集合住宅的轉換層排水檢討，要把排水管線直接套在結構平面上，逐支看穿樑位置。這一步能成立，前提就是建築、結構、機電的底圖與模型都用同一個基準點。基準點差一點，穿樑位置就差一截，檢討結果也就不準了。</p><figure class="talk-figure"><img src="/portfolio/019/019_01.jpg" alt="七層結構平面套繪排水管線" width="1800" height="1411" loading="lazy"><figcaption>結構平面與排水管線套繪：同一基準點，才能逐支核對穿樑。</figcaption></figure>
+<p class="case-more">這是<a href="/projects/full-building-bim-review/">集合住宅全棟 BIM 檢討與整合</a>其中一項代表性的實務檢討成果範例；整體服務涵蓋全棟建築結構與機電建模、建照階段跨專業干涉與淨高檢討，到發包數量、標單核對與 Revit／IFC 交付，完整四階段內容請看案例頁。</p></aside>
 <h2>整理好的圖面，是準確模型的起點</h2>
 <p>戰神建築資訊整合工作室在建模前會完整進行圖面整理、清圖與歸檔，並在 Revit 中正確設定樓層與底圖，讓後續的建模與整合有可靠的基準。</p>
 <p>相關服務請見<a href="/bim-modeling/">BIM建模</a>與<a href="/mep-coordination/">機電整合</a>；前期準備的整體說明可參考<a href="/articles/drawing-review-and-modeling-preparation/">機電 BIM 建模前的準備</a>。</p>
 <p class="post-cta-line">想了解你的案子適合從哪個階段開始？歡迎<a href="#footer">與我們聯絡</a>，告訴我們目前的圖說與進度，我們會協助評估整合範圍。</p>
+<p class="related">實際案例：<a href="/projects/full-building-bim-review/">集合住宅全棟 BIM 檢討與整合</a></p>
 <p class="related">同分類文章：<a href="/articles/">專欄文章列表</a><a href="/articles/mep-bim-model-building/">機電 BIM 模型建置重點</a><a href="/articles/revit-mep-modeling-practice/">Revit 機電建模實務</a><a href="/articles/revit-view-templates-system-colors/">視圖樣板與系統分色</a></p>
 <p class="related">其他文章：<a href="/articles/mep-bim-integration-workflow/">機電 BIM 整合是什麼</a><a href="/articles/drawing-review-and-modeling-preparation/">機電 BIM 建模前的準備</a><a href="/articles/mep-drawing-review-clash-detection/">管線衝突檢討在看什麼</a><a href="/articles/common-clash-scenarios/">常見衝突情境與解決方式</a><a href="/articles/csd-drawings-openings-plant-room/">CSD 整合圖、穿樑開孔與機房規劃</a><a href="/articles/mep-construction-detail-checklist/">機電施工細節檢核清單</a></p>
 </article>

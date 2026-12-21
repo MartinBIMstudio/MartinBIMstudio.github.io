@@ -28,7 +28,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&amp;family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=Noto+Serif+TC:wght@500;600;700&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/style/style.css?v=20261221">
-    <link rel="stylesheet" href="/style/pages.css?v=20261221">
+    <link rel="stylesheet" href="/style/pages.css?v=20261221b">
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -121,7 +121,7 @@
       "description": "機電 BIM 模型怎麼建？說明以建築模型建立樓層、連結清圖底圖、確認設備與用材、放置設備與繪製管線、鋪設燈具與探測器、連接設備管路，以及用篩選規則製作系統分色視圖樣板。",
       "inLanguage": "zh-Hant-TW",
       "datePublished": "2026-12-17",
-      "dateModified": "2026-12-18",
+      "dateModified": "2026-12-21",
       "author": {
         "@id": "https://martinbimstudio.github.io/#martin"
       },
@@ -216,6 +216,7 @@
 <p>放置元件前，要再次確認設備與用材。例如從標單中查得空調用管路的材質與使用區域，並取得設備的送審資料，依照實際規格建模。</p>
 <p>設備尺寸若與設計圖不同，會直接影響機房配置與淨高，因此要以確認過的資料為準。</p>
 
+<figure class="talk-figure"><img src="/images/articles/ppt/ppt-m3.jpg" alt="依送審資料建立的冰水主機 Revit 族群模型" width="1255" height="591" loading="lazy"><figcaption>依設備送審資料建立冰水主機族群：外形尺寸與接管口位置對了，後面接管與維修空間才算得準。</figcaption></figure>
 <h2>放置設備並建立管線</h2>
 <h3>設備放置</h3>
 <p>將需要的設備族群載入模型，依平面位置放置，並確認安裝高程。</p>
@@ -244,10 +245,16 @@
 <p>系統一多，模型畫面很快就會變得難以閱讀。視圖樣板可以統一圖面的顯示方式，並透過篩選規則讓不同系統以不同顏色呈現。</p>
 <p>例如空調系統可以分成送風、迴風、排氣、冰水回水等，依系統類型建立篩選條件，再依照分色計畫表指定顏色。詳細做法請見<a href="/articles/revit-view-templates-system-colors/">視圖樣板與系統分色</a>。</p>
 
+<figure class="talk-figure"><img src="/images/articles/ppt/ppt-m1.jpg" alt="屋頂機房 3D 剖切模型，水泵組、集水管與屋頂太陽能板" width="1400" height="630" loading="lazy"><figcaption>機房 3D 剖切：水泵組、集管與屋頂設備一起建，才看得出管線與結構、設備基礎的關係。</figcaption></figure>
+<figure class="talk-figure"><img src="/images/articles/ppt/ppt-m2.jpg" alt="發電機房與泵浦室 3D 模型，排氣風管與設備配置" width="1190" height="734" loading="lazy"><figcaption>發電機房與泵浦室：設備、排氣風管與管線都依實際尺寸建模。</figcaption></figure>
+<aside class="case-box"><p class="case-label">實際案例</p><h3>模型要細到每支管的用途、坡度和高程</h3><p>在集合住宅轉換層的排水檢討中，模型不是畫出大概走向就好。我們把污水（SP）、廢水與雨水（WP）、通氣（VP）分開建模，每支管都帶著管徑（50～200 mm）、1% 排水坡度與管頂、管底高程，3D 圖上還標出是哪一戶的廚房、洗衣機或雨水排水。</p>
+<p>模型做到這個程度，才能直接拿來算降板深度、核對穿樑位置，也能讓機電廠照圖施工。</p><figure class="talk-figure"><img src="/portfolio/019/019_05.jpg" alt="七層轉折處 C 等角透視圖，標示廚房、洗衣機、雨水排水與通氣管" width="1512" height="1440" loading="lazy"><figcaption>轉折處 C：每支管的系統、管徑與用途都標在模型上。</figcaption></figure>
+<p class="case-more">這是<a href="/projects/full-building-bim-review/">集合住宅全棟 BIM 檢討與整合</a>其中一項代表性的實務檢討成果範例；整體服務涵蓋全棟建築結構與機電建模、建照階段跨專業干涉與淨高檢討，到發包數量、標單核對與 Revit／IFC 交付，完整四階段內容請看案例頁。</p></aside>
 <h2>好的模型，是整合檢討的基礎</h2>
 <p>戰神建築資訊整合工作室依確認過的圖說與規格建置機電 BIM 模型，並整理系統分類與視圖樣板，讓模型能直接用於後續的管線衝突檢討與整合出圖。</p>
 <p>更多說明請見<a href="/bim-modeling/">BIM建模</a>與<a href="/mep-coordination/">機電整合</a>；建模操作的細節也可以參考<a href="/articles/revit-mep-modeling-practice/">Revit 機電建模實務</a>。</p>
 <p class="post-cta-line">想了解你的案子適合從哪個階段開始？歡迎<a href="#footer">與我們聯絡</a>，告訴我們目前的圖說與進度，我們會協助評估整合範圍。</p>
+<p class="related">實際案例：<a href="/projects/full-building-bim-review/">集合住宅全棟 BIM 檢討與整合</a></p>
 <p class="related">同分類文章：<a href="/articles/">專欄文章列表</a><a href="/articles/cad-cleanup-revit-setup/">CAD 清圖與 Revit 底圖設定</a><a href="/articles/revit-mep-modeling-practice/">Revit 機電建模實務</a><a href="/articles/revit-view-templates-system-colors/">視圖樣板與系統分色</a></p>
 <p class="related">其他文章：<a href="/articles/mep-bim-integration-workflow/">機電 BIM 整合是什麼</a><a href="/articles/drawing-review-and-modeling-preparation/">機電 BIM 建模前的準備</a><a href="/articles/mep-drawing-review-clash-detection/">管線衝突檢討在看什麼</a><a href="/articles/common-clash-scenarios/">常見衝突情境與解決方式</a><a href="/articles/csd-drawings-openings-plant-room/">CSD 整合圖、穿樑開孔與機房規劃</a><a href="/articles/mep-construction-detail-checklist/">機電施工細節檢核清單</a></p>
 </article>

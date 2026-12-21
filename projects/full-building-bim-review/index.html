@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>集合住宅新建工程｜全棟跨專業 BIM 檢討與整合實例（建照到發包）｜戰神建築資訊整合工作室</title>
+    <meta name="description" content="建設公司直接委託的全棟 BIM 檢討：建築結構建模、全棟機電建模、建照階段跨專業干涉與淨高檢討、建照核定後數量計算與標單核對，並以 7F 轉換層 6 區排水降板檢討與結構釋疑結果，說明實際檢討做到多深。">
+    <link rel="canonical" href="https://martinbimstudio.github.io/projects/full-building-bim-review/">
+    <link rel="alternate" hreflang="zh-Hant-TW" href="https://martinbimstudio.github.io/projects/full-building-bim-review/">
+    <link rel="alternate" hreflang="x-default" href="https://martinbimstudio.github.io/projects/full-building-bim-review/">
+    <link rel="icon" href="/images/logo.png" type="image/png">
+    <link rel="apple-touch-icon" href="/images/logo.png">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="zh_TW">
+    <meta property="og:site_name" content="戰神建築資訊整合工作室">
+    <meta property="og:title" content="集合住宅新建工程｜全棟跨專業 BIM 檢討與整合實例（建照到發包）｜戰神建築資訊整合工作室">
+    <meta property="og:description" content="建設公司直接委託的全棟 BIM 檢討：建築結構建模、全棟機電建模、建照階段跨專業干涉與淨高檢討、建照核定後數量計算與標單核對，並以 7F 轉換層 6 區排水降板檢討與結構釋疑結果，說明實際檢討做到多深。">
+    <meta property="og:url" content="https://martinbimstudio.github.io/projects/full-building-bim-review/">
+    <meta property="og:image" content="https://martinbimstudio.github.io/portfolio/019/019_05.jpg">
+    <meta property="og:image:width" content="1512">
+    <meta property="og:image:height" content="1440">
+    <meta property="og:image:alt" content="轉換層排水管轉折處等角透視圖，標示各支排水與通氣管用途">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="集合住宅新建工程｜全棟跨專業 BIM 檢討與整合實例（建照到發包）｜戰神建築資訊整合工作室">
+    <meta name="twitter:description" content="建設公司直接委託的全棟 BIM 檢討：建築結構建模、全棟機電建模、建照階段跨專業干涉與淨高檢討、建照核定後數量計算與標單核對，並以 7F 轉換層 6 區排水降板檢討與結構釋疑結果，說明實際檢討做到多深。">
+    <meta name="twitter:image" content="https://martinbimstudio.github.io/portfolio/019/019_05.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&amp;family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=Noto+Serif+TC:wght@500;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style/style.css?v=20261221">
+    <link rel="stylesheet" href="/style/pages.css?v=20261221b">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://martinbimstudio.github.io/#website",
+      "url": "https://martinbimstudio.github.io/",
+      "name": "戰神建築資訊整合工作室",
+      "inLanguage": "zh-Hant-TW",
+      "publisher": {
+        "@id": "https://martinbimstudio.github.io/#org"
+      }
+    },
+    {
+      "@type": [
+        "ProfessionalService",
+        "LocalBusiness"
+      ],
+      "@id": "https://martinbimstudio.github.io/#org",
+      "name": "戰神建築資訊整合工作室",
+      "alternateName": "Martin BIM Integration Studio",
+      "url": "https://martinbimstudio.github.io/",
+      "image": "https://martinbimstudio.github.io/images/banner.jpg",
+      "email": "martin7654123@gmail.com",
+      "telephone": "+886978079502",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "東區公園街125號",
+        "addressLocality": "嘉義市",
+        "addressCountry": "TW"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Taiwan"
+        },
+        {
+          "@type": "City",
+          "name": "嘉義市"
+        },
+        {
+          "@type": "City",
+          "name": "高雄市"
+        },
+        {
+          "@type": "City",
+          "name": "台中市"
+        },
+        {
+          "@type": "City",
+          "name": "台北市"
+        }
+      ],
+      "sameAs": [
+        "https://line.me/ti/p/0ZIgjH_8kC"
+      ],
+      "founder": {
+        "@id": "https://martinbimstudio.github.io/#martin"
+      },
+      "employee": [
+        {
+          "@id": "https://martinbimstudio.github.io/#martin"
+        },
+        {
+          "@id": "https://martinbimstudio.github.io/#kurt"
+        }
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://martinbimstudio.github.io/#martin",
+      "name": "陳冠貿",
+      "alternateName": [
+        "Martin Chen",
+        "Martin",
+        "Chen, Kuan-Mao"
+      ],
+      "url": "https://martinbimstudio.github.io/about/",
+      "image": "https://martinbimstudio.github.io/images/team_kuan-mao.png",
+      "jobTitle": "建築師／技術總監",
+      "worksFor": {
+        "@id": "https://martinbimstudio.github.io/#org"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/%E5%86%A0%E8%B2%BF-%E9%99%B3-5b7365a4/",
+        "https://www.facebook.com/martin7654123",
+        "https://www.instagram.com/kuanmaochen/",
+        "https://github.com/MartinBIMstudio",
+        "https://www.720yun.com/u/c02jzp4Ozu1",
+        "https://www.720yun.com/u/34ajOzhfuf8"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://martinbimstudio.github.io/#kurt",
+      "name": "Kurt Pollock",
+      "jobTitle": "資深合夥人／主持建築師",
+      "hasCredential": {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "LEED AP BD+C"
+      },
+      "worksFor": {
+        "@id": "https://martinbimstudio.github.io/#org"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://martinbimstudio.github.io/projects/full-building-bim-review/#webpage",
+      "url": "https://martinbimstudio.github.io/projects/full-building-bim-review/",
+      "name": "集合住宅新建工程｜全棟跨專業 BIM 檢討與整合實例（建照到發包）｜戰神建築資訊整合工作室",
+      "description": "建設公司直接委託的全棟 BIM 檢討：建築結構建模、全棟機電建模、建照階段跨專業干涉與淨高檢討、建照核定後數量計算與標單核對，並以 7F 轉換層 6 區排水降板檢討與結構釋疑結果，說明實際檢討做到多深。",
+      "inLanguage": "zh-Hant-TW",
+      "isPartOf": {
+        "@id": "https://martinbimstudio.github.io/#website"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://martinbimstudio.github.io/portfolio/019/019_05.jpg"
+      },
+      "about": {
+        "@id": "https://martinbimstudio.github.io/projects/full-building-bim-review/#case"
+      },
+      "author": {
+        "@id": "https://martinbimstudio.github.io/#martin"
+      },
+      "dateModified": "2026-12-21"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://martinbimstudio.github.io/projects/full-building-bim-review/#case",
+      "name": "集合住宅新建工程｜全棟跨專業 BIM 檢討與整合",
+      "description": "建設公司直接委託的全棟 BIM 檢討：建築結構建模、全棟機電建模、建照階段跨專業干涉與淨高檢討、建照核定後數量計算與標單核對，並以 7F 轉換層 6 區排水降板檢討與結構釋疑結果，說明實際檢討做到多深。",
+      "creator": {
+        "@id": "https://martinbimstudio.github.io/#org"
+      },
+      "author": {
+        "@id": "https://martinbimstudio.github.io/#martin"
+      },
+      "inLanguage": "zh-Hant-TW",
+      "image": [
+        "https://martinbimstudio.github.io/portfolio/019/019_01.jpg",
+        "https://martinbimstudio.github.io/portfolio/019/019_02.jpg",
+        "https://martinbimstudio.github.io/portfolio/019/019_03.jpg",
+        "https://martinbimstudio.github.io/portfolio/019/019_04.jpg",
+        "https://martinbimstudio.github.io/portfolio/019/019_05.jpg",
+        "https://martinbimstudio.github.io/portfolio/019/019_06.jpg",
+        "https://martinbimstudio.github.io/portfolio/019/019_07.jpg",
+        "https://martinbimstudio.github.io/portfolio/019/019_08.jpg",
+        "https://martinbimstudio.github.io/portfolio/019/019_09.jpg"
+      ],
+      "keywords": "BIM檢討, 機電整合, 轉換層, 排水降板, 穿樑套管, 管道間, 淨高檢討, 標單數量核對, 建設公司BIM"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首頁",
+          "item": "https://martinbimstudio.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "作品實績",
+          "item": "https://martinbimstudio.github.io/projects/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "集合住宅全棟 BIM 檢討與整合",
+          "item": "https://martinbimstudio.github.io/projects/full-building-bim-review/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+    
+</head>
+
+<body class="subpage">
+<div id="top" class="wrapper">
+<header class="header">
+    <div class="menu-btn" role="button" tabindex="0" aria-label="開啟選單"><i class="font-icon font-menu"></i></div>
+    <div class="menu-logo"><a href="/"><img src="/images/menu-logo.svg" alt="戰神建築資訊整合工作室" width="283" height="283"></a></div>
+    <div class="nav">
+        <div class="close"><a class="close-btn" href="#top" aria-label="關閉選單"><i class="font-icon font-close"></i></a></div>
+        <ul class="menu">
+            <li><a class="menu-item" href="/"><span>首頁</span></a></li><li><a class="menu-item" href="/bim-modeling/" aria-current="page"><span>BIM建模</span></a></li><li><a class="menu-item" href="/mep-coordination/"><span>機電整合</span></a></li><li><a class="menu-item" href="/bim-consulting/"><span>BIM顧問</span></a></li><li><a class="menu-item" href="/vr-720/"><span>720度環景</span></a></li><li><a class="menu-item" href="/projects/"><span>作品實績</span></a></li><li><a class="menu-item" href="/about/"><span>關於我們</span></a></li><li><a class="menu-item" href="/talks/"><span>講座分享</span></a></li><li><a class="menu-item" href="/articles/"><span>專欄文章</span></a></li><li><a class="menu-item" href="/#footer"><span>聯絡資訊</span></a></li>
+        </ul>
+    </div>
+</header>
+<main class="page-main"><nav class="crumbs" aria-label="麵包屑"><a href="/">首頁</a>／<a href="/projects/">作品實績</a>／<span aria-current="page">集合住宅全棟 BIM 檢討與整合</span></nav>
+<article class="post">
+<p class="cat-badge">建設公司全棟委託｜建照到發包</p>
+<h1>集合住宅新建工程｜全棟跨專業 BIM 檢討與整合</h1>
+<p class="post-meta">負責：<a href="/about/#martin" rel="author">陳冠貿（Martin Chen）</a>｜戰神建築資訊整合工作室｜2026 年執行中</p>
+<p>這是一個由建設公司直接委託的集合住宅新建案。委託範圍不是單一樓層排管，也不是只交一份展示模型，而是<strong>整棟建築、結構、機電一起建模，從建照掛件、建照核定、發包到施工前，跟著開發進度持續做跨專業檢討</strong>。</p>
+<p>依保密約定，案名、業主與基地位置都不公開。以下圖面皆取自實際出圖成果，已移除圖框、案名、公司標誌與繪圖者資訊，尺寸與檢討內容保留原樣。</p>
+<p class="keyline">全棟 BIM 檢討要做的事很多。本頁後半段的「7F 轉換層 6 區排水降板檢討」只是其中一項代表性成果，用來說明我們實際檢討能做到多深。</p>
+
+<h2>服務範圍：四個階段模組，跟著開發里程碑走</h2>
+<p>建設公司最在意的是：建照送審前把設計問題找出來，發包前把數量對清楚，施工前讓營造廠與機電廠有一致的依據。所以我們把工作拆成四個模組，業主可以整包委託，也可以依進度分段啟動，付款也跟著開發里程碑分期。</p>
+<ol class="tl">
+<li><span class="tl-n">A</span><div><strong>建築與結構建模</strong><p>依建照圖說建立全棟建築與結構模型，樓層、柱樑、樓板、降板與開口都對到圖面，作為後續所有檢討的共同基準。</p></div></li>
+<li><span class="tl-n">B</span><div><strong>全棟機電建模</strong><p>給排水、污廢水與通氣、消防、空調、電力弱電等系統，含管徑、坡度、高程與設備位置，依系統分色，可以直接拿來檢討。</p></div></li>
+<li><span class="tl-n">C</span><div><strong>設計／建照階段全案整合</strong><p>跨專業整合、管線干涉檢討、樓層淨高分析、管道間與穿樑檢討。建照掛件後約 3～4 週提出干涉檢討報告，讓設計單位在核定前修正。</p></div></li>
+<li><span class="tl-n">D</span><div><strong>建照核定後應用與發包支援</strong><p>依核定圖更新模型，做全案數量計算、標單數量核對、得標後數量複核，最後交付完整的 Revit 與 IFC 模型，讓營造廠與後續施工圖接得下去。</p></div></li>
+</ol>
+<div class="vcards vc3">
+<div class="vcard"><h3>業主直接委託</h3><p>站在建設公司的立場檢討，問題直接回到業主手上，再由業主協調建築師、結構技師與機電顧問。</p></div>
+<div class="vcard"><h3>依里程碑分期</h3><p>建模、建照檢討、核定後更新、發包支援各自對應一個開發節點，付款跟著進度走。</p></div>
+<div class="vcard"><h3>協調會議可選</h3><p>與營造廠、機電廠的施工協調會議可另外加選，依案子需要安排。</p></div>
+</div>
+
+<h2>全棟檢討涵蓋哪些項目</h2>
+<div class="chk chk2"><p class="chk-title">這個案子檢討的範圍</p><ul>
+<li>建築、結構、機電模型套在同一個基準點</li>
+<li>全棟管線與樑柱、樓板的干涉檢討</li>
+<li>各樓層、各空間的淨高分析</li>
+<li>管道間尺寸與管線排列</li>
+<li>穿樑位置、間距與孔徑是否符合結構規定</li>
+<li>轉換層與降板區的排水轉折</li>
+<li>污廢水排水坡度與清潔口位置</li>
+<li>數量計算與標單數量核對</li>
+<li>得標後數量複核</li>
+<li>Revit／IFC 模型交接給施工端</li>
+</ul></div>
+
+<h2>代表性實例：7F 轉換層 6 區排水降板檢討</h2>
+<p>下面挑一項最能看出檢討深度的工作來說明。</p>
+<h3>2D 圖上看不出來的問題</h3>
+<p>這棟大樓的 7F 是轉換層：上方住宅的廚房、浴廁、洗衣機與陽台排水，到這一層要橫向轉折，再接到下方樓層的管道間。平面圖上只看得到管線大概走向，但看不出幾件決定成敗的事：</p>
+<div class="vcards vc3">
+<div class="vcard"><h3>降板夠不夠深</h3><p>排水管要維持坡度，轉折越長就要越深的降板。降板深度不夠，管子就只能往下掉到下層天花。</p></div>
+<div class="vcard"><h3>會不會穿到不能開孔的樑</h3><p>結構規定靠近柱面的樑段不得穿孔，其他區段的孔徑與間距也有限制。2D 很難逐支核對。</p></div>
+<div class="vcard"><h3>下層淨高剩多少</h3><p>管子轉折後掛在下層樓板下方，管底到地板還剩多少高度，要用剖面才算得出來。</p></div>
+</div>
+<figure class="talk-figure"><img src="/portfolio/019/019_01.jpg" alt="七層結構平面套繪排水管線，標示 2-A、3-A、2-B、3-B、2-C、3-C 六個檢討區與各管 TOP／BOP 高程" width="1800" height="1411" loading="lazy"><figcaption>7F 結構平面套繪：六個排水降板檢討區，每支管都標出管頂與管底高程。</figcaption></figure>
+
+<h3>我們怎麼檢討</h3>
+<ol class="tl">
+<li><span class="tl-n">1</span><div><strong>分 6 區逐區建模</strong><p>依結構平面把轉換層分成 2-A、3-A、2-B、3-B、2-C、3-C 六區，污水（SP）、廢水與雨水（WP）、通氣（VP）分色建模，管徑 50～200 mm。</p></div></li>
+<li><span class="tl-n">2</span><div><strong>坡度與高程逐支標註</strong><p>污水與廢水管都依下水道用戶排水設備標準以 1% 坡度檢討，平面上逐支標出管頂（TOP）與管底（BOP）高程。</p></div></li>
+<li><span class="tl-n">3</span><div><strong>對照結構穿樑規定</strong><p>依建照結構圖的穿樑規定逐處檢查：距柱面 1 倍樑深內不得穿孔，1～2 倍樑深範圍孔徑不得大於樑深 1/4，2 倍以外不得大於 1/3，孔與孔之間也要保持規定間距。</p></div></li>
+<li><span class="tl-n">4</span><div><strong>剖面、管道間與 3D 交叉確認</strong><p>每區都出排水平面、長短向剖面、6F 與 7F 管道間定位，以及等角透視圖，最後整理成 6 張 A1 圖說。</p></div></li>
+</ol>
+<figure class="talk-figure"><img src="/portfolio/019/019_02.jpg" alt="7F 3-C 區排水平面圖，標示污水、廢水與通氣管徑、降板深度 -650mm 與管道間 90x35cm" width="1440" height="1782" loading="lazy"><figcaption>3-C 區排水平面：標出各支管徑、一倍樑深不得穿樑範圍、降板深度 -650 mm 與調整後的 90 × 35 cm 管道間。</figcaption></figure>
+<figure class="talk-figure"><img src="/portfolio/019/019_03.jpg" alt="結構穿樑位置限制圖與七層轉折處 A 等角透視圖" width="1182" height="1524" loading="lazy"><figcaption>上：建照結構圖的穿樑位置限制。下：轉折處 A 的 3D 等角透視，確認每支管穿樑的位置。</figcaption></figure>
+<figure class="talk-figure"><img src="/portfolio/019/019_04.jpg" alt="穿樑套管 A 剖面圖，800mm 樑深內 H/3 區域的套管位置與尺寸" width="1212" height="516" loading="lazy"><figcaption>穿樑套管剖面：套管都落在樑深中段的 H/3 範圍內，並標出與樑面、樑底的距離。</figcaption></figure>
+
+<h3>檢討結果</h3>
+<div class="twrap"><table class="vtable"><thead><tr><th>項目</th><th>檢討結果</th></tr></thead><tbody>
+<tr><td>穿樑</td><td>所有穿樑套管的位置與間距，都核對過建照結構圖的穿樑規定，皆符合要求；1 倍樑深範圍內沒有任何穿孔。</td></tr>
+<tr><td>降板深度</td><td>3-C 區兩處降板，依第二次設計變更的 -650 mm 深度重新檢討管線排列。</td></tr>
+<tr><td>管道間</td><td>3-C 區管道間調整為 90 × 35 cm，6F 與 7F 管道間內的每支立管都定出位置與間距。</td></tr>
+<tr><td>增築與預留</td><td>2-C 區需增築約 0.833 m²，並留設盲蓋；轉折處設置清潔口，方便日後維修。</td></tr>
+<tr><td>下層淨高</td><td>各轉折區管底到下層樓板約 2.45～2.70 m，施工前就知道下層天花可以做到多高。</td></tr>
+</tbody></table></div>
+<figure class="talk-figure"><img src="/portfolio/019/019_05.jpg" alt="七層轉折處 C 等角透視圖，標示廚房、洗衣機、雨水排水與通氣管用途" width="1512" height="1440" loading="lazy"><figcaption>轉折處 C 等角透視：把每支管的用途標清楚，業主、設計單位與機電廠一看就懂。</figcaption></figure>
+<figure class="talk-figure"><img src="/portfolio/019/019_08.jpg" alt="3-C 全區等角透視圖，上下兩層樓板與排水立管關係" width="1560" height="1488" loading="lazy"><figcaption>3-C 全區等角透視：同時看上下兩層，確認立管從降板區接到下層管道間。</figcaption></figure>
+<figure class="talk-figure"><img src="/portfolio/019/019_06.jpg" alt="7F 3-B 長向與短向剖面圖，標示管底至下層樓板淨高" width="1800" height="1278" loading="lazy"><figcaption>3-B 長、短向剖面：轉折後管底到下層樓板的實際高度。</figcaption></figure>
+<figure class="talk-figure"><img src="/portfolio/019/019_07.jpg" alt="7F 2-A 剖面圖，排水管轉折長度 785mm 與下層淨高 2598mm" width="1182" height="1422" loading="lazy"><figcaption>2-A 剖面：轉折段 785 mm，管底距下層樓板 2,598 mm。</figcaption></figure>
+<figure class="talk-figure"><img src="/portfolio/019/019_09.jpg" alt="6F 與 7F 3-B 排水管道間檢討，管線在管道間內的定位尺寸" width="1800" height="770" loading="lazy"><figcaption>6F、7F 管道間檢討：每支立管在管道間內的位置與間距都定出來。</figcaption></figure>
+
+<h3>提出結構釋疑，一週內取得結構技師回覆</h3>
+<p>排管檢討確認後，有些位置必須動到結構才能解決，例如小樑位移、樑底加深、降板加深與擴大。我們在 10 月 13 日把需要結構確認的事項整理成釋疑表，附上圖面與 CAD 檔，由業主送給結構技師。10 月 19 日結構技師正式回覆：</p>
+<div class="chk"><p class="chk-title">結構技師回覆重點</p><ul>
+<li>原則同意配合管線需求調整小樑位置與樑底深度。</li>
+<li>降板區必須維持原設計的中空二次板作法，不可以填實，以免增加結構負擔。</li>
+<li>整段加深的小樑，可將原配筋延伸到加深後的有效深度，或依標準詳圖辦理；局部加深依標準詳圖處理。</li>
+<li>降板範圍約 310 × 235 cm，樓板主要受力方向改為 235 cm 跨距的方向。</li>
+</ul></div>
+<p class="keyline">結果是：樓板與樑在灌漿前就依排水需求定案。如果等到現場才發現，就只能打除、鑽孔、改管，或把下層天花降低，而且每一戶都會受影響。</p>
+
+<h2>這個案子用到的服務</h2>
+<ul class="fit">
+<li><a href="/bim-modeling/">BIM建模</a>：建築、結構與全棟機電模型（模組 A、B）</li>
+<li><a href="/mep-coordination/">機電整合</a>：干涉、淨高、管道間、穿樑與降板排水檢討（模組 C）</li>
+<li><a href="/bim-consulting/">BIM顧問</a>：依開發里程碑規劃 BIM 工作、數量計算、標單核對與模型交接（模組 C、D）</li>
+</ul>
+<p>想多了解檢討方法，可以讀這幾篇文章：<a href="/articles/mep-drawing-review-clash-detection/">管線衝突檢討在看什麼</a>、<a href="/articles/csd-drawings-openings-plant-room/">CSD 整合圖、穿樑開孔與機房規劃</a>、<a href="/articles/common-clash-scenarios/">機電整合常見衝突情境</a>。</p>
+<p class="post-cta-line">手上有建案正準備送建照，或已經核定準備發包？歡迎<a href="#footer">與我們聯絡</a>，告訴我們目前的進度，我們會建議從哪個模組開始。</p>
+<p class="related">相關頁面：<a href="/projects/">作品實績</a><a href="/bim-modeling/">BIM建模</a><a href="/mep-coordination/">機電整合</a><a href="/bim-consulting/">BIM顧問</a><a href="/articles/">專欄文章</a></p>
+</article>
+
+<aside class="cta">
+    <h2>聯絡取得報價</h2>
+    <p>來信 <a href="mailto:martin7654123@gmail.com">martin7654123@gmail.com</a>，或從 LINE 加入好友。電話 <a href="tel:0978079502">0978079502</a>，週一至週五 09:00～18:00（中午 12:00–13:30 休息）。地址在嘉義市東區公園街125號。</p>
+    <div class="cta-actions">
+        <a href="mailto:martin7654123@gmail.com?subject=%E5%8F%96%E5%BE%97%E5%A0%B1%E5%83%B9">來信取得報價</a>
+        <a href="https://line.me/ti/p/0ZIgjH_8kC" target="_blank" rel="noopener noreferrer">加入 LINE</a>
+    </div>
+</aside>
+
+</main>
+<div class="rightfloat">
+    <ul>
+        <li><a class="line-btn" href="https://line.me/ti/p/0ZIgjH_8kC" target="_blank" rel="noopener noreferrer"><i class="font-icon icon-line"></i><b>加入好友</b></a></li>
+        <li><a class="call-btn" href="tel:0978079502"><i class="font-icon icon-call"></i><b>來電諮詢</b></a></li>
+        <li><a class="quotation-btn" href="mailto:martin7654123@gmail.com?subject=%E5%8F%96%E5%BE%97%E5%A0%B1%E5%83%B9"><i class="font-icon icon-quotation"></i><b>取得報價</b></a></li>
+        <li class="gotop"><a class="gotop-btn" href="#top"><i class="font-icon icon-gotop"></i></a></li>
+    </ul>
+</div>
+<div id="footer" class="footer">
+    <div class="foot-logo"><img src="/images/foot-logo.png" alt="戰神建築資訊整合工作室" width="135" height="154" loading="lazy"></div>
+    <div class="foot-info">
+        <p class="numeral">聯絡</p>
+        <div class="title">戰神建築資訊整合工作室</div>
+        <ul>
+            <li><div class="tit">負責人：</div><div class="txt"><a href="/about/#martin">陳冠貿（Martin Chen）</a></div></li>
+            <li><div class="tit">信箱：</div><div class="txt"><a href="mailto:martin7654123@gmail.com">martin7654123@gmail.com</a></div></li>
+            <li><div class="tit">地址：</div><div class="txt">嘉義市東區公園街125號</div></li>
+            <li><div class="tit">電話：</div><div class="txt"><a href="tel:0978079502">0978079502</a></div></li>
+            <li><div class="tit">時間：</div><div class="txt">週一至週五 09:00～18:00（12:00–13:30 休息）</div></li>
+        </ul>
+    </div>
+    <div class="copy"><p>Copyright © 2023 | BIM Inc. | All Rights Reserved.</p></div>
+</div>
+</div>
+<script src="/script/site.js" defer></script>
+</body>
+</html>

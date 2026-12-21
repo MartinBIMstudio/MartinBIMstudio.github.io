@@ -28,7 +28,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&amp;family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=Noto+Serif+TC:wght@500;600;700&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/style/style.css?v=20261221">
-    <link rel="stylesheet" href="/style/pages.css?v=20261221">
+    <link rel="stylesheet" href="/style/pages.css?v=20261221b">
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -121,7 +121,7 @@
       "description": "機電 BIM 整合最後交付什麼？說明 CSD 整合圖的用途、穿樑開孔原則的確認、管道間與機房的平面剖面規劃、維運動線與設備搬運檢討，以及整合成果如何協助施工與送審。",
       "inLanguage": "zh-Hant-TW",
       "datePublished": "2026-12-17",
-      "dateModified": "2026-12-18",
+      "dateModified": "2026-12-21",
       "author": {
         "@id": "https://martinbimstudio.github.io/#martin"
       },
@@ -218,6 +218,10 @@
 <div class="chk chk2"><ul><li>結構是否允許在該處開孔，以及允許的孔洞尺寸。</li><li>管群集中穿越時，孔洞是否容納得下所有管路。</li><li>無法開孔時，是否能調整管線路徑，改由其他位置通過。</li></ul></div>
 <p>這些檢討結果會整理進整合圖，作為後續施工與結構配合的依據。</p>
 
+<aside class="case-box"><p class="case-label">實際案例</p><h3>穿樑套管與管道間怎麼定案</h3><p>在集合住宅轉換層的檢討中，每一處穿樑都畫出套管剖面：樑深 800 mm，套管都放在樑深中段的 H/3 範圍，並標出與樑面、樑底和相鄰套管的距離。結構技師、營造廠、機電廠看同一張圖，就知道套管要預埋在哪裡。</p>
+<p>管道間也一樣。6F 與 7F 管道間逐區畫出每支立管的定位尺寸，3-C 區的管道間則調整為 90 × 35 cm，確定排得下所有立管。</p><figure class="talk-figure"><img src="/portfolio/019/019_04.jpg" alt="穿樑套管 A 剖面圖，套管位於樑深 H/3 範圍" width="1212" height="516" loading="lazy"><figcaption>穿樑套管剖面：位置、間距與樑深限制一次標清楚。</figcaption></figure>
+<figure class="talk-figure"><img src="/portfolio/019/019_09.jpg" alt="6F 與 7F 排水管道間檢討，立管定位尺寸" width="1800" height="770" loading="lazy"><figcaption>6F、7F 管道間：每支立管的位置與間距。</figcaption></figure>
+<p class="case-more">這是<a href="/projects/full-building-bim-review/">集合住宅全棟 BIM 檢討與整合</a>其中一項代表性的實務檢討成果範例；整體服務涵蓋全棟建築結構與機電建模、建照階段跨專業干涉與淨高檢討，到發包數量、標單核對與 Revit／IFC 交付，完整四階段內容請看案例頁。</p></aside>
 <h2>管道間、機房與收管區域</h2>
 <p>管道間、機房、引進管、納管和轉折收管的區域，是機電施工最複雜的地方。完整的 BIM 模型可以針對這些區域即時提供施工用的平面圖與剖面圖，複雜的地方再加上 3D 完成圖，讓業主與承包商對做法有一致的理解。</p>
 <h3>機房規劃</h3>
@@ -229,13 +233,21 @@
 <h3>維運空間</h3>
 <p>設備周圍需要保留維修操作的空間，機房本身也需要足夠的淨高。整合時會把這些需求納入檢查，避免設備裝好後無法維修。</p>
 
+<figure class="talk-figure"><img src="/images/articles/ppt/ppt-s1.jpg" alt="屋頂空調機房整合平面，冰水主機、水泵組與管線配置" width="1400" height="586" loading="lazy"><figcaption>機房整合平面：冰水主機、水泵組、管線與電纜架都排進同一張圖，並保留設備間距。</figcaption></figure>
+<figure class="talk-figure"><img src="/images/articles/ppt/ppt-s2.jpg" alt="機房立面剖面，管線高度與設備淨高" width="1400" height="627" loading="lazy"><figcaption>機房剖面：確認主管高度與設備上方的淨空。</figcaption></figure>
+<figure class="talk-figure"><img src="/images/articles/ppt/ppt-s3.jpg" alt="發電機房剖面，設備周圍 70 公分維運空間與排氣管" width="1400" height="627" loading="lazy"><figcaption>發電機房：設備周圍留 70 cm 維運空間，機房最低淨高 200 cm。</figcaption></figure>
 <h2>設備搬運動線檢討</h2>
 <p>大型設備如冰水主機，必須能從室外搬運到機房定位。檢討時要先確認設備型錄資料，再計算設備加上搬運機具後的總高度，並與搬運路徑上的門高或樑下淨高比較。如果原規劃的動線不可行，可以檢討其他路徑，或建議增設門扇或捲門，讓設備能順利進場。</p>
 
+<h3>實例：冰水主機進得了機房嗎？</h3>
+<p>簡報中的案例：冰水主機高 230 cm，加上搬運用拖板車約 10 cm，搬運高度是 240 cm。原本預定的搬運路線要經過一扇 220 cm 高的門，主機根本過不去。改走樑下淨高 245 cm 的路線，並建議增設門扇或捲門，才讓搬運方案可行。</p>
+<figure class="talk-figure"><img src="/images/articles/ppt/ppt-k2.jpg" alt="冰水主機搬運高度檢討剖面，樑下淨高 245 公分" width="1400" height="627" loading="lazy"><figcaption>檢討後路線：樑下淨高 245 cm，大於主機加拖板車的 240 cm。</figcaption></figure>
+<figure class="talk-figure"><img src="/images/articles/ppt/ppt-k1.jpg" alt="冰水主機搬運路徑 3D 模型" width="1400" height="627" loading="lazy"><figcaption>用 3D 模型模擬主機從貨車卸下、進入機房的路徑。</figcaption></figure>
 <h2>整合成果能為你做什麼</h2>
 <div class="chk chk2"><ul><li>提供經過衝突檢討的 CSD 整合圖，作為送審與施工的依據。</li><li>確認穿樑開孔位置，減少現場才發現無法開孔的情況。</li><li>提供管道間、機房等複雜區域的平面、剖面與 3D 視圖。</li><li>事先檢查維運空間與設備搬運動線，避免完工後才發現問題。</li></ul></div>
 <p>戰神建築資訊整合工作室可以協助完成機電 BIM 整合、CSD 整合圖整理、穿樑開孔檢討與機房規劃。服務內容請見<a href="/mep-coordination/">機電整合</a>，模型建置請見<a href="/bim-modeling/">BIM建模</a>。</p>
 <p class="post-cta-line">想了解你的案子適合從哪個階段開始？歡迎<a href="#footer">與我們聯絡</a>，告訴我們目前的圖說與進度，我們會協助評估整合範圍。</p>
+<p class="related">實際案例：<a href="/projects/full-building-bim-review/">集合住宅全棟 BIM 檢討與整合</a></p>
 <p class="related">同分類文章：<a href="/articles/">專欄文章列表</a><a href="/articles/mep-drawing-review-clash-detection/">管線衝突檢討在看什麼</a><a href="/articles/common-clash-scenarios/">常見衝突情境與解決方式</a><a href="/articles/mep-construction-detail-checklist/">機電施工細節檢核清單</a></p>
 <p class="related">其他文章：<a href="/articles/mep-bim-integration-workflow/">機電 BIM 整合是什麼</a><a href="/articles/drawing-review-and-modeling-preparation/">機電 BIM 建模前的準備</a><a href="/articles/mep-bim-model-building/">機電 BIM 模型建置重點</a><a href="/articles/cad-cleanup-revit-setup/">CAD 清圖與 Revit 底圖設定</a><a href="/articles/revit-mep-modeling-practice/">Revit 機電建模實務</a><a href="/articles/revit-view-templates-system-colors/">視圖樣板與系統分色</a></p>
 </article>

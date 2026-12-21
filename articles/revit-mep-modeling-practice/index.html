@@ -28,7 +28,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&amp;family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=Noto+Serif+TC:wght@500;600;700&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/style/style.css?v=20261221">
-    <link rel="stylesheet" href="/style/pages.css?v=20261221">
+    <link rel="stylesheet" href="/style/pages.css?v=20261221b">
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -121,7 +121,7 @@
       "description": "Revit 機電建模要注意什麼？整理建模前的設備用材確認、系統類型設定、立管與管徑變化、管路保溫、電纜架與風管、終端器具對齊天花板高度，以及依大樣圖完成設備接管的實務重點。",
       "inLanguage": "zh-Hant-TW",
       "datePublished": "2026-12-18",
-      "dateModified": "2026-12-18",
+      "dateModified": "2026-12-21",
       "author": {
         "@id": "https://martinbimstudio.github.io/#martin"
       },
@@ -238,6 +238,7 @@
 <p>電纜架要確認類型與尺寸，設定假設高程後沿著平面繪製，並在性質中設定服務類型，例如標示為電力系統，方便後續分類。</p>
 <p>風管則要確認風管類型、系統與尺寸。相同管路出現不同尺寸時，同樣使用分割後修正再連接的方式處理。</p>
 
+<figure class="talk-figure"><img src="/images/articles/ppt/ppt-r1.jpg" alt="Revit 剖面確認燈具與天花板高程，標示 355 公分" width="1400" height="683" loading="lazy"><figcaption>用剖面確認器具高程：先設定天花完成面，再把燈具、探測器放在對應的工作平面上。</figcaption></figure>
 <h2>終端器具與天花板高度對齊</h2>
 <p>燈具、火警探測器、空調風口等終端器具的尺寸，可以從標單和設備型錄確認。鋪設的重點在於高程：器具必須依附在正確的天花板完成面上。</p>
 <ol class="tl"><li><span class="tl-n">1</span><div><strong>確認天花板高度</strong><p>先確認該區域的天花板完成面高度。</p></div></li><li><span class="tl-n">2</span><div><strong>建立剖面圖</strong><p>建立剖面圖，準備檢查與設定高程。</p></div></li><li><span class="tl-n">3</span><div><strong>建立參考平面</strong><p>在天花板完成面的高度建立參考平面，並命名以便日後查找。</p></div></li><li><span class="tl-n">4</span><div><strong>放置在工作平面上</strong><p>選擇器具並設定放置在工作平面上，再選取設定好的參考平面。</p></div></li><li><span class="tl-n">5</span><div><strong>依平面位置放置</strong><p>依照平面圖位置放置器具，並在剖面圖中檢查是否依附天花板完成面。</p></div></li></ol>
@@ -255,6 +256,9 @@
 </figure>
 <p>接管方式會影響日後維修時能否拆卸設備，因此建模時應一併考慮閥件位置與維修空間。</p>
 
+<figure class="talk-figure"><img src="/images/articles/ppt/ppt-r2.jpg" alt="廠房樓層 3D 模型，格子樑、風管、電纜架與空調設備" width="1400" height="683" loading="lazy"><figcaption>樓層 3D 檢視：格子樑、風管、電纜架與設備一起看，比較容易找出彼此卡住的地方。</figcaption></figure>
+<aside class="case-box"><p class="case-label">實際案例</p><h3>排水管轉折，要用剖面算淨高</h3><p>集合住宅轉換層的排水管，從上層樓板內轉折後掛在下層樓板下方。以 2-A 區為例，轉折段長 785 mm，管底距下層樓板 2,598 mm。這些數字要靠剖面一支一支量，平面圖上看不到。</p><figure class="talk-figure"><img src="/portfolio/019/019_07.jpg" alt="7F 2-A 剖面圖，轉折長度 785 與下層淨高 2598" width="1182" height="1422" loading="lazy"><figcaption>2-A 剖面：轉折長度與下層淨高。</figcaption></figure>
+<p class="case-more">這是<a href="/projects/full-building-bim-review/">集合住宅全棟 BIM 檢討與整合</a>其中一項代表性的實務檢討成果範例；整體服務涵蓋全棟建築結構與機電建模、建照階段跨專業干涉與淨高檢討，到發包數量、標單核對與 Revit／IFC 交付，完整四階段內容請看案例頁。</p></aside>
 <h2>建模常見注意事項</h2>
 <div class="twrap"><table class="vtable"><thead><tr><th>項目</th><th>注意事項</th></tr></thead><tbody><tr><td>系統類型</td><td>每段管線都要指定正確的系統類型，否則分色與統計會出錯</td></tr><tr><td>高程</td><td>管線與器具的高程要對應樓層與天花板，避免懸空或穿出樓板</td></tr><tr><td>保溫</td><td>有保溫的管路要把隔熱層厚度納入尺寸</td></tr><tr><td>變徑</td><td>尺寸變化處要正確分割與連接，避免管路斷開</td></tr><tr><td>設備尺寸</td><td>依送審資料建模，避免使用與實際不符的尺寸</td></tr><tr><td>接管</td><td>依大樣圖配置閥件與配件</td></tr></tbody></table></div>
 
@@ -262,6 +266,7 @@
 <p>戰神建築資訊整合工作室依確認過的圖說、標單與設備資料建置機電模型，並處理系統分類、高程、保溫與接管等細節，讓模型能直接用於衝突檢討與整合出圖。</p>
 <p>服務內容請見<a href="/bim-modeling/">BIM建模</a>；建模完成後的系統分色，請見<a href="/articles/revit-view-templates-system-colors/">視圖樣板與系統分色</a>。</p>
 <p class="post-cta-line">想了解你的案子適合從哪個階段開始？歡迎<a href="#footer">與我們聯絡</a>，告訴我們目前的圖說與進度，我們會協助評估整合範圍。</p>
+<p class="related">實際案例：<a href="/projects/full-building-bim-review/">集合住宅全棟 BIM 檢討與整合</a></p>
 <p class="related">同分類文章：<a href="/articles/">專欄文章列表</a><a href="/articles/mep-bim-model-building/">機電 BIM 模型建置重點</a><a href="/articles/cad-cleanup-revit-setup/">CAD 清圖與 Revit 底圖設定</a><a href="/articles/revit-view-templates-system-colors/">視圖樣板與系統分色</a></p>
 <p class="related">其他文章：<a href="/articles/mep-bim-integration-workflow/">機電 BIM 整合是什麼</a><a href="/articles/drawing-review-and-modeling-preparation/">機電 BIM 建模前的準備</a><a href="/articles/mep-drawing-review-clash-detection/">管線衝突檢討在看什麼</a><a href="/articles/common-clash-scenarios/">常見衝突情境與解決方式</a><a href="/articles/csd-drawings-openings-plant-room/">CSD 整合圖、穿樑開孔與機房規劃</a><a href="/articles/mep-construction-detail-checklist/">機電施工細節檢核清單</a></p>
 </article>

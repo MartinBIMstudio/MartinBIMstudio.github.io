@@ -252,3 +252,14 @@
     gap: 8px 18px;
 }
 .post-meta a { color: var(--bronze); border-bottom: 1px solid rgba(196, 163, 106, 0.4); }
+
+/* Case study callout (articles) */
+.case-box { margin: 26px 0 30px; padding: 18px 20px 8px; border: 1px solid rgba(196, 163, 106, 0.45); border-left: 4px solid var(--bronze); background: rgba(196, 163, 106, 0.06); }
+.case-box .case-label { display: inline-block; margin: 0 0 6px !important; padding: 1px 10px; border-radius: 999px; background: var(--bronze); color: var(--ink) !important; font-size: 13px; letter-spacing: 0.1em; }
+.case-box h3 { margin: 4px 0 10px; font-size: 20px; color: var(--marble); }
+.case-box .case-more { font-size: 14px; color: var(--marble-dim); }
+.case-box .talk-figure { margin: 14px 0 18px; }
+.talk-figure img { max-width: 100%; height: auto; }
+
+.talk-figure img { width: auto; max-width: 100%; max-height: 880px; margin: 0 auto; }
+.project-card > a { display: block; border-bottom: 0; }
