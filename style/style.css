@@ -1601,3 +1601,21 @@ html.js .reveal.in {
 .home-faq details { border-top: 1px solid var(--line); padding: 12px 0; }
 .home-faq summary { cursor: pointer; color: var(--marble); }
 .home-faq p { color: var(--marble-dim); margin: 8px 0 0; }
+
+/* 首頁主視覺：負責人姓名 */
+.hero-person {
+    font-family: var(--serif);
+    font-size: 15px;
+    letter-spacing: 0.14em;
+    color: var(--marble-dim);
+    margin: 12px 0 0;
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.55);
+}
+.hero-person a {
+    color: var(--marble);
+    border-bottom: 1px solid rgba(196, 163, 106, 0.55);
+}
+.team-list li .name a {
+    color: inherit;
+    border-bottom: 1px solid rgba(196, 163, 106, 0.45);
+}

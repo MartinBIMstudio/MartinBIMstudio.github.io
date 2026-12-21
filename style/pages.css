@@ -240,3 +240,15 @@
     .post-card.vcard-post { grid-template-columns: 1fr; }
     .post-thumb { max-width: 260px; }
 }
+
+/* 關於我們：陳冠貿的公開連結 */
+.profile-links-title { margin-bottom: 6px; }
+.profile-links {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 18px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 18px;
+}
+.post-meta a { color: var(--bronze); border-bottom: 1px solid rgba(196, 163, 106, 0.4); }
