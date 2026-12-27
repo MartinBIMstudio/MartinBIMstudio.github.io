@@ -47,7 +47,7 @@
   </url>
   <url>
     <loc>https://martinbimstudio.github.io/articles/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
   </url>
   <url>
@@ -98,6 +98,81 @@
   <url>
     <loc>https://martinbimstudio.github.io/articles/mep-construction-detail-checklist/</loc>
     <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://martinbimstudio.github.io/articles/bim-modeling-cost-factors/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://martinbimstudio.github.io/articles/mep-bim-outsourcing-drawings/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://martinbimstudio.github.io/articles/bim-service-deliverables/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://martinbimstudio.github.io/articles/what-is-bim-vs-3d/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://martinbimstudio.github.io/articles/why-bim-review-at-permit-stage/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://martinbimstudio.github.io/articles/what-owners-get-from-bim/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://martinbimstudio.github.io/articles/floor-clear-height-review/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://martinbimstudio.github.io/articles/transfer-floor-drainage-slab-drop/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://martinbimstudio.github.io/articles/drainage-slope-vs-beam-bottom/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://martinbimstudio.github.io/articles/is-bim-quantity-takeoff-accurate/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://martinbimstudio.github.io/articles/bim-model-vs-boq-mismatch/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://martinbimstudio.github.io/articles/what-is-bim-lod/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://martinbimstudio.github.io/articles/what-is-csd-drawing/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://martinbimstudio.github.io/articles/clash-detection-vs-coordination/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://martinbimstudio.github.io/articles/ai-assisted-bim-cost-management/</loc>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
   </url>
 </urlset>

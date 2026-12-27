@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>碰撞檢查和衝突檢討差在哪？Navisworks 跑完還缺什麼｜戰神建築資訊整合工作室</title>
+    <meta name="description" content="很多業主收到幾千筆 Navisworks 碰撞報表卻完全看不懂。說明「軟體碰撞檢查（Clash Detection）」與「工程衝突檢討（Coordination）」的本質差別，以及如何把碰撞真正變成可落地的解決方案。">
+    <link rel="canonical" href="https://martinbimstudio.github.io/articles/clash-detection-vs-coordination/">
+    <link rel="alternate" hreflang="zh-Hant-TW" href="https://martinbimstudio.github.io/articles/clash-detection-vs-coordination/">
+    <link rel="alternate" hreflang="x-default" href="https://martinbimstudio.github.io/articles/clash-detection-vs-coordination/">
+    <link rel="icon" href="/images/logo.png" type="image/png">
+    <link rel="apple-touch-icon" href="/images/logo.png">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="zh_TW">
+    <meta property="og:site_name" content="戰神建築資訊整合工作室">
+    <meta property="og:title" content="碰撞檢查和衝突檢討差在哪？Navisworks 跑完還缺什麼｜戰神建築資訊整合工作室">
+    <meta property="og:description" content="很多業主收到幾千筆 Navisworks 碰撞報表卻完全看不懂。說明「軟體碰撞檢查（Clash Detection）」與「工程衝突檢討（Coordination）」的本質差別，以及如何把碰撞真正變成可落地的解決方案。">
+    <meta property="og:url" content="https://martinbimstudio.github.io/articles/clash-detection-vs-coordination/">
+    <meta property="og:image" content="https://martinbimstudio.github.io/images/articles/ppt/ppt-c1.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="碰撞檢查和衝突檢討差在哪？Navisworks 跑完還缺什麼｜戰神建築資訊整合工作室">
+    <meta name="twitter:description" content="很多業主收到幾千筆 Navisworks 碰撞報表卻完全看不懂。說明「軟體碰撞檢查（Clash Detection）」與「工程衝突檢討（Coordination）」的本質差別，以及如何把碰撞真正變成可落地的解決方案。">
+    <meta name="twitter:image" content="https://martinbimstudio.github.io/images/articles/ppt/ppt-c1.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&amp;family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=Noto+Serif+TC:wght@500;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style/style.css?v=20261221">
+    <link rel="stylesheet" href="/style/pages.css?v=20261221b">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://martinbimstudio.github.io/#website",
+      "url": "https://martinbimstudio.github.io/",
+      "name": "戰神建築資訊整合工作室",
+      "inLanguage": "zh-Hant-TW",
+      "publisher": {
+        "@id": "https://martinbimstudio.github.io/#org"
+      }
+    },
+    {
+      "@type": [
+        "ProfessionalService",
+        "LocalBusiness"
+      ],
+      "@id": "https://martinbimstudio.github.io/#org",
+      "name": "戰神建築資訊整合工作室",
+      "alternateName": "Martin BIM Integration Studio",
+      "url": "https://martinbimstudio.github.io/",
+      "image": "https://martinbimstudio.github.io/images/banner.jpg",
+      "email": "martin7654123@gmail.com",
+      "telephone": "+886978079502",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "東區公園街125號",
+        "addressLocality": "嘉義市",
+        "addressCountry": "TW"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Taiwan"
+        },
+        {
+          "@type": "City",
+          "name": "嘉義市"
+        },
+        {
+          "@type": "City",
+          "name": "高雄市"
+        },
+        {
+          "@type": "City",
+          "name": "台中市"
+        },
+        {
+          "@type": "City",
+          "name": "台北市"
+        }
+      ],
+      "sameAs": [
+        "https://line.me/ti/p/0ZIgjH_8kC"
+      ],
+      "founder": {
+        "@id": "https://martinbimstudio.github.io/#martin"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://martinbimstudio.github.io/#martin",
+      "name": "陳冠貿",
+      "alternateName": [
+        "Martin Chen",
+        "Martin",
+        "Chen, Kuan-Mao"
+      ],
+      "url": "https://martinbimstudio.github.io/about/",
+      "image": "https://martinbimstudio.github.io/images/team_kuan-mao.png",
+      "jobTitle": "建築師／技術總監",
+      "worksFor": {
+        "@id": "https://martinbimstudio.github.io/#org"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/%E5%86%A0%E8%B2%BF-%E9%99%B3-5b7365a4/",
+        "https://www.facebook.com/martin7654123",
+        "https://www.instagram.com/kuanmaochen/",
+        "https://github.com/MartinBIMstudio",
+        "https://www.720yun.com/u/c02jzp4Ozu1",
+        "https://www.720yun.com/u/34ajOzhfuf8"
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://martinbimstudio.github.io/articles/clash-detection-vs-coordination/#article",
+      "headline": "碰撞檢查和衝突檢討差在哪？為什麼跑完 Navisworks 不等於解決問題",
+      "description": "很多業主收到幾千筆 Navisworks 碰撞報表卻完全看不懂。說明「軟體碰撞檢查（Clash Detection）」與「工程衝突檢討（Coordination）」的本質差別，以及如何把碰撞真正變成可落地的解決方案。",
+      "inLanguage": "zh-Hant-TW",
+      "datePublished": "2026-12-27",
+      "dateModified": "2026-12-27",
+      "author": {
+        "@id": "https://martinbimstudio.github.io/#martin"
+      },
+      "publisher": {
+        "@id": "https://martinbimstudio.github.io/#org"
+      },
+      "image": "https://martinbimstudio.github.io/images/articles/ppt/ppt-c1.jpg",
+      "keywords": "碰撞檢查和衝突檢討, Clash Detection, BIM 衝突檢討, Navisworks 碰撞報表, 機電管線協調",
+      "articleSection": "BIM 常見名詞與觀念",
+      "mainEntityOfPage": {
+        "@id": "https://martinbimstudio.github.io/articles/clash-detection-vs-coordination/#webpage"
+      },
+      "isPartOf": {
+        "@id": "https://martinbimstudio.github.io/articles/#webpage"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://martinbimstudio.github.io/articles/clash-detection-vs-coordination/#webpage",
+      "url": "https://martinbimstudio.github.io/articles/clash-detection-vs-coordination/",
+      "name": "碰撞檢查和衝突檢討差在哪？Navisworks 跑完還缺什麼｜戰神建築資訊整合工作室",
+      "description": "很多業主收到幾千筆 Navisworks 碰撞報表卻完全看不懂。說明「軟體碰撞檢查（Clash Detection）」與「工程衝突檢討（Coordination）」的本質差別，以及如何把碰撞真正變成可落地的解決方案。",
+      "inLanguage": "zh-Hant-TW",
+      "isPartOf": {
+        "@id": "https://martinbimstudio.github.io/#website"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首頁",
+          "item": "https://martinbimstudio.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "專欄文章",
+          "item": "https://martinbimstudio.github.io/articles/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "碰撞檢查和衝突檢討差在哪？為什麼跑完 Navisworks 不等於解決問題",
+          "item": "https://martinbimstudio.github.io/articles/clash-detection-vs-coordination/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body class="subpage">
+<div id="top" class="wrapper">
+<header class="header">
+    <div class="menu-btn" role="button" tabindex="0" aria-label="開啟選單"><i class="font-icon font-menu"></i></div>
+    <div class="menu-logo"><a href="/"><img src="/images/menu-logo.svg" alt="戰神建築資訊整合工作室" width="283" height="283"></a></div>
+    <div class="nav">
+        <div class="close"><a class="close-btn" href="#top" aria-label="關閉選單"><i class="font-icon font-close"></i></a></div>
+        <ul class="menu">
+            <li><a class="menu-item" href="/"><span>首頁</span></a></li><li><a class="menu-item" href="/bim-modeling/"><span>BIM建模</span></a></li><li><a class="menu-item" href="/mep-coordination/"><span>機電整合</span></a></li><li><a class="menu-item" href="/bim-consulting/"><span>BIM顧問</span></a></li><li><a class="menu-item" href="/vr-720/"><span>720度環景</span></a></li><li><a class="menu-item" href="/projects/"><span>作品實績</span></a></li><li><a class="menu-item" href="/about/"><span>關於我們</span></a></li><li><a class="menu-item" href="/talks/"><span>講座分享</span></a></li><li><a class="menu-item" href="/articles/" aria-current="page"><span>專欄文章</span></a></li><li><a class="menu-item" href="/#footer"><span>聯絡資訊</span></a></li>
+        </ul>
+    </div>
+</header>
+<main class="page-main"><nav class="crumbs" aria-label="麵包屑"><a href="/">首頁</a>／<a href="/articles/">專欄文章</a>／<span aria-current="page">碰撞檢查與衝突檢討差異</span></nav>
+
+<article class="post">
+<p class="cat-badge">BIM 常見名詞與觀念</p>
+<h1>碰撞檢查和衝突檢討差在哪？為什麼跑完 Navisworks 不等於解決問題</h1>
+<p class="post-meta">作者：<a href="/about/#martin" rel="author">陳冠貿（Martin Chen）</a>｜戰神建築資訊整合工作室</p>
+<p>不少業主花錢做了 BIM，最後收到一份厚厚幾百頁、寫著「發現上千筆碰撞」的 Navisworks 自動報表，翻了兩頁就頭痛合起來，工地也根本不知道從哪修起。</p>
+<p>之所以會這樣，是因為把<strong>「碰撞檢查（Clash Detection）」</strong>當成了<strong>「衝突檢討（Coordination）」</strong>。前者只是軟體幫你抓出幾何重疊，後者才是靠工程經驗把問題歸類、找出真因、提出可行解法並讓跨單位點頭定案。</p>
+
+<h2>一張圖看懂：軟體跑碰撞 vs 工程師做檢討</h2>
+<figure class="dgm">
+<svg viewBox="0 0 720 220" role="img" aria-labelledby="d-clash-diff" xmlns="http://www.w3.org/2000/svg">
+  <title id="d-clash-diff">碰撞檢查與工程衝突檢討的流程差異</title>
+  <rect width="720" height="220" fill="#141210"/>
+  <!-- Top row: Clash detection -->
+  <rect x="20" y="22" width="180" height="68" rx="4" fill="#1d1a16" stroke="#c97a63" stroke-width="1.3"/>
+  <text x="110" y="48" fill="#c97a63" font-size="13" font-weight="600" text-anchor="middle">碰撞檢查（起點）</text>
+  <text x="110" y="70" fill="#a89f91" font-size="11" text-anchor="middle">軟體比對幾何重疊</text>
+  <line x1="200" y1="56" x2="240" y2="56" stroke="#c97a63" stroke-width="1.5"/>
+  <polygon points="242,56 235,52 235,60" fill="#c97a63"/>
+  <rect x="244" y="22" width="454" height="68" rx="4" fill="#1d1a16" stroke="#7a7064"/>
+  <text x="262" y="48" fill="#e8e2d6" font-size="12">輸出結果：大量零散碰撞點（含大量假碰撞，例如燈具貼天花、套管穿牆）</text>
+  <text x="262" y="70" fill="#a89f91" font-size="11">停在這裡的問題：沒有輕重緩急、沒告訴你誰該讓誰，工地完全無法照辦。</text>
+
+  <!-- Bottom row: Coordination -->
+  <rect x="20" y="116" width="180" height="82" rx="4" fill="#1d1a16" stroke="#6aa382" stroke-width="1.5"/>
+  <text x="110" y="144" fill="#6aa382" font-size="13" font-weight="600" text-anchor="middle">衝突檢討（價值所在）</text>
+  <text x="110" y="166" fill="#e8e2d6" font-size="11" text-anchor="middle">工程判斷＋主動調整</text>
+  <text x="110" y="184" fill="#a89f91" font-size="10" text-anchor="middle">跨單位釋疑到結案</text>
+  <line x1="200" y1="157" x2="240" y2="157" stroke="#6aa382" stroke-width="1.5"/>
+  <polygon points="242,157 235,153 235,161" fill="#6aa382"/>
+
+  <rect x="244" y="116" width="140" height="82" rx="4" fill="#1d1a16" stroke="#c4a36a"/>
+  <text x="314" y="142" fill="#c4a36a" font-size="11" font-weight="600" text-anchor="middle">1. 濾除假碰撞</text>
+  <text x="314" y="164" fill="#e8e2d6" font-size="10" text-anchor="middle">群組歸類同區問題</text>
+  <text x="314" y="182" fill="#a89f91" font-size="10" text-anchor="middle">抓出結構與淨高真因</text>
+
+  <rect x="398" y="116" width="144" height="82" rx="4" fill="#1d1a16" stroke="#c4a36a"/>
+  <text x="470" y="142" fill="#c4a36a" font-size="11" font-weight="600" text-anchor="middle">2. 擬定調整方案</text>
+  <text x="470" y="164" fill="#e8e2d6" font-size="10" text-anchor="middle">依「小讓大、壓讓重」</text>
+  <text x="470" y="182" fill="#a89f91" font-size="10" text-anchor="middle">直接拉好可行路徑</text>
+
+  <rect x="556" y="116" width="142" height="82" rx="4" fill="#1d1a16" stroke="#6aa382"/>
+  <text x="627" y="142" fill="#6aa382" font-size="11" font-weight="600" text-anchor="middle">3. 釋疑與出圖落地</text>
+  <text x="627" y="164" fill="#e8e2d6" font-size="10" text-anchor="middle">送建築結構確認</text>
+  <text x="627" y="182" fill="#a89f91" font-size="10" text-anchor="middle">更新模型與 CSD 圖</text>
+</svg>
+<figcaption>跑完軟體碰撞只是第 10% 的工作；後面 90% 的工程歸類、改管測試與跨專業協調，才是決定案子能不能順利蓋好的關鍵。</figcaption>
+</figure>
+
+<h2>5 個核心差異一次對照</h2>
+<div class="twrap"><table class="vtable">
+<thead><tr><th>比較項目</th><th>碰撞檢查（Clash Detection）</th><th>衝突檢討（Coordination）</th></tr></thead>
+<tbody>
+<tr><td>執行主體</td><td>軟體自動化規則（如 Navisworks）</td><td>具備機電與現場經驗的整合工程師</td></tr>
+<tr><td>抓到的問題</td><td>只有「兩個實體幾何重疊」的地方</td><td>涵蓋實體碰撞、淨高不足、施工手路、搬運動線與維運空間</td></tr>
+<tr><td>呈現方式</td><td>數百至上千筆單點截圖</td><td>按區域與議題歸納的檢討簡報＋剖面標註＋建議方案</td></tr>
+<tr><td>誰該調整？</td><td>軟體不會告訴你誰該讓誰</td><td>依重力優先、大管優先、成本最低原則給出明確調整建議</td></tr>
+<tr><td>對工地的幫助</td><td>僅能當參考線索，工地難以消化</td><td>直接轉化為結構釋疑回覆、CSD 整合圖與套管定位圖</td></tr>
+</tbody>
+</table></div>
+
+<h2>更關鍵的是：軟體抓不到的 3 類「致命軟衝突」</h2>
+<div class="vcards vc3">
+<div class="vcard">
+<h3>1. 空間塞不下設備或搬不進去</h3>
+<p>設備放在機房裡看似沒撞到任何東西，但走廊轉角或樑下淨高不夠，主機根本搬不進機房。</p>
+</div>
+<div class="vcard">
+<h3>2. 沒有維修與操作手路</h3>
+<p>控制箱門打不開、冰水主機抽管空間被牆擋住、天花板檢修口正上方被管線封死，軟體不會報碰撞，但完工後會變維運災難。</p>
+</div>
+<div class="vcard">
+<h3>3. 沒留保溫、坡度與施工裕度</h3>
+<p>兩根管子在模型裡差 1 公分沒撞到，軟體判「零碰撞」，但現場加上保溫層、法蘭和扳手空間根本鎖不起來。</p>
+</div>
+</div>
+
+<figure class="talk-figure"><img src="/images/articles/ppt/ppt-c1.jpg" alt="空調箱長度 290 公分大於樑間距 283 公分" width="709" height="699" loading="lazy"><figcaption>實務案例：空調箱長度 290 公分大於樑間距 283 公分，這類設備與結構空間的衝突，需要工程師連同安裝與檢修條件一起檢討。</figcaption></figure>
+<figure class="talk-figure"><img src="/images/articles/ppt/ppt-k2.jpg" alt="冰水主機搬運高度 240 公分與樑下淨高 245 公分" width="1400" height="627" loading="lazy"><figcaption>冰水主機搬運高度 240 公分對上樑下淨高 245 公分，只剩 5 公分餘裕，這類「動態搬運路徑」正是自動碰撞檢查抓不到、卻必須靠衝突檢討把關的重點。</figcaption></figure>
+
+<aside class="case-box">
+<p class="case-label">實務案例</p>
+<h3>看有具體解法的全棟衝突檢討長什麼樣</h3>
+<p>在我們的<a href="/projects/full-building-bim-review/">集合住宅全棟跨專業 BIM 檢討案例</a>中，每一區衝突都不只標示問題，更直接拉出可行的排水轉折、套管定位與淨高剖面送結構確認結案。</p>
+<p class="case-more"><a href="/projects/full-building-bim-review/">查看完整全棟 BIM 檢討案例 →</a></p>
+</aside>
+
+<p class="post-cta-line">不想只拿到一堆看不懂的碰撞點報表，而是要真正能落地的整合方案？歡迎了解我們的<a href="/mep-coordination/">機電整合</a>與<a href="/bim-consulting/">BIM 顧問</a>服務。</p>
+<p class="related"><span>延伸閱讀：</span><a href="/articles/mep-drawing-review-clash-detection/">管線衝突檢討在看什麼</a><a href="/articles/common-clash-scenarios/">機電整合常見衝突情境與解決方式</a><a href="/articles/mep-construction-detail-checklist/">機電施工細節檢核清單</a><a href="/articles/what-owners-get-from-bim/">業主委託 BIM 會拿到什麼</a><a href="/mep-coordination/">機電整合服務說明</a></p>
+</article>
+
+<aside class="cta">
+    <h2>聯絡取得報價</h2>
+    <p>來信 <a href="mailto:martin7654123@gmail.com">martin7654123@gmail.com</a>，或從 LINE 加入好友。電話 <a href="tel:0978079502">0978079502</a>，週一至週五 09:00～18:00（中午 12:00–13:30 休息）。地址在嘉義市東區公園街125號。</p>
+    <div class="cta-actions">
+        <a href="mailto:martin7654123@gmail.com?subject=%E5%8F%96%E5%BE%97%E5%A0%B1%E5%83%B9">來信取得報價</a>
+        <a href="https://line.me/ti/p/0ZIgjH_8kC" target="_blank" rel="noopener noreferrer">加入 LINE</a>
+    </div>
+</aside>
+
+</main>
+<div class="rightfloat">
+    <ul>
+        <li><a class="line-btn" href="https://line.me/ti/p/0ZIgjH_8kC" target="_blank" rel="noopener noreferrer"><i class="font-icon icon-line"></i><b>加入好友</b></a></li>
+        <li><a class="call-btn" href="tel:0978079502"><i class="font-icon icon-call"></i><b>來電諮詢</b></a></li>
+        <li><a class="quotation-btn" href="mailto:martin7654123@gmail.com?subject=%E5%8F%96%E5%BE%97%E5%A0%B1%E5%83%B9"><i class="font-icon icon-quotation"></i><b>取得報價</b></a></li>
+        <li class="gotop"><a class="gotop-btn" href="#top"><i class="font-icon icon-gotop"></i></a></li>
+    </ul>
+</div>
+<div id="footer" class="footer">
+    <div class="foot-logo"><img src="/images/foot-logo.png" alt="戰神建築資訊整合工作室" width="135" height="154" loading="lazy"></div>
+    <div class="foot-info">
+        <p class="numeral">聯絡</p>
+        <div class="title">戰神建築資訊整合工作室</div>
+        <ul>
+            <li><div class="tit">負責人：</div><div class="txt"><a href="/about/#martin">陳冠貿（Martin Chen）</a></div></li>
+            <li><div class="tit">信箱：</div><div class="txt"><a href="mailto:martin7654123@gmail.com">martin7654123@gmail.com</a></div></li>
+            <li><div class="tit">地址：</div><div class="txt">嘉義市東區公園街125號</div></li>
+            <li><div class="tit">電話：</div><div class="txt"><a href="tel:0978079502">0978079502</a></div></li>
+            <li><div class="tit">時間：</div><div class="txt">週一至週五 09:00～18:00（12:00–13:30 休息）</div></li>
+        </ul>
+    </div>
+    <div class="copy"><p>Copyright © 2023 | BIM Inc. | All Rights Reserved.</p></div>
+</div>
+</div>
+<script src="/script/site.js" defer></script>
+</body>
+</html>
