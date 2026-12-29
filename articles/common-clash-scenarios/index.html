@@ -121,7 +121,7 @@
       "description": "機電 BIM 整合常遇到哪些衝突？整理管線與結構衝突、設備與樑深不符、樓層淨高不足、系統互相干擾、圖面錯漏、引進管、屋頂設備、機房設備、搬運路徑與維修空間等十種情境的判斷方式與解決方向。",
       "inLanguage": "zh-Hant-TW",
       "datePublished": "2026-12-18",
-      "dateModified": "2026-12-21",
+      "dateModified": "2026-12-29",
       "author": {
         "@id": "https://martinbimstudio.github.io/#martin"
       },
@@ -207,6 +207,16 @@
 <figcaption>示意圖：當結構不允許開設所需尺寸的孔洞時，整合會重新安排管線路徑。</figcaption>
 </figure>
 <div class="vcards vc3"><div class="vcard"><h3>情境</h3><p>排水或雨水管群需要穿越地樑，但地樑不允許開設所需尺寸的孔洞；或管路經過後續施工的開挖區。</p></div><div class="vcard"><h3>判斷方式</h3><p>將管線模型與結構模型套疊，確認穿越位置、管群數量與結構開孔原則。</p></div><div class="vcard"><h3>解決方向</h3><p>修正路徑避開結構、改由天井或外側向上接入管道間，或在戶外另設管排位置並加以遮蔽。</p></div></div>
+
+<!-- case-visuals-20261229 -->
+<h2>實務圖面與案例檢討：管線穿樑時的允許開孔範圍與施工前檢核</h2>
+<figure class="talk-figure"><img src="/images/articles/cases/beam-opening-zone-std.webp" alt="RC 梁允許穿管施工標準圖，標示距柱面 2H 禁區、中央 L-2H 允許開孔範圍、施工程序與注意事項" width="1500" height="885" loading="lazy"><figcaption>個案 RC 梁允許穿管施工標準圖（已去識別化）：清楚界定距柱面 2H 以外的允許開孔區、上下保護層（≥H/3 且 ≥20 cm）及施工前須先套圖確認。（注意：不同結構規範對近柱禁區有 1H 或 2H 差異，實際以各案結構技師核定為準）</figcaption></figure>
+<div class="vcards vc3">
+<div class="vcard"><h3>遇到的問題</h3><p>管線過梁衝突是住宅與廠辦最常見的撞擊類型；若未提前確認該案結構允許的穿孔區與補強規定，現場不是被迫降天花，就是臨時停工等結構技師回覆。</p></div>
+<div class="vcard"><h3>檢討方式</h3><p>先在 BIM 中疊合結構梁配筋限制與機電管底高程，把必須穿梁的管線集中整理在允許開孔帶內，並依施工程序事先確認預埋件位置。</p></div>
+<div class="vcard"><h3>對業主的影響</h3><p>大幅降低現場打石與洗洞風險，兼顧結構安全與室內淨高。</p></div>
+</div>
+<!-- /case-visuals-20261229 -->
 
 <aside class="case-box"><p class="case-label">實際案例</p><h3>轉換層排水與結構衝突</h3><p>集合住宅的 7F 轉換層，排水要在樓板內轉折。我們逐支核對穿樑規定，所有套管都落在允許範圍；但有幾處必須動到結構，例如小樑位移約 95 cm、樑底加深、降板加深到 65 cm 並擴大範圍。</p>
 <p>這些整理成釋疑表送結構技師，一週內得到回覆：原則同意，降板區維持中空二次板不可填實，加深的樑依標準詳圖處理。問題在灌漿前就解決。</p><figure class="talk-figure"><img src="/portfolio/019/019_02.jpg" alt="7F 3-C 區排水平面圖，一倍樑深不得穿樑範圍與降板深度" width="1440" height="1782" loading="lazy"><figcaption>3-C 區排水平面：一倍樑深不得穿樑範圍、降板深度與管道間尺寸。</figcaption></figure>

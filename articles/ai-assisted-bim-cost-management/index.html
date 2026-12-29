@@ -118,7 +118,7 @@
       "description": "AI 導入建築與成本管理不是叫它隨便算總價，而是讓 AI 看懂 Excel 標單結構、透過 MCP 串接 Navisworks 建立模型選集與視覺檢核，把繁瑣比對變快、把最終決策權留在專業者手上。",
       "inLanguage": "zh-Hant-TW",
       "datePublished": "2026-12-27",
-      "dateModified": "2026-12-27",
+      "dateModified": "2026-12-29",
       "author": {
         "@id": "https://martinbimstudio.github.io/#martin"
       },
@@ -250,6 +250,17 @@
 <figure class="talk-figure"><img src="/images/talks/aec-ai-tool-map.webp" alt="簡報投影片：AEC 專業者的 AI 工具地圖，分為研究整理、提案視覺、設計推演、工程協作、自動化與 Agent" width="1400" height="787" loading="lazy"><figcaption>AEC AI 工具地圖：成本與數量檢核屬於「工程協作」與「自動化」象限，重點是與現有 BIM／Excel 工作流無縫銜接。</figcaption></figure>
 
 <p class="keyline">想看完整講座內容（包含從空白標單到模型數量檢核的 6 步驟與開源範例架構），可以直接閱讀<a href="/talks/">2026 建築與設計 AI 創新藍圖｜講座分享頁</a>。</p>
+
+<!-- case-visuals-20261229 -->
+<h2>實務圖面與案例檢討：結構化明細表與 AI 輔助篩選核對邏輯</h2>
+<figure class="talk-figure"><img src="/images/articles/cases/structure-quantity-schedule.webp" alt="結構構架明細表，包含構件類型、尺寸、長度、斷面積、側面積與油漆面積等結構化欄位" width="1500" height="674" loading="lazy"><figcaption>標準化模型明細表是 AI 輔助成本管理的前提：只要欄位命名與單位一致，就能讓 AI 批次執行分類、比對與異常值預警。</figcaption></figure>
+<div class="twrap"><table class="vtable"><thead><tr><th>AI 輔助檢核環節</th><th>輸入資料</th><th>實務篩選／檢核案例（去識別化）</th><th>工程師最後把關重點</th></tr></thead><tbody><tr><td>1. 非原生物件分類篩選</td><td>外部匯入之幾何物件清單（如 430 筆未分類物件）</td><td>依幾何特徵與命名規則篩出 40 支實質管段並依管徑統計總長 137.58 m，排除支架與接頭。</td><td>抽核邊界物件是否誤判，確認管徑與材質歸類無誤。</td></tr><tr><td>2. 標單與模型覆蓋率對照</td><td>Excel 標單各分頁＋模型系統彙總表</td><td>自動標記各分頁為 MATCHED（可比對）或 BOQ ONLY（模型未建），秒抓 0% 覆蓋工項。</td><td>確認 BOQ ONLY 屬於合約未建模，而非模型漏建。</td></tr><tr><td>3. 單價與異常量預警</td><td>歷史專案基準區間＋本案明細表</td><td>自動挑出單位誤植（如 cm² 誤作 m²）或數量驟增的樓層與構件。</td><td>回歸圖面與規範核實，由人工拍板是否修正標單。</td></tr></tbody></table></div>
+<div class="vcards vc3">
+<div class="vcard"><h3>遇到的問題</h3><p>大型專案動輒數萬個模型元件與數百項標單明細，純靠人工逐筆篩選非原生物件與比對 Excel 分頁，極易漏看或眼花出錯。</p></div>
+<div class="vcard"><h3>檢討方式</h3><p>先規範 Revit 明細表欄位，再用 AI 協助執行物件分類篩選（排除支架重複計量）與標單覆蓋率自動標記，最後由工程師針對異常項人工複核。</p></div>
+<div class="vcard"><h3>對業主的影響</h3><p>大幅壓縮算量對帳工時，把人力留在高價值的單價合理性與漏項判斷，降低發包估算失誤風險。</p></div>
+</div>
+<!-- /case-visuals-20261229 -->
 
 <aside class="case-box">
 <p class="case-label">實務案例與服務連結</p>

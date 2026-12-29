@@ -121,7 +121,7 @@
       "description": "機電 BIM 模型怎麼建？說明以建築模型建立樓層、連結清圖底圖、確認設備與用材、放置設備與繪製管線、鋪設燈具與探測器、連接設備管路，以及用篩選規則製作系統分色視圖樣板。",
       "inLanguage": "zh-Hant-TW",
       "datePublished": "2026-12-17",
-      "dateModified": "2026-12-21",
+      "dateModified": "2026-12-29",
       "author": {
         "@id": "https://martinbimstudio.github.io/#martin"
       },
@@ -247,6 +247,16 @@
 
 <figure class="talk-figure"><img src="/images/articles/ppt/ppt-m1.jpg" alt="屋頂機房 3D 剖切模型，水泵組、集水管與屋頂太陽能板" width="1400" height="630" loading="lazy"><figcaption>機房 3D 剖切：水泵組、集管與屋頂設備一起建，才看得出管線與結構、設備基礎的關係。</figcaption></figure>
 <figure class="talk-figure"><img src="/images/articles/ppt/ppt-m2.jpg" alt="發電機房與泵浦室 3D 模型，排氣風管與設備配置" width="1190" height="734" loading="lazy"><figcaption>發電機房與泵浦室：設備、排氣風管與管線都依實際尺寸建模。</figcaption></figure>
+<!-- case-visuals-20261229 -->
+<h2>實務圖面與案例檢討：從立管、屋頂水箱到各層分戶的系統建置</h2>
+<figure class="talk-figure"><img src="/images/articles/cases/residential-water-fire-bim.webp" alt="集合住宅給水與消防用水系統 3D BIM 模型，清楚區分主立管、屋頂水箱與各層分戶管路" width="1400" height="1411" loading="lazy"><figcaption>給水與消防系統建置實例（對應<a href="/projects/">作品實績</a>住宅 MEP 案例）：完整串聯屋頂水箱、加壓泵浦、垂直立管與各層分戶支管，確保系統連通性與空間預留一次到位。</figcaption></figure>
+<div class="vcards vc3">
+<div class="vcard"><h3>遇到的問題</h3><p>如果只把管線當成零散線段畫完，沒有區分系統別與連通關係，事後不僅無法分系統檢討，也很難正確統計管徑長度。</p></div>
+<div class="vcard"><h3>檢討方式</h3><p>建置模型時嚴格套用系統分類（給水、消防、污排水等）與真實管件彎頭半徑，並把設備本體與維修空間一併納入模型。</p></div>
+<div class="vcard"><h3>對業主的影響</h3><p>審查人員能一鍵開關單一系統檢視動線，確認水箱泵浦、管道間與各層分戶配管都合理可行。</p></div>
+</div>
+<!-- /case-visuals-20261229 -->
+
 <aside class="case-box"><p class="case-label">實際案例</p><h3>模型要細到每支管的用途、坡度和高程</h3><p>在集合住宅轉換層的排水檢討中，模型不是畫出大概走向就好。我們把污水（SP）、廢水與雨水（WP）、通氣（VP）分開建模，每支管都帶著管徑（50～200 mm）、1% 排水坡度與管頂、管底高程，3D 圖上還標出是哪一戶的廚房、洗衣機或雨水排水。</p>
 <p>模型做到這個程度，才能直接拿來算降板深度、核對穿樑位置，也能讓機電廠照圖施工。</p><figure class="talk-figure"><img src="/portfolio/019/019_05.jpg" alt="七層轉折處 C 等角透視圖，標示廚房、洗衣機、雨水排水與通氣管" width="1512" height="1440" loading="lazy"><figcaption>轉折處 C：每支管的系統、管徑與用途都標在模型上。</figcaption></figure>
 <p class="case-more">這是<a href="/projects/full-building-bim-review/">集合住宅全棟 BIM 檢討與整合</a>其中一項代表性的實務檢討成果範例；整體服務涵蓋全棟建築結構與機電建模、建照階段跨專業干涉與淨高檢討，到發包數量、標單核對與 Revit／IFC 交付，完整四階段內容請看案例頁。</p></aside>

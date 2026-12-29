@@ -121,7 +121,7 @@
       "description": "機電 BIM 建模前要準備什麼？從確認專案性質、CAD 清圖作業與資料歸檔，到依工程標單確認管材、設備型錄、安裝工法、穿樑開孔原則與各區空間需求，說明建模前的準備工作。",
       "inLanguage": "zh-Hant-TW",
       "datePublished": "2026-12-17",
-      "dateModified": "2026-12-21",
+      "dateModified": "2026-12-29",
       "author": {
         "@id": "https://martinbimstudio.github.io/#martin"
       },
@@ -244,6 +244,17 @@
 
 <figure class="talk-figure"><img src="/images/articles/ppt/ppt-p1.jpg" alt="發包圖中的落地空調箱配管及安裝詳圖" width="822" height="553" loading="lazy"><figcaption>發包圖裡的安裝詳圖，是建模時決定設備基礎、防震軟管、存水彎與排水立管位置的依據。</figcaption></figure>
 <figure class="talk-figure"><img src="/images/articles/ppt/ppt-p2.jpg" alt="結構平面圖中的格子樑配置，大樑、小樑與樓板編號" width="898" height="624" loading="lazy"><figcaption>先讀結構圖：格子樑的樑位與樑間距，決定大型設備能不能藏進樑深、管線能從哪裡穿樑。</figcaption></figure>
+<!-- case-visuals-20261229 -->
+<h2>實務圖面與案例檢討：建模前清圖與業主需求確認重點</h2>
+<figure class="talk-figure"><img src="/images/articles/cases/drainage-2d-cad-plan.webp" alt="集合住宅一層污排水設備 2D CAD 平面圖，標示立管、管徑、流向與檢修口" width="1500" height="1024" loading="lazy"><figcaption>建模前清圖底圖實例：在進 Revit 前先檢查 2D 污排水圖的立管編號、管徑標示與地下室車道／地界關係，抓出圖面缺漏。</figcaption></figure>
+<div class="twrap"><table class="vtable"><thead><tr><th>準備項目</th><th>建模前必查內容</th><th>漏查會造成的後果</th></tr></thead><tbody><tr><td>電氣與弱電需求</td><td>公設電錶方式、住戶用電安培、車位充電樁預留與照明感應控制。</td><td>電纜架與管道間尺寸低估，建模完成後被迫重排。</td></tr><tr><td>給排水與降板設定</td><td>同層或異層排水、熱水配置、水錶集中或分層與降板深度。</td><td>排水坡度算錯、降板厚度不足或管線被迫穿主梁。</td></tr><tr><td>結構與標章條件</td><td>結構型式（RC／SRC）、綠建築／智慧建築／耐震標章預留需求。</td><td>漏建感測器或耐震補強區誤開穿樑孔。</td></tr></tbody></table></div>
+<div class="vcards vc3">
+<div class="vcard"><h3>遇到的問題</h3><p>拿到圖就急著開 Revit 建模，常在建到一半才發現立管編號上下層對不起來、或業主其實要留全區充電樁，導致整層重畫。</p></div>
+<div class="vcard"><h3>檢討方式</h3><p>開工前先做 2D 底圖體檢與業主機電需求勾選表，把版本、座標與系統規格一次定調。</p></div>
+<div class="vcard"><h3>對業主的影響</h3><p>前期多花幾天盤點，能省下後期數週的返工時間，讓建模進度又快又準。</p></div>
+</div>
+<!-- /case-visuals-20261229 -->
+
 <aside class="case-box"><p class="case-label">實際案例</p><h3>建模前先把結構穿樑規定讀進來</h3><p>在一個集合住宅的全棟 BIM 檢討裡，我們建模前先從建照結構圖整理出穿樑規定，當成排管的限制條件：</p>
 <div class="chk"><ul>
 <li>距柱面 1 倍樑深範圍內，不得穿孔。</li>

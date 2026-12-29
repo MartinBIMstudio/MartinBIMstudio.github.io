@@ -121,7 +121,7 @@
       "description": "Revit 機電建模要注意什麼？整理建模前的設備用材確認、系統類型設定、立管與管徑變化、管路保溫、電纜架與風管、終端器具對齊天花板高度，以及依大樣圖完成設備接管的實務重點。",
       "inLanguage": "zh-Hant-TW",
       "datePublished": "2026-12-18",
-      "dateModified": "2026-12-21",
+      "dateModified": "2026-12-29",
       "author": {
         "@id": "https://martinbimstudio.github.io/#martin"
       },
@@ -257,6 +257,16 @@
 <p>接管方式會影響日後維修時能否拆卸設備，因此建模時應一併考慮閥件位置與維修空間。</p>
 
 <figure class="talk-figure"><img src="/images/articles/ppt/ppt-r2.jpg" alt="廠房樓層 3D 模型，格子樑、風管、電纜架與空調設備" width="1400" height="683" loading="lazy"><figcaption>樓層 3D 檢視：格子樑、風管、電纜架與設備一起看，比較容易找出彼此卡住的地方。</figcaption></figure>
+<!-- case-visuals-20261229 -->
+<h2>實務圖面與案例檢討：住宅重力排水系統的立管與坡度建模</h2>
+<figure class="talk-figure"><img src="/images/articles/cases/residential-drainage-bim.webp" alt="集合住宅排水系統 Revit 3D 模型，以綠色管路呈現全棟污排水立管、橫幹管與地下室匯集路徑" width="1400" height="1349" loading="lazy"><figcaption>住宅排水系統 Revit 建模實例（對應<a href="/projects/">作品實績</a>住宅 MEP 案例）：重力排水須嚴格依 1/100 坡度建置，從高樓層立管、轉折匯集到地下室排出路徑全部連續檢核。</figcaption></figure>
+<div class="vcards vc3">
+<div class="vcard"><h3>遇到的問題</h3><p>在 Revit 畫重力排水管若為了省事把坡度設成 0%，圖面看起來很整齊，現場一放坡卻立刻撞到結構梁或壓低天花板。</p></div>
+<div class="vcard"><h3>檢討方式</h3><p>依實際管徑與流向設定真實洩水坡度，於轉折匯集層與地下室出口切剖面核對管底高程（BOP），確保不倒坡也不撞梁。</p></div>
+<div class="vcard"><h3>對業主的影響</h3><p>提早在模型階段驗證排水可行性，避免完工後發生排水不順、阻塞或天花板被迫局部降板。</p></div>
+</div>
+<!-- /case-visuals-20261229 -->
+
 <aside class="case-box"><p class="case-label">實際案例</p><h3>排水管轉折，要用剖面算淨高</h3><p>集合住宅轉換層的排水管，從上層樓板內轉折後掛在下層樓板下方。以 2-A 區為例，轉折段長 785 mm，管底距下層樓板 2,598 mm。這些數字要靠剖面一支一支量，平面圖上看不到。</p><figure class="talk-figure"><img src="/portfolio/019/019_07.jpg" alt="7F 2-A 剖面圖，轉折長度 785 與下層淨高 2598" width="1182" height="1422" loading="lazy"><figcaption>2-A 剖面：轉折長度與下層淨高。</figcaption></figure>
 <p class="case-more">這是<a href="/projects/full-building-bim-review/">集合住宅全棟 BIM 檢討與整合</a>其中一項代表性的實務檢討成果範例；整體服務涵蓋全棟建築結構與機電建模、建照階段跨專業干涉與淨高檢討，到發包數量、標單核對與 Revit／IFC 交付，完整四階段內容請看案例頁。</p></aside>
 <h2>建模常見注意事項</h2>

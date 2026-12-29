@@ -118,7 +118,7 @@
       "description": "很多業主問：BIM 模型一鍵算出的工程數量能直接拿來發包嗎？拆解影響 BIM 算量精度的 5 個關鍵條件，說明哪些項目適合用模型算量、哪些必須搭配人工與標單校核。",
       "inLanguage": "zh-Hant-TW",
       "datePublished": "2026-12-27",
-      "dateModified": "2026-12-27",
+      "dateModified": "2026-12-29",
       "author": {
         "@id": "https://martinbimstudio.github.io/#martin"
       },
@@ -264,6 +264,18 @@
 </div>
 
 <p class="keyline">模型算量看的是「可追蹤的幾何證據」：每一筆數量點下去都能在 3D 畫面裡反白高亮，哪一層、哪一支管被算進去、有沒有重複算，肉眼就能驗證。</p>
+
+<!-- case-visuals-20261229 -->
+<h2>實務圖面與案例檢討：Revit 面積分色、結構明細表與算量規則</h2>
+<figure class="talk-figure"><img src="/images/articles/cases/paint-area-plan.webp" alt="集合住宅標準層 Revit 油漆面積估算分色平面圖，依客餐廳、臥室、平台與台階自動分類" width="1500" height="892" loading="lazy"><figcaption>Revit 房間油漆面積分色平面圖實例（對應<a href="/projects/">作品實績</a>集合住宅數量估算案例）：模型建立空間邊界後，即可自動區分各空間類型並輸出面積與周長，視覺化核對有無漏算房間。</figcaption></figure>
+<figure class="talk-figure"><img src="/images/articles/cases/structure-quantity-schedule.webp" alt="Revit 結構構架明細表，依梁斷面尺寸列出長度、斷面積、側面積、底面積與油漆面積" width="1500" height="674" loading="lazy"><figcaption>結構構架數量明細表實例：依梁斷面規格自動彙整總長度、側面積、底面積與油漆面積，大幅減少人工逐支量測與加減錯誤。</figcaption></figure>
+<div class="twrap"><table class="vtable"><thead><tr><th>工項類型</th><th>模型直接提取值</th><th>實務算量轉換與防重複規則（不含金額）</th></tr></thead><tbody><tr><td>降板鋼承板</td><td>降板區淨面積（m²）</td><td>實務須乘以約 1.08 係數（考量搭接與裁切損耗），不能只報淨面積。</td></tr><tr><td>降板防水與止水墩</td><td>降板地坪面積與周長</td><td>防水層須計入「地面＋側牆上翻至止水墩頂部」；止水墩長度須扣除出入口門寬。</td></tr><tr><td>非原生物件管線篩選</td><td>匯入模型全部幾何物件（例：430 筆）</td><td>實務常混入支架、接頭與法蘭；須先篩選分類（例：僅取 40 支實質管段，總長 137.58 m），避免把零件重複計入管長。</td></tr></tbody></table></div>
+<div class="vcards vc3">
+<div class="vcard"><h3>遇到的問題</h3><p>直接按軟體「匯出明細表」就當作發包數量，常因未扣門窗洞口、未算鋼承板損耗，或把管件支架一起計入管長而失真。</p></div>
+<div class="vcard"><h3>檢討方式</h3><p>先以分色平面核對建模範圍是否完整，再依工項建立明確的損耗係數、扣除規則與物件篩選邏輯，將幾何量轉為工程量。</p></div>
+<div class="vcard"><h3>對業主的影響</h3><p>業主與估價團隊拿到的是可追溯、可視覺化核對的算量底稿，查錯速度快，發包數量更有把握。</p></div>
+</div>
+<!-- /case-visuals-20261229 -->
 
 <aside class="case-box">
 <p class="case-label">實務案例與講座延伸</p>

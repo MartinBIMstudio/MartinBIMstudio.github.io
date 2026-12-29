@@ -121,7 +121,7 @@
       "description": "機電 BIM 建模前的 CAD 清圖怎麼做？說明建立基準點、清除建築底圖、以圖塊統一基準、資料歸檔與版本管理，以及在 Revit 中複製建築樓層、連結 CAD 底圖、半色調顯示與系統分視圖。",
       "inLanguage": "zh-Hant-TW",
       "datePublished": "2026-12-18",
-      "dateModified": "2026-12-21",
+      "dateModified": "2026-12-29",
       "author": {
         "@id": "https://martinbimstudio.github.io/#martin"
       },
@@ -239,6 +239,16 @@
 
 <h2>常見問題與注意事項</h2>
 <div class="twrap"><table class="vtable"><thead><tr><th>情況</th><th>可能原因</th><th>處理方式</th></tr></thead><tbody><tr><td>底圖與模型位置對不上</td><td>基準點不同或插入點錯誤</td><td>回到清圖階段，以統一基準點重建圖塊</td></tr><tr><td>底圖比例不對</td><td>匯入單位設定錯誤</td><td>確認 CAD 與 Revit 的單位設定</td></tr><tr><td>平面上看不清楚管線</td><td>底圖線條太重</td><td>將底圖改為半色調</td></tr><tr><td>樓層高程與建築不同</td><td>自行建立樓層</td><td>以複製／監視方式取得建築樓層</td></tr><tr><td>找不到正確版本的圖</td><td>歸檔未標示日期或版次</td><td>設計變更押上日期並保留舊版</td></tr></tbody></table></div>
+
+<!-- case-visuals-20261229 -->
+<h2>實務圖面與案例檢討：乾淨的 2D 機電底圖如何加速 Revit 連結建模</h2>
+<figure class="talk-figure"><img src="/images/articles/cases/drainage-2d-cad-plan.webp" alt="已整理圖層與軸線尺寸之一層污排水設備 2D CAD 平面圖" width="1500" height="1024" loading="lazy"><figcaption>標準化 CAD 底圖實例：保留清晰軸線（1～4、A～C）、樓層基準與立管標註，移除雜亂外部參考與重複圖塊後，連結進 Revit 才能精準對位不拖慢效能。</figcaption></figure>
+<div class="vcards vc3">
+<div class="vcard"><h3>遇到的問題</h3><p>直接把設計單位原封不動的 DWG 匯入 Revit，常因座標原點跑掉、隱藏圖塊過多或單位混用（mm／cm），導致各專業模型疊起來全歪掉。</p></div>
+<div class="vcard"><h3>檢討方式</h3><p>建立標準清圖 SOP：統一單位與專案基準點、Purge 冗餘圖塊、拆開各樓層單純化圖層，再以「連結 CAD」而非匯入方式掛載。</p></div>
+<div class="vcard"><h3>對業主的影響</h3><p>全案建築、結構與機電模型從第一天就嚴密對齊，後續碰撞檢查與套管放樣尺寸不會出現系統性誤差。</p></div>
+</div>
+<!-- /case-visuals-20261229 -->
 
 <aside class="case-box"><p class="case-label">實際案例</p><h3>基準點對齊，結構與機電才套得起來</h3><p>集合住宅的轉換層排水檢討，要把排水管線直接套在結構平面上，逐支看穿樑位置。這一步能成立，前提就是建築、結構、機電的底圖與模型都用同一個基準點。基準點差一點，穿樑位置就差一截，檢討結果也就不準了。</p><figure class="talk-figure"><img src="/portfolio/019/019_01.jpg" alt="七層結構平面套繪排水管線" width="1800" height="1411" loading="lazy"><figcaption>結構平面與排水管線套繪：同一基準點，才能逐支核對穿樑。</figcaption></figure>
 <p class="case-more">這是<a href="/projects/full-building-bim-review/">集合住宅全棟 BIM 檢討與整合</a>其中一項代表性的實務檢討成果範例；整體服務涵蓋全棟建築結構與機電建模、建照階段跨專業干涉與淨高檢討，到發包數量、標單核對與 Revit／IFC 交付，完整四階段內容請看案例頁。</p></aside>

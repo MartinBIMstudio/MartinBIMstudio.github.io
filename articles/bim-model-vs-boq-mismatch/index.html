@@ -118,7 +118,7 @@
       "description": "為什麼 BIM 模型算出的數量，總是和 Excel 工程標單對不上？拆解命名不一致、參數缺漏、單位不同、2D 補充與版本落差 6 大斷點，並提供 Navisworks 6 步驟核對做法。",
       "inLanguage": "zh-Hant-TW",
       "datePublished": "2026-12-27",
-      "dateModified": "2026-12-27",
+      "dateModified": "2026-12-29",
       "author": {
         "@id": "https://martinbimstudio.github.io/#martin"
       },
@@ -262,6 +262,17 @@
 <tr><td>某幾個工項完全抓不到量</td><td>物件命名不一致、或為 2D 規範補充項</td><td>檢查物件屬性欄位，或標記為非模型估算項目由人工覆核</td></tr>
 </tbody>
 </table></div>
+
+<!-- case-visuals-20261229 -->
+<h2>實務圖面與案例檢討：油漆明細表與「模型 vs 標單」三種比對結果</h2>
+<figure class="talk-figure"><img src="/images/articles/cases/paint-area-schedule.webp" alt="集合住宅 2F 至 15F 油漆坪數計算明細表，列出各空間面積、坪數、天花塗層、周長與牆面塗層" width="968" height="1536" loading="lazy"><figcaption>空間粉刷數量明細表實例（對應<a href="/projects/">作品實績</a>集合住宅數量估算案例）：將每個空間的天花塗層與牆面塗層拆開列計，方便與標單逐項對帳。</figcaption></figure>
+<div class="twrap"><table class="vtable"><thead><tr><th>比對狀態分類</th><th>實務常見工項範例（通用化整理）</th><th>對不起來的常見原因</th><th>實務核對處理方式</th></tr></thead><tbody><tr><td>1. MATCHED（模型與標單皆有）</td><td>一般電氣、消防栓、消防灑水系統、製程或主幹管路</td><td>單位不同（支 vs 米 vs 式）、損耗率差異，或模型建到較細層級。</td><td>統一換算單位並比對差異百分比，聚焦抓出落差超過合理區間的品項。</td></tr><tr><td>2. BOQ ONLY（標單有、模型未建）</td><td>特殊滅火系統（如泡沫／氣體滅火）、五金耗材、測試試車費</td><td>合約未納入該系統建模，或該項目屬無法幾何化的管理／試驗費用。</td><td>明確標記「非模型算量範圍」，維持傳統圖說與廠商報價複核，不硬湊模型數字。</td></tr><tr><td>3. MODEL ONLY（模型有、標單未單列）</td><td>臨時預埋件、細部管件接頭、或被歸併於「一式」的附屬構件</td><td>標單採「一式」統包計價，或漏列變更後新增的構件。</td><td>核對是否已內含於主工項單價，若屬漏列則於發包前補入標單避免爭議。</td></tr></tbody></table></div>
+<div class="vcards vc3">
+<div class="vcard"><h3>遇到的問題</h3><p>模型總表和 Excel 標單一比對，常常發現某些系統 100% 對得上、某些系統模型卻是 0，團隊容易誤以為「BIM 算量不準」。</p></div>
+<div class="vcard"><h3>檢討方式</h3><p>先把全部工項分成 MATCHED、BOQ ONLY、MODEL ONLY 三類，先釐清建模覆蓋率，再針對 MATCHED 項目逐一比對單位與損耗。</p></div>
+<div class="vcard"><h3>對業主的影響</h3><p>估價師與業主能把時間花在真正有差異的重點項目，快速抓出漏項與重複計價，不再為「範圍本來就不同」的數字浪費時間。</p></div>
+</div>
+<!-- /case-visuals-20261229 -->
 
 <aside class="case-box">
 <p class="case-label">實務案例與講座延伸</p>
