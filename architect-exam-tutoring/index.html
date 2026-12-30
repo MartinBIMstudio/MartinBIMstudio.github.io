@@ -166,6 +166,24 @@
       "areaServed": {
         "@type": "Country",
         "name": "Taiwan"
+      },
+      "offers": {
+        "@type": "Offer",
+        "name": "單次看圖改圖",
+        "description": "建築師一對一看圖改圖，每次 1 小時，NT$1,500；可延長，依時數計。可線上或當面進行。",
+        "url": "https://martinbimstudio.github.io/architect-exam-tutoring/#plans",
+        "price": "1500",
+        "priceCurrency": "TWD",
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "price": "1500",
+          "priceCurrency": "TWD",
+          "referenceQuantity": {
+            "@type": "QuantitativeValue",
+            "value": 1,
+            "unitCode": "HUR"
+          }
+        }
       }
     },
     {
@@ -209,7 +227,7 @@
           "name": "一堂課多久？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "2026 年敷地家教班的規劃是每堂 3 小時，共 33 個單元、102 小時。"
+            "text": "單次看圖改圖每次 1 小時，可延長，依時數計。短期衝刺包與完整家教班每堂 3 小時。"
           }
         },
         {
@@ -217,7 +235,7 @@
           "name": "費用怎麼計算？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "每小時 NT$1,500 起，實際費用依科目、堂數與批改需求而定。請來信、LINE 或電話聯絡，說明想準備的科目與目前的狀況。"
+            "text": "費用為每小時 NT$1,500 起，共有三種方案。單次看圖改圖：每次 1 小時，NT$1,500，可延長，依時數計。短期衝刺包：10 堂，每堂 3 小時（共 30 小時），依每小時 NT$1,500 計。完整家教班：33 單元、102 小時，每堂 3 小時，依每小時 NT$1,500 計，其中兩堂自主參訪不計費。請來信、LINE 或電話聯絡，說明想準備的科目與目前的狀況。"
           }
         }
       ]
@@ -243,6 +261,21 @@
 }
 </script>
     
+<style>
+.plans { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 16px 0 20px; }
+.plan { padding: 18px 16px 10px; min-width: 0; overflow-wrap: anywhere; }
+.plan h3 { margin-top: 0; }
+.page-main .plan .plan-price { font-size: 26px; color: var(--bronze); font-weight: 600; border-bottom: 1px solid rgba(196, 163, 106, 0.3); padding-bottom: 10px; margin-bottom: 12px; }
+.plan .plan-price span { font-size: 15px; font-weight: 500; color: var(--marble-dim); }
+.plan strong { color: var(--marble); }
+.plan-cta { margin: 0 0 24px; padding: 16px 18px; border: 1px solid rgba(196, 163, 106, 0.35); background: rgba(196, 163, 106, 0.05); }
+.plan-cta > p { margin: 0; overflow-wrap: anywhere; }
+@media screen and (max-width: 720px) {
+  .plans { grid-template-columns: 1fr; }
+  .page-main .plan-cta .cta-actions a { letter-spacing: 0.04em; }
+  .plan-cta { padding: 14px; }
+}
+</style>
 </head>
 
 <body class="subpage">
@@ -308,8 +341,39 @@
 <h2>授課老師</h2>
 <p><a href="/about/#martin">陳冠貿（Martin Chen）</a>，建築師／技術總監。學歷為國立台灣科技大學建築系學士，證照為專技高考建築師。經歷涵蓋住宅大樓、商業辦公、高科技廠房與室內設計，實務逾八年。</p>
 
-<h2>費用</h2>
-<p>每小時 NT$1,500 起，實際費用依科目、堂數與批改需求而定。聯絡時可以說明想準備的是建築設計、敷地計畫，或兩者都要，以及目前的練習狀況。</p>
+<section id="plans" style="scroll-margin-top: 100px;">
+<h2>方案與費用</h2>
+<p>每小時 NT$1,500 起。可以從單次看圖改圖開始，也可以選擇短期衝刺包或完整家教班。</p>
+<div class="plans">
+<article class="vcard plan">
+<h3>單次看圖改圖</h3>
+<p class="plan-price">NT$1,500 <span>／每次 1 小時</span></p>
+<p>可延長，依時數計。</p>
+<p><strong>適合：</strong>已在補習班或自修、想找建築師一對一看圖改圖的考生。</p>
+<p>帶已完成的大小設計圖面，建議課前先傳圖。可線上或當面進行。</p>
+</article>
+<article class="vcard plan">
+<h3>短期衝刺包</h3>
+<p class="plan-price">NT$1,500 <span>／每小時</span></p>
+<p>10 堂，每堂 3 小時（共 30 小時），依每小時 NT$1,500 計。</p>
+<p><strong>適合：</strong>想先試試看、考前衝刺，或針對弱點加強的考生。</p>
+</article>
+<article class="vcard plan">
+<h3>完整家教班</h3>
+<p class="plan-price">NT$1,500 <span>／每小時</span></p>
+<p>33 單元、102 小時，每堂 3 小時，依每小時 NT$1,500 計。</p>
+<p>其中兩堂自主參訪不計費。</p>
+</article>
+</div>
+<div class="plan-cta">
+<p>想詢問哪個方案適合你，請來信 <a href="mailto:martin7654123@gmail.com">martin7654123@gmail.com</a>、<a href="https://line.me/ti/p/0ZIgjH_8kC" target="_blank" rel="noopener noreferrer">加入 LINE</a>，或致電 <a href="tel:0978079502">0978079502</a>，說明想準備的科目與目前的練習狀況。選擇單次看圖改圖的考生，建議在課前先傳圖。</p>
+<div class="cta-actions">
+<a href="mailto:martin7654123@gmail.com?subject=%E5%BB%BA%E7%AF%89%E5%B8%AB%E8%80%83%E8%A9%A6%E8%A1%93%E7%A7%91%E5%AE%B6%E6%95%99%E7%8F%AD">來信詢問方案</a>
+<a href="https://line.me/ti/p/0ZIgjH_8kC" target="_blank" rel="noopener noreferrer">加入 LINE</a>
+<a href="tel:0978079502">致電 0978079502</a>
+</div>
+</div>
+</section>
 
 <h2>如何開始</h2>
 <ol class="tl">
@@ -323,8 +387,8 @@
 <details><summary>是一對一還是小班？</summary><p>提供一對一或小班指導，可依考生的需求安排。</p></details>
 <details><summary>可以線上上課嗎？</summary><p>可以。討論可線上或當面進行。</p></details>
 <details><summary>作品批改是怎麼進行？</summary><p>以學員自己的練習圖或模擬考圖面為基礎，檢討基地配置、動線、平面機能、剖立面與圖面表達。</p></details>
-<details><summary>一堂課多久？</summary><p>2026 年敷地家教班的規劃是每堂 3 小時，共 33 個單元、102 小時。</p></details>
-<details><summary>費用怎麼計算？</summary><p>每小時 NT$1,500 起，實際費用依科目、堂數與批改需求而定。請來信、LINE 或電話聯絡，說明想準備的科目與目前的狀況。</p></details>
+<details><summary>一堂課多久？</summary><p>單次看圖改圖每次 1 小時，可延長，依時數計。短期衝刺包與完整家教班每堂 3 小時。</p></details>
+<details><summary>費用怎麼計算？</summary><p>費用為每小時 NT$1,500 起，共有三種方案。單次看圖改圖：每次 1 小時，NT$1,500，可延長，依時數計。短期衝刺包：10 堂，每堂 3 小時（共 30 小時），依每小時 NT$1,500 計。完整家教班：33 單元、102 小時，每堂 3 小時，依每小時 NT$1,500 計，其中兩堂自主參訪不計費。請來信、LINE 或電話聯絡，說明想準備的科目與目前的狀況。</p></details>
 </section>
 
 <p class="related">相關頁面：<a href="/bim-consulting/">BIM顧問</a><a href="/articles/architect-exam-design-consulting/">建築師考試術科圖面討論</a><a href="/about/#martin">關於陳冠貿</a><a href="/#footer">聯絡資訊</a></p>
