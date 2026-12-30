@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>4D BIM 工進模擬怎麼做？Navisworks 排程整合、建模範圍與營造廠實務｜戰神建築資訊整合工作室</title>
+    <meta name="description" content="完整解析 4D BIM 工程進度模擬的做法：如何把 Revit 3D 模型與 MS Project 進度表串接進 Navisworks TimeLiner，並說明大型公建案報價前必確認的包含與排除範圍。">
+    <meta name="keywords" content="4D BIM, 工進模擬, Navisworks 4D, 工程進度模擬, BIM 排程整合, 營造廠 BIM">
+    <link rel="canonical" href="https://martinbimstudio.github.io/articles/4d-bim-construction-schedule-simulation/">
+    <link rel="alternate" hreflang="zh-Hant-TW" href="https://martinbimstudio.github.io/articles/4d-bim-construction-schedule-simulation/">
+    <link rel="alternate" hreflang="x-default" href="https://martinbimstudio.github.io/articles/4d-bim-construction-schedule-simulation/">
+    <link rel="icon" href="/images/logo.png" type="image/png">
+    <link rel="apple-touch-icon" href="/images/logo.png">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="zh_TW">
+    <meta property="og:site_name" content="戰神建築資訊整合工作室">
+    <meta property="og:title" content="4D BIM 工進模擬怎麼做？Navisworks 排程整合、建模範圍與營造廠實務｜戰神建築資訊整合工作室">
+    <meta property="og:description" content="完整解析 4D BIM 工程進度模擬的做法：如何把 Revit 3D 模型與 MS Project 進度表串接進 Navisworks TimeLiner，並說明大型公建案報價前必確認的包含與排除範圍。">
+    <meta property="og:url" content="https://martinbimstudio.github.io/articles/4d-bim-construction-schedule-simulation/">
+    <meta property="og:image" content="https://martinbimstudio.github.io/images/articles/case2026/diagram-4d-bim-workflow.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="4D BIM 工進模擬怎麼做？Navisworks 排程整合、建模範圍與營造廠實務｜戰神建築資訊整合工作室">
+    <meta name="twitter:description" content="完整解析 4D BIM 工程進度模擬的做法：如何把 Revit 3D 模型與 MS Project 進度表串接進 Navisworks TimeLiner，並說明大型公建案報價前必確認的包含與排除範圍。">
+    <meta name="twitter:image" content="https://martinbimstudio.github.io/images/articles/case2026/diagram-4d-bim-workflow.webp">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&amp;family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=Noto+Serif+TC:wght@500;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style/style.css?v=20261221">
+    <link rel="stylesheet" href="/style/pages.css?v=20261230">
+    
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://martinbimstudio.github.io/#website",
+      "url": "https://martinbimstudio.github.io/",
+      "name": "戰神建築資訊整合工作室",
+      "inLanguage": "zh-Hant-TW",
+      "publisher": {
+        "@id": "https://martinbimstudio.github.io/#org"
+      }
+    },
+    {
+      "@type": [
+        "ProfessionalService",
+        "LocalBusiness"
+      ],
+      "@id": "https://martinbimstudio.github.io/#org",
+      "name": "戰神建築資訊整合工作室",
+      "alternateName": "Martin BIM Integration Studio",
+      "url": "https://martinbimstudio.github.io/",
+      "image": "https://martinbimstudio.github.io/images/banner.jpg",
+      "email": "martin7654123@gmail.com",
+      "telephone": "+886978079502",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "公園街125號",
+        "addressLocality": "東區",
+        "addressRegion": "嘉義市",
+        "addressCountry": "TW"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "台灣"
+      },
+      "founder": {
+        "@id": "https://martinbimstudio.github.io/#martin"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://martinbimstudio.github.io/#martin",
+      "name": "陳冠貿",
+      "alternateName": "Martin Chen",
+      "jobTitle": "創辦人",
+      "url": "https://martinbimstudio.github.io/about/#martin",
+      "worksFor": {
+        "@id": "https://martinbimstudio.github.io/#org"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://martinbimstudio.github.io/articles/4d-bim-construction-schedule-simulation/#article",
+      "headline": "4D BIM 工進模擬怎麼做？Navisworks 排程整合、建模範圍與營造廠實務",
+      "description": "完整解析 4D BIM 工程進度模擬的做法：如何把 Revit 3D 模型與 MS Project 進度表串接進 Navisworks TimeLiner，並說明大型公建案報價前必確認的包含與排除範圍。",
+      "image": "https://martinbimstudio.github.io/images/articles/case2026/diagram-4d-bim-workflow.webp",
+      "inLanguage": "zh-Hant-TW",
+      "datePublished": "2026-12-30",
+      "dateModified": "2026-12-30",
+      "author": {
+        "@id": "https://martinbimstudio.github.io/#martin"
+      },
+      "publisher": {
+        "@id": "https://martinbimstudio.github.io/#org"
+      },
+      "mainEntityOfPage": "https://martinbimstudio.github.io/articles/4d-bim-construction-schedule-simulation/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首頁",
+          "item": "https://martinbimstudio.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "專欄文章",
+          "item": "https://martinbimstudio.github.io/articles/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "4D BIM 工進模擬實務",
+          "item": "https://martinbimstudio.github.io/articles/4d-bim-construction-schedule-simulation/"
+        }
+      ]
+    }
+  ]
+}
+    </script>
+</head>
+<body class="subpage">
+<div id="top" class="wrapper">
+<header class="header">
+    <div class="menu-btn" role="button" tabindex="0" aria-label="開啟選單"><i class="font-icon font-menu"></i></div>
+    <div class="menu-logo"><a href="/"><img src="/images/menu-logo.svg" alt="戰神建築資訊整合工作室" width="283" height="283"></a></div>
+    <div class="nav">
+        <div class="close"><a class="close-btn" href="#top" aria-label="關閉選單"><i class="font-icon font-close"></i></a></div>
+        <ul class="menu">
+            <li><a class="menu-item" href="/"><span>首頁</span></a></li><li><a class="menu-item" href="/bim-modeling/"><span>BIM建模</span></a></li><li><a class="menu-item" href="/mep-coordination/"><span>機電整合</span></a></li><li><a class="menu-item" href="/bim-consulting/"><span>BIM顧問</span></a></li><li><a class="menu-item" href="/architect-exam-tutoring/"><span>術科家教班</span></a></li><li><a class="menu-item" href="/vr-720/"><span>720度環景</span></a></li><li><a class="menu-item" href="/projects/"><span>作品實績</span></a></li><li><a class="menu-item" href="/about/"><span>關於我們</span></a></li><li><a class="menu-item" href="/talks/"><span>講座分享</span></a></li><li><a class="menu-item" href="/articles/" aria-current="page"><span>專欄文章</span></a></li><li><a class="menu-item" href="/#footer"><span>聯絡資訊</span></a></li>
+        </ul>
+    </div>
+</header>
+<main class="page-main">
+<nav class="crumbs" aria-label="麵包屑"><a href="/">首頁</a>／<a href="/articles/">專欄文章</a>／<span aria-current="page">4D BIM 工進模擬實務</span></nav>
+<article class="post">
+<p class="cat-badge">整合流程與觀念</p>
+<h1>4D BIM 工進模擬怎麼做？Navisworks 排程整合、建模範圍與營造廠實務</h1>
+<p class="post-meta">作者：<a href="/about/#martin" rel="author">陳冠貿（Martin Chen）</a>｜戰神建築資訊整合工作室<span id="article-view-count" class="article-view-count" hidden><span class="article-view-sep" aria-hidden="true">｜</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>閱讀次數 <span id="busuanzi_value_page_pv"></span></span></p>
+<p>在大型公共工程統包備標或高難度地下室開挖案中，業主與營造廠常會要求製作<strong>4D BIM 工程進度模擬</strong>——也就是把「3D 空間模型」加上「第 4 維度：時間排程」。但實務上許多團隊只把 4D 當成宣傳動畫，忽略了模型拆分粒度與工項邊界，導致做到一半卡關或追加費用。這篇以地下五層、地上十二層的大型公建 4D 模擬實務經驗，拆解完整做法與範圍界定。</p>
+
+<h2>一、4D BIM 工進模擬的核心架構</h2>
+<p>4D 模擬並不是在動畫軟體裡手動拉時間軸，而是將 <strong>Revit 3D 模型</strong> 與 <strong>MS Project（或 P6）工程進度表</strong> 匯入 <strong>Navisworks TimeLiner</strong>，透過 WBS 編碼或搜尋集（Search Sets）建立「構件 ↔ 工期」的對應關係。</p>
+<figure class="talk-figure"><img src="/images/articles/case2026/diagram-4d-bim-workflow.webp" alt="4D BIM 工程進度模擬整合流程圖，串接 Revit 3D 模型與 MS Project 進度表進入 Navisworks TimeLiner" width="1400" height="884" loading="lazy"><figcaption>4D BIM 整合流程：模型拆分方式必須對齊進度表的工項層級，才能反映真實施工順序。</figcaption></figure>
+
+
+<h2>實務展示一：四階段 4D 工程進度模擬順序</h2>
+<p>在 Navisworks TimeLiner 中完成模型與進度表綁定後，團隊可以用統一視角逐階段檢視地下室開挖、低樓層轉折、標準層主體攀升到外牆封頂的完整施工推進過程，快速確認要徑順序與場地調度是否合理：</p>
+<figure class="talk-figure"><img src="/images/articles/case2026/diagram-4d-phased-sequence.webp" alt="4D BIM 四階段施工進度模擬實例：地下室開挖、基礎與低樓層結構、標準層結構攀升到結構封頂與外牆完成" width="1520" height="1184" loading="lazy"><figcaption>4D 施工順序實例：從地下開挖到結構封頂與外牆完成，每一階段都對應實際工程進度里程碑。</figcaption></figure>
+
+<h2>實務展示二：高科技廠房 Navisworks 全廠整合與分系統選集</h2>
+<p>若是大型<strong>高科技廠房</strong>專案，除了土建結構（CSA）之外，還包含空調（HVAC）、排氣（Exhaust）、製程公用管線（Process Utility）、純水／冷卻水（PCW）、電力與消防等十餘套系統。執行 4D 進度模擬與分階段檢討前，必須先在 Navisworks 建立清晰的系統選集樹狀架構，才能讓土建封頂與各系統管線吊裝依序銜接：</p>
+<figure class="talk-figure"><img src="/images/articles/case2026/diagram-4d-fab-systems.webp" alt="高科技廠房 Navisworks 全廠整合模型與 11 大分系統選集實例，包含整體量體、核心工程範圍、HVAC 空調風管與分系統樹狀目錄" width="1520" height="1124" loading="lazy"><figcaption>高科技廠房模型實例：透過全廠整合模型與 CSA／HVAC／製程管線分系統選集，支撐大型廠房的分區 4D 排程與介面檢核。</figcaption></figure>
+
+<h2>二、為什麼很多 4D 模擬做到一半做不下去？</h2>
+<ul>
+  <li><strong>模型沒照施工分區拆分：</strong>例如一整層樓板建在同一塊物件裡，但現場分 A、B、C 三區澆置，匯入 Navisworks 後就無法表現分區進度。</li>
+  <li><strong>進度表與模型粒度落差太大：</strong>進度表只有「結構工程 300 天」，模型卻有上萬個構件；或是進度表細到每日鋼筋綁紮，模型卻只做到 LOD 200。</li>
+  <li><strong>沒先區分「結構階段」與「裝修階段」：</strong>實務上建議把 4D 拆成「結構與外牆模擬」與「裝修工程模擬」兩階段執行，先鎖定主體要徑（如逆打工法、擋土開挖、各樓層結構與帷幕），再疊加室內裝修進場順序。</li>
+</ul>
+
+<h2>三、委託或報價前必確認的範圍邊界</h2>
+<p>以地下五層、地上十二層的公共建築為例，為了讓工期與預算可控，開案前務必在合約或報價單白紙黑字寫清楚哪些要做、哪些不做：</p>
+<figure class="talk-figure"><img src="/images/articles/case2026/diagram-4d-scope-boundary.webp" alt="4D 工進模擬通常包含項目與通常排除項目對照表" width="1400" height="824" loading="lazy"><figcaption>範圍邊界對照：先釐清是否含假設工程、塔吊與逆打細部灌漿，可避免後續爭議。</figcaption></figure>
+
+<h2>四、營造廠導入 4D BIM 的實際價值</h2>
+<ol>
+  <li><strong>備標與審查溝通：</strong>讓評選委員與業主在幾分鐘內看懂 3 年以上工期的關鍵里程碑（例如舊建物拆除、擋土牆、開挖支撐到結構封頂）。</li>
+  <li><strong>提前發現工序介面衝突：</strong>檢視外牆帷幕、施工架拆架與室內裝修進場的時間重疊，避免現場互相等待。</li>
+  <li><strong>進度視覺化追蹤：</strong>後續可將「預定進度」與「實際進度」並排比對，直覺看出落後工區。</li>
+</ol>
+
+<section class="faq"><h2>常見問題</h2>
+<details><summary>做 4D 工進模擬一定要先有 Revit 模型嗎？</summary><p>是的，4D 是建立在 3D 模型與進度表的連結上。如果還沒有 3D 模型，可由 BIM 團隊依建築與結構圖說同步建置適合 4D 拆分的模型，再銜接進度表。</p></details>
+<details><summary>4D 模擬影片和一般 3D 動畫有什麼不同？</summary><p>一般 3D 動畫重視鏡頭美感，但與實際工期無關；4D BIM 模擬直接綁定 MS Project 要徑排程，當工期調整時只需更新排程表即可重新產出，具備工程檢核價值。</p></details>
+</section>
+<p class="related">相關服務與文章：<a href="/bim-modeling/">BIM建模服務</a><a href="/bim-consulting/">BIM專案顧問</a><a href="/articles/what-is-bim-lod/">LOD 是什麼？各階段該選哪一級</a><a href="/projects/">作品實績</a></p>
+</article>
+
+<aside class="cta">
+    <h2>聯絡取得報價</h2>
+    <p>來信 <a href="mailto:martin7654123@gmail.com">martin7654123@gmail.com</a>，或從 LINE 加入好友。電話 <a href="tel:0978079502">0978079502</a>，週一至週五 09:00～18:00（中午 12:00–13:30 休息）。地址在嘉義市東區公園街125號。</p>
+    <div class="cta-actions">
+        <a href="mailto:martin7654123@gmail.com?subject=%E5%8F%96%E5%BE%97%E5%A0%B1%E5%83%B9">來信取得報價</a>
+        <a href="https://line.me/ti/p/0ZIgjH_8kC" target="_blank" rel="noopener noreferrer">加入 LINE</a>
+    </div>
+</aside>
+
+</main>
+<div class="rightfloat">
+    <ul>
+        <li><a class="line-btn" href="https://line.me/ti/p/0ZIgjH_8kC" target="_blank" rel="noopener noreferrer"><i class="font-icon icon-line"></i><b>加入好友</b></a></li>
+        <li><a class="call-btn" href="tel:0978079502"><i class="font-icon icon-call"></i><b>來電諮詢</b></a></li>
+        <li><a class="quotation-btn" href="mailto:martin7654123@gmail.com?subject=%E5%8F%96%E5%BE%97%E5%A0%B1%E5%83%B9"><i class="font-icon icon-quotation"></i><b>取得報價</b></a></li>
+        <li class="gotop"><a class="gotop-btn" href="#top"><i class="font-icon icon-gotop"></i></a></li>
+    </ul>
+</div>
+<div id="footer" class="footer">
+    <div class="foot-logo"><img src="/images/foot-logo.png" alt="戰神建築資訊整合工作室" width="135" height="154" loading="lazy"></div>
+    <div class="foot-info">
+        <p class="numeral">聯絡</p>
+        <div class="title">戰神建築資訊整合工作室</div>
+        <ul>
+            <li><div class="tit">負責人：</div><div class="txt"><a href="/about/#martin">陳冠貿（Martin Chen）</a></div></li>
+            <li><div class="tit">信箱：</div><div class="txt"><a href="mailto:martin7654123@gmail.com">martin7654123@gmail.com</a></div></li>
+            <li><div class="tit">地址：</div><div class="txt">嘉義市東區公園街125號</div></li>
+            <li><div class="tit">電話：</div><div class="txt"><a href="tel:0978079502">0978079502</a></div></li>
+            <li><div class="tit">時間：</div><div class="txt">週一至週五 09:00～18:00（12:00–13:30 休息）</div></li>
+        </ul>
+    </div>
+    <div class="copy"><p>Copyright © 2023 | BIM Inc. | All Rights Reserved.</p></div>
+</div>
+</div>
+<script src="/script/site.js" defer></script>
+</body>
+</html>
+

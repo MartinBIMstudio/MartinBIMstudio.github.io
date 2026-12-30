@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>油漆坪數怎麼算？從建築平面圖到 BIM 模型精準估算室內粉刷面積｜戰神建築資訊整合工作室</title>
+    <meta name="description" content="油漆坪數怎麼算才不會多估或漏算？整理牆面與天花板粉刷面積公式、門窗開口扣除原則，並以 2F–15F 集合住宅實務案例說明如何用 BIM 模型自動分區算量。">
+    <meta name="keywords" content="油漆坪數怎麼算, 油漆面積計算, 室內粉刷坪數, 牆面坪數公式, BIM 數量計算, 工程估價">
+    <link rel="canonical" href="https://martinbimstudio.github.io/articles/paint-area-calculation-from-floor-plan/">
+    <link rel="alternate" hreflang="zh-Hant-TW" href="https://martinbimstudio.github.io/articles/paint-area-calculation-from-floor-plan/">
+    <link rel="alternate" hreflang="x-default" href="https://martinbimstudio.github.io/articles/paint-area-calculation-from-floor-plan/">
+    <link rel="icon" href="/images/logo.png" type="image/png">
+    <link rel="apple-touch-icon" href="/images/logo.png">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="zh_TW">
+    <meta property="og:site_name" content="戰神建築資訊整合工作室">
+    <meta property="og:title" content="油漆坪數怎麼算？從建築平面圖到 BIM 模型精準估算室內粉刷面積｜戰神建築資訊整合工作室">
+    <meta property="og:description" content="油漆坪數怎麼算才不會多估或漏算？整理牆面與天花板粉刷面積公式、門窗開口扣除原則，並以 2F–15F 集合住宅實務案例說明如何用 BIM 模型自動分區算量。">
+    <meta property="og:url" content="https://martinbimstudio.github.io/articles/paint-area-calculation-from-floor-plan/">
+    <meta property="og:image" content="https://martinbimstudio.github.io/images/articles/case2026/diagram-paint-area-formula.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="油漆坪數怎麼算？從建築平面圖到 BIM 模型精準估算室內粉刷面積｜戰神建築資訊整合工作室">
+    <meta name="twitter:description" content="油漆坪數怎麼算才不會多估或漏算？整理牆面與天花板粉刷面積公式、門窗開口扣除原則，並以 2F–15F 集合住宅實務案例說明如何用 BIM 模型自動分區算量。">
+    <meta name="twitter:image" content="https://martinbimstudio.github.io/images/articles/case2026/diagram-paint-area-formula.webp">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&amp;family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=Noto+Serif+TC:wght@500;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style/style.css?v=20261221">
+    <link rel="stylesheet" href="/style/pages.css?v=20261230">
+    
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://martinbimstudio.github.io/#website",
+      "url": "https://martinbimstudio.github.io/",
+      "name": "戰神建築資訊整合工作室",
+      "inLanguage": "zh-Hant-TW",
+      "publisher": {
+        "@id": "https://martinbimstudio.github.io/#org"
+      }
+    },
+    {
+      "@type": [
+        "ProfessionalService",
+        "LocalBusiness"
+      ],
+      "@id": "https://martinbimstudio.github.io/#org",
+      "name": "戰神建築資訊整合工作室",
+      "alternateName": "Martin BIM Integration Studio",
+      "url": "https://martinbimstudio.github.io/",
+      "image": "https://martinbimstudio.github.io/images/banner.jpg",
+      "email": "martin7654123@gmail.com",
+      "telephone": "+886978079502",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "公園街125號",
+        "addressLocality": "東區",
+        "addressRegion": "嘉義市",
+        "addressCountry": "TW"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "台灣"
+      },
+      "founder": {
+        "@id": "https://martinbimstudio.github.io/#martin"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://martinbimstudio.github.io/#martin",
+      "name": "陳冠貿",
+      "alternateName": "Martin Chen",
+      "jobTitle": "創辦人",
+      "url": "https://martinbimstudio.github.io/about/#martin",
+      "worksFor": {
+        "@id": "https://martinbimstudio.github.io/#org"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://martinbimstudio.github.io/articles/paint-area-calculation-from-floor-plan/#article",
+      "headline": "油漆坪數怎麼算？從建築平面圖到 BIM 模型精準估算室內粉刷面積",
+      "description": "油漆坪數怎麼算才不會多估或漏算？整理牆面與天花板粉刷面積公式、門窗開口扣除原則，並以 2F–15F 集合住宅實務案例說明如何用 BIM 模型自動分區算量。",
+      "image": "https://martinbimstudio.github.io/images/articles/case2026/diagram-paint-area-formula.webp",
+      "inLanguage": "zh-Hant-TW",
+      "datePublished": "2026-12-30",
+      "dateModified": "2026-12-30",
+      "author": {
+        "@id": "https://martinbimstudio.github.io/#martin"
+      },
+      "publisher": {
+        "@id": "https://martinbimstudio.github.io/#org"
+      },
+      "mainEntityOfPage": "https://martinbimstudio.github.io/articles/paint-area-calculation-from-floor-plan/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首頁",
+          "item": "https://martinbimstudio.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "專欄文章",
+          "item": "https://martinbimstudio.github.io/articles/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "油漆坪數計算與 BIM 算量",
+          "item": "https://martinbimstudio.github.io/articles/paint-area-calculation-from-floor-plan/"
+        }
+      ]
+    }
+  ]
+}
+    </script>
+</head>
+<body class="subpage">
+<div id="top" class="wrapper">
+<header class="header">
+    <div class="menu-btn" role="button" tabindex="0" aria-label="開啟選單"><i class="font-icon font-menu"></i></div>
+    <div class="menu-logo"><a href="/"><img src="/images/menu-logo.svg" alt="戰神建築資訊整合工作室" width="283" height="283"></a></div>
+    <div class="nav">
+        <div class="close"><a class="close-btn" href="#top" aria-label="關閉選單"><i class="font-icon font-close"></i></a></div>
+        <ul class="menu">
+            <li><a class="menu-item" href="/"><span>首頁</span></a></li><li><a class="menu-item" href="/bim-modeling/"><span>BIM建模</span></a></li><li><a class="menu-item" href="/mep-coordination/"><span>機電整合</span></a></li><li><a class="menu-item" href="/bim-consulting/"><span>BIM顧問</span></a></li><li><a class="menu-item" href="/architect-exam-tutoring/"><span>術科家教班</span></a></li><li><a class="menu-item" href="/vr-720/"><span>720度環景</span></a></li><li><a class="menu-item" href="/projects/"><span>作品實績</span></a></li><li><a class="menu-item" href="/about/"><span>關於我們</span></a></li><li><a class="menu-item" href="/talks/"><span>講座分享</span></a></li><li><a class="menu-item" href="/articles/" aria-current="page"><span>專欄文章</span></a></li><li><a class="menu-item" href="/#footer"><span>聯絡資訊</span></a></li>
+        </ul>
+    </div>
+</header>
+<main class="page-main">
+<nav class="crumbs" aria-label="麵包屑"><a href="/">首頁</a>／<a href="/articles/">專欄文章</a>／<span aria-current="page">油漆坪數計算與 BIM 算量</span></nav>
+<article class="post">
+<p class="cat-badge">數量、標單與 AI 應用</p>
+<h1>油漆坪數怎麼算？從建築平面圖到 BIM 模型精準估算室內粉刷面積</h1>
+<p class="post-meta">作者：<a href="/about/#martin" rel="author">陳冠貿（Martin Chen）</a>｜戰神建築資訊整合工作室<span id="article-view-count" class="article-view-count" hidden><span class="article-view-sep" aria-hidden="true">｜</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>閱讀次數 <span id="busuanzi_value_page_pv"></span></span></p>
+<p>不論是室內裝修估價，或是建設公司發包整棟集合住宅的油漆粉刷工程，<strong>「油漆坪數怎麼算」</strong>都是最常出現誤差的項目之一。傳統做法常用「地坪 × 2.5～3 倍」粗估，但在樑深變化大、門窗開口多或梯廳挑高不同的建築裡，粗估往往會和實際施工量差到 15% 以上。這篇從基本公式講起，並用我們實際做過的 2F 至 15F 集合住宅油漆面積估算案例，說明如何用 BIM 模型把每一間房的粉刷面積算準。</p>
+
+<h2>一、室內油漆坪數的基本計算公式</h2>
+<p>精準計算油漆面積，必須把「牆面」與「天花板」分開算，再換算成台灣習慣使用的「坪」（<strong>1 坪 ＝ 3.3058 平方公尺</strong>）：</p>
+<ul>
+  <li><strong>牆面粉刷淨面積（m²）</strong>＝（室內牆面總周長 × 粉刷淨高）－ 門窗與櫃體不刷區域面積。</li>
+  <li><strong>天花板粉刷面積（m²）</strong>＝ 室內淨面積（若有平釘天花板或明樑側邊需粉刷，樑側面須另計）。</li>
+  <li><strong>換算坪數</strong>＝ 總粉刷面積（m²）÷ 3.3058（或 × 0.3025）。</li>
+</ul>
+<figure class="talk-figure"><img src="/images/articles/case2026/diagram-paint-area-formula.webp" alt="室內油漆面積計算邏輯示意圖，比較手動公式與 BIM 房間邊界自動算量流程" width="1400" height="864" loading="lazy"><figcaption>油漆算量邏輯：牆面須扣除門窗開口並確認粉刷淨高；多樓層專案用 BIM 房間邊界統計最不易漏算。</figcaption></figure>
+
+<h2>二、集合住宅實務案例：2F–15F 分區上色與明細表算量</h2>
+<p>在整棟集合住宅工程中，不同空間（居室、梯廳、樓梯間、管道間周邊）的油漆規範與單價不同，而且 2F 到 15F 的樑深與標準層配置常有細微差異。若用人工拿比例尺在 CAD 上逐段量測，不僅耗時，設計一改版就得全部重算。</p>
+<p>透過 BIM 模型建立房間（Room）邊界與牆面飾面分類後，可以直接產出<strong>「分色平面圖」</strong>與<strong>「各樓層空間油漆面積明細表」</strong>，讓估價人員一眼核對哪些區域算在內、哪些區域已扣除：</p>
+<figure class="talk-figure"><img src="/images/articles/case2026/paint-01.webp" alt="集合住宅標準層油漆面積估算分色平面圖，依不同粉刷空間類別上色標示" width="1380" height="870" loading="lazy"><figcaption>實務案例（分色平面圖 A）：依居室、梯廳與公設空間上色，清楚界定各區計量範圍。</figcaption></figure>
+<figure class="talk-figure"><img src="/images/articles/case2026/paint-02.webp" alt="集合住宅另一樓層油漆面積估算分色平面圖，標示不同粉刷區段" width="1380" height="870" loading="lazy"><figcaption>實務案例（分色平面圖 B）：跨樓層比對公設與戶內配置變化，避免直接套用同一層數據造成誤差。</figcaption></figure>
+<figure class="talk-figure"><img src="/images/articles/case2026/paint-03.webp" alt="2F 至 15F 油漆面積估算明細表，列出各樓層與空間之牆面與天花粉刷數量" width="1241" height="1755" loading="lazy"><figcaption>實務案例（數量明細表）：由模型直接匯出各樓層與空間編號之粉刷面積，可同步轉成 Excel 供發包核對。</figcaption></figure>
+
+<h2>三、算油漆面積最容易踩到的 4 個坑</h2>
+<ol>
+  <li><strong>忘記區分「牆面淨高」與「樓層高度」：</strong>有平釘天花板的空間，粉刷高度通常算到天花板完成面再加 10～15 cm 收邊，而不是整層樓高。</li>
+  <li><strong>門窗開口扣除標準不一致：</strong>工程慣例常約定小於特定面積的開口不扣，大面積落地窗或浴廁貼磚牆則必須完全扣除，發包前應先對齊規則。</li>
+  <li><strong>樑側與柱面漏算：</strong>無天花板裝修的地下室或明樑區域，樑底與兩側展開面積相當可觀，用 3D 模型算量能自動把結構樑柱展開計入。</li>
+  <li><strong>沒有附上計量範圍圖：</strong>只交一張總坪數表格，廠商與業主很難對帳；附上分色平面圖就能把每一筆數字對應回空間位置。</li>
+</ol>
+
+<section class="faq"><h2>常見問題</h2>
+<details><summary>一般住宅室內油漆，用地坪乘以 3 倍準嗎？</summary><p>只能當作初期抓預算的粗略參考。只要隔間牆多、挑高超過 3.2 公尺，或有大量木作櫃體與磁磚牆，實際粉刷面積就可能與 3 倍粗估值落差很大，建議仍依平面圖逐區計算。</p></details>
+<details><summary>沒有全棟 BIM 模型，也能做精準的油漆與裝修算量嗎？</summary><p>可以。只要提供正確的建築平面圖（DWG 或 PDF）與各空間裝修表，我們就能快速建置算量專用模型，產出分色核對圖與 Excel 明細表。</p></details>
+</section>
+<p class="related">相關服務與文章：<a href="/bim-modeling/">BIM建模與算量服務</a><a href="/articles/is-bim-quantity-takeoff-accurate/">BIM 數量計算準不準？5 個條件解析</a><a href="/articles/bim-model-vs-boq-mismatch/">模型數量和標單對不起來怎麼辦</a><a href="/projects/">作品實績</a></p>
+</article>
+
+<aside class="cta">
+    <h2>聯絡取得報價</h2>
+    <p>來信 <a href="mailto:martin7654123@gmail.com">martin7654123@gmail.com</a>，或從 LINE 加入好友。電話 <a href="tel:0978079502">0978079502</a>，週一至週五 09:00～18:00（中午 12:00–13:30 休息）。地址在嘉義市東區公園街125號。</p>
+    <div class="cta-actions">
+        <a href="mailto:martin7654123@gmail.com?subject=%E5%8F%96%E5%BE%97%E5%A0%B1%E5%83%B9">來信取得報價</a>
+        <a href="https://line.me/ti/p/0ZIgjH_8kC" target="_blank" rel="noopener noreferrer">加入 LINE</a>
+    </div>
+</aside>
+
+</main>
+<div class="rightfloat">
+    <ul>
+        <li><a class="line-btn" href="https://line.me/ti/p/0ZIgjH_8kC" target="_blank" rel="noopener noreferrer"><i class="font-icon icon-line"></i><b>加入好友</b></a></li>
+        <li><a class="call-btn" href="tel:0978079502"><i class="font-icon icon-call"></i><b>來電諮詢</b></a></li>
+        <li><a class="quotation-btn" href="mailto:martin7654123@gmail.com?subject=%E5%8F%96%E5%BE%97%E5%A0%B1%E5%83%B9"><i class="font-icon icon-quotation"></i><b>取得報價</b></a></li>
+        <li class="gotop"><a class="gotop-btn" href="#top"><i class="font-icon icon-gotop"></i></a></li>
+    </ul>
+</div>
+<div id="footer" class="footer">
+    <div class="foot-logo"><img src="/images/foot-logo.png" alt="戰神建築資訊整合工作室" width="135" height="154" loading="lazy"></div>
+    <div class="foot-info">
+        <p class="numeral">聯絡</p>
+        <div class="title">戰神建築資訊整合工作室</div>
+        <ul>
+            <li><div class="tit">負責人：</div><div class="txt"><a href="/about/#martin">陳冠貿（Martin Chen）</a></div></li>
+            <li><div class="tit">信箱：</div><div class="txt"><a href="mailto:martin7654123@gmail.com">martin7654123@gmail.com</a></div></li>
+            <li><div class="tit">地址：</div><div class="txt">嘉義市東區公園街125號</div></li>
+            <li><div class="tit">電話：</div><div class="txt"><a href="tel:0978079502">0978079502</a></div></li>
+            <li><div class="tit">時間：</div><div class="txt">週一至週五 09:00～18:00（12:00–13:30 休息）</div></li>
+        </ul>
+    </div>
+    <div class="copy"><p>Copyright © 2023 | BIM Inc. | All Rights Reserved.</p></div>
+</div>
+</div>
+<script src="/script/site.js" defer></script>
+</body>
+</html>
+

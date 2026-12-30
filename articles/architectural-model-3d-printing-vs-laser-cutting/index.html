@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>建築模型 3D 列印與雷射切割怎麼選？數位製造拆件、公差與出圖準備｜戰神建築資訊整合工作室</title>
+    <meta name="description" content="製作建築實體模型該選 3D 列印還是雷射切割？從曲面量體、立面細節、壁厚公差到拆件組裝邏輯，搭配實際 3D 列印建築模型與雷射切割木桁架模型案例完整解析。">
+    <meta name="keywords" content="建築模型 3D列印, 建築模型 雷射切割, 數位製造模型, 建築實體模型, 3D列印公差, STL 拆件">
+    <link rel="canonical" href="https://martinbimstudio.github.io/articles/architectural-model-3d-printing-vs-laser-cutting/">
+    <link rel="alternate" hreflang="zh-Hant-TW" href="https://martinbimstudio.github.io/articles/architectural-model-3d-printing-vs-laser-cutting/">
+    <link rel="alternate" hreflang="x-default" href="https://martinbimstudio.github.io/articles/architectural-model-3d-printing-vs-laser-cutting/">
+    <link rel="icon" href="/images/logo.png" type="image/png">
+    <link rel="apple-touch-icon" href="/images/logo.png">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="zh_TW">
+    <meta property="og:site_name" content="戰神建築資訊整合工作室">
+    <meta property="og:title" content="建築模型 3D 列印與雷射切割怎麼選？數位製造拆件、公差與出圖準備｜戰神建築資訊整合工作室">
+    <meta property="og:description" content="製作建築實體模型該選 3D 列印還是雷射切割？從曲面量體、立面細節、壁厚公差到拆件組裝邏輯，搭配實際 3D 列印建築模型與雷射切割木桁架模型案例完整解析。">
+    <meta property="og:url" content="https://martinbimstudio.github.io/articles/architectural-model-3d-printing-vs-laser-cutting/">
+    <meta property="og:image" content="https://martinbimstudio.github.io/images/articles/case2026/diagram-3dprint-vs-lasercut.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="建築模型 3D 列印與雷射切割怎麼選？數位製造拆件、公差與出圖準備｜戰神建築資訊整合工作室">
+    <meta name="twitter:description" content="製作建築實體模型該選 3D 列印還是雷射切割？從曲面量體、立面細節、壁厚公差到拆件組裝邏輯，搭配實際 3D 列印建築模型與雷射切割木桁架模型案例完整解析。">
+    <meta name="twitter:image" content="https://martinbimstudio.github.io/images/articles/case2026/diagram-3dprint-vs-lasercut.webp">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&amp;family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=Noto+Serif+TC:wght@500;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style/style.css?v=20261221">
+    <link rel="stylesheet" href="/style/pages.css?v=20261230">
+    
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://martinbimstudio.github.io/#website",
+      "url": "https://martinbimstudio.github.io/",
+      "name": "戰神建築資訊整合工作室",
+      "inLanguage": "zh-Hant-TW",
+      "publisher": {
+        "@id": "https://martinbimstudio.github.io/#org"
+      }
+    },
+    {
+      "@type": [
+        "ProfessionalService",
+        "LocalBusiness"
+      ],
+      "@id": "https://martinbimstudio.github.io/#org",
+      "name": "戰神建築資訊整合工作室",
+      "alternateName": "Martin BIM Integration Studio",
+      "url": "https://martinbimstudio.github.io/",
+      "image": "https://martinbimstudio.github.io/images/banner.jpg",
+      "email": "martin7654123@gmail.com",
+      "telephone": "+886978079502",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "公園街125號",
+        "addressLocality": "東區",
+        "addressRegion": "嘉義市",
+        "addressCountry": "TW"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "台灣"
+      },
+      "founder": {
+        "@id": "https://martinbimstudio.github.io/#martin"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://martinbimstudio.github.io/#martin",
+      "name": "陳冠貿",
+      "alternateName": "Martin Chen",
+      "jobTitle": "創辦人",
+      "url": "https://martinbimstudio.github.io/about/#martin",
+      "worksFor": {
+        "@id": "https://martinbimstudio.github.io/#org"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://martinbimstudio.github.io/articles/architectural-model-3d-printing-vs-laser-cutting/#article",
+      "headline": "建築模型 3D 列印與雷射切割怎麼選？數位製造拆件、公差與出圖準備",
+      "description": "製作建築實體模型該選 3D 列印還是雷射切割？從曲面量體、立面細節、壁厚公差到拆件組裝邏輯，搭配實際 3D 列印建築模型與雷射切割木桁架模型案例完整解析。",
+      "image": "https://martinbimstudio.github.io/images/articles/case2026/diagram-3dprint-vs-lasercut.webp",
+      "inLanguage": "zh-Hant-TW",
+      "datePublished": "2026-12-30",
+      "dateModified": "2026-12-30",
+      "author": {
+        "@id": "https://martinbimstudio.github.io/#martin"
+      },
+      "publisher": {
+        "@id": "https://martinbimstudio.github.io/#org"
+      },
+      "mainEntityOfPage": "https://martinbimstudio.github.io/articles/architectural-model-3d-printing-vs-laser-cutting/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首頁",
+          "item": "https://martinbimstudio.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "專欄文章",
+          "item": "https://martinbimstudio.github.io/articles/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "建築模型 3D 列印與雷射切割",
+          "item": "https://martinbimstudio.github.io/articles/architectural-model-3d-printing-vs-laser-cutting/"
+        }
+      ]
+    }
+  ]
+}
+    </script>
+</head>
+<body class="subpage">
+<div id="top" class="wrapper">
+<header class="header">
+    <div class="menu-btn" role="button" tabindex="0" aria-label="開啟選單"><i class="font-icon font-menu"></i></div>
+    <div class="menu-logo"><a href="/"><img src="/images/menu-logo.svg" alt="戰神建築資訊整合工作室" width="283" height="283"></a></div>
+    <div class="nav">
+        <div class="close"><a class="close-btn" href="#top" aria-label="關閉選單"><i class="font-icon font-close"></i></a></div>
+        <ul class="menu">
+            <li><a class="menu-item" href="/"><span>首頁</span></a></li><li><a class="menu-item" href="/bim-modeling/"><span>BIM建模</span></a></li><li><a class="menu-item" href="/mep-coordination/"><span>機電整合</span></a></li><li><a class="menu-item" href="/bim-consulting/"><span>BIM顧問</span></a></li><li><a class="menu-item" href="/architect-exam-tutoring/"><span>術科家教班</span></a></li><li><a class="menu-item" href="/vr-720/"><span>720度環景</span></a></li><li><a class="menu-item" href="/projects/"><span>作品實績</span></a></li><li><a class="menu-item" href="/about/"><span>關於我們</span></a></li><li><a class="menu-item" href="/talks/"><span>講座分享</span></a></li><li><a class="menu-item" href="/articles/" aria-current="page"><span>專欄文章</span></a></li><li><a class="menu-item" href="/#footer"><span>聯絡資訊</span></a></li>
+        </ul>
+    </div>
+</header>
+<main class="page-main">
+<nav class="crumbs" aria-label="麵包屑"><a href="/">首頁</a>／<a href="/articles/">專欄文章</a>／<span aria-current="page">建築模型 3D 列印與雷射切割</span></nav>
+<article class="post">
+<p class="cat-badge">其他服務應用：環景、室內、加工與競圖</p>
+<h1>建築模型 3D 列印與雷射切割怎麼選？數位製造拆件、公差與出圖準備</h1>
+<p class="post-meta">作者：<a href="/about/#martin" rel="author">陳冠貿（Martin Chen）</a>｜戰神建築資訊整合工作室<span id="article-view-count" class="article-view-count" hidden><span class="article-view-sep" aria-hidden="true">｜</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>閱讀次數 <span id="busuanzi_value_page_pv"></span></span></p>
+<p>不論是建築競圖、建案銷售展示、古蹟保存展覽，還是建築系評圖，<strong>「實體建築模型」</strong>依然是最有說服力的溝通媒介。現在多數建築模型都會結合 <strong>3D 列印</strong> 與 <strong>雷射切割</strong> 兩大數位製造工法——但選錯工法往往會導致列印時間拉長、細柱斷裂，或是組裝時卡榫插不進去。這篇整理兩種工法的選擇邏輯與出圖前必檢核的拆件公差。</p>
+
+<h2>一、3D 列印 vs 雷射切割：適用場景一次看懂</h2>
+<figure class="talk-figure"><img src="/images/articles/case2026/diagram-3dprint-vs-lasercut.webp" alt="建築實體模型數位製造對照表：3D 列印與雷射切割在適用造型、檔案格式、壁厚公差與排料拆件的差異" width="1400" height="844" loading="lazy"><figcaption>工法對照：複雜立面與曲面量體交給 3D 列印；大面積地形、木桁架與平面板件交給雷射切割最快也最省。</figcaption></figure>
+
+<h2>二、3D 列印建築模型的拆件與壁厚實務</h2>
+<p>把建築 3D 模型（Revit、Rhino 或 SketchUp）直接丟進切片軟體，十次有九次會印壞——因為建築圖裡的玻璃窗框、女兒牆或欄杆，縮成 1/100 或 1/200 後厚度可能只剩 0.3 mm，遠低於噴頭最小成型寬度。</p>
+<ul>
+  <li><strong>最小壁厚原則：</strong>FDM 熱熔堆疊建議實牆至少留 <strong>1.2～1.5 mm</strong>，細柱至少 2 mm；光固化（SLA/LCD）可印出更精細的雕花與窗櫺，但仍須避免過薄懸臂。</li>
+  <li><strong>大基地必須分塊拆件：</strong>超過機台列印範圍的長型量體或園區配置，應沿著建築伸縮縫或屋簷陰影線分塊，並預留底部定位孔，拼接後接縫幾乎看不出來。</li>
+  <li><strong>屋頂可拆式設計：</strong>若需要展示室內空間，可將屋頂獨立拆件列印並加設定位擋緣，評圖或簡報時能隨時掀開。</li>
+</ul>
+<figure class="talk-figure"><img src="/portfolio/023/023_01.webp" alt="3D 列印古典立面建築實體模型，清楚呈現柱列、陽台欄杆與層次屋頂" width="1500" height="1125" loading="lazy"><figcaption>3D 列印實務案例（細部立面）：透過合適的壁厚補強，完整呈現柱列、開窗深淺與多層屋頂造型。</figcaption></figure>
+<figure class="talk-figure"><img src="/portfolio/023/023_02.webp" alt="3D 列印長型現代建築量體實體模型，呈現懸挑曲面與立面分割" width="1500" height="1125" loading="lazy"><figcaption>3D 列印實務案例（分塊組裝）：長尺度現代建築量體採分區列印後精準拼合，維持外觀線條俐落。</figcaption></figure>
+<figure class="talk-figure"><img src="/portfolio/023/023_03.webp" alt="3D 列印多棟園區建築群模型，展示合院與多邊形屋頂關係" width="1500" height="1125" loading="lazy"><figcaption>3D 列印實務案例（建築群配置）：適合快速驗證多棟量體的天際線與屋頂銜接關係。</figcaption></figure>
+
+<h2>三、雷射切割模型：木構桁架與室內空間質感首選</h2>
+<p>當模型需要呈現真實木材溫潤質感、精密屋架桁架，或大範圍等高線基地時，<strong>雷射切割</strong>的速度與質感遠勝 3D 列印。準備 2D 切割檔（DWG／AI）時要特別注意：</p>
+<ol>
+  <li><strong>分層設定「切割」與「雕刻」顏色：</strong>外輪廓用紅線切穿，磚縫、窗框或文字編號用藍線淺雕，並將重複疊線（Overkill）清乾淨，避免雷射重複燒焦邊緣。</li>
+  <li><strong>計入雷射燒蝕公差（Kerf）：</strong>雷射光束本身約有 0.1～0.2 mm 寬度；如果做無膠卡榫結構，插槽寬度需依板材實測微調，才不會過鬆或插不進。</li>
+  <li><strong>善用混合工法：</strong>實務上最漂亮的高階模型，常是「雷切底板＋木料屋架＋3D 列印曲面／細部構件」的混搭組合。</li>
+</ol>
+<figure class="talk-figure"><img src="/portfolio/023/023_05.webp" alt="雷射切割製作的室內空間與木構屋頂桁架實體模型實拍" width="1500" height="1125" loading="lazy"><figcaption>雷射切割實務案例：精準切出屋頂木桁架與室內立面開窗，保留真實木材紋理與光影層次。</figcaption></figure>
+
+<section class="faq"><h2>常見問題</h2>
+<details><summary>3D 模型轉 STL 送印前最常出現什麼錯誤？</summary><p>最常見是「非水密（Non-manifold）」破面、法線反轉，以及物件之間沒有做布林聯集而出現重疊空腔。送印前務必用修復工具檢查封閉性並確認單位是公釐（mm）。</p></details>
+<details><summary>準備建築師考試或競圖模型，也有提供相關諮詢嗎？</summary><p>有。我們提供建築數位模型建置、實體模型拆件加工準備，以及針對建築師專技高考術科的一對一圖面與空間構成指導，可參考<a href="/architect-exam-tutoring/">建築師術科家教班</a>。</p></details>
+</section>
+<p class="related">相關服務與文章：<a href="/bim-modeling/">BIM與3D建模服務</a><a href="/projects/">作品實績</a><a href="/articles/parametric-curved-ceiling-fabrication/">參數化曲面加工與數位放樣</a><a href="/architect-exam-tutoring/">建築師術科家教班</a></p>
+</article>
+
+<aside class="cta">
+    <h2>聯絡取得報價</h2>
+    <p>來信 <a href="mailto:martin7654123@gmail.com">martin7654123@gmail.com</a>，或從 LINE 加入好友。電話 <a href="tel:0978079502">0978079502</a>，週一至週五 09:00～18:00（中午 12:00–13:30 休息）。地址在嘉義市東區公園街125號。</p>
+    <div class="cta-actions">
+        <a href="mailto:martin7654123@gmail.com?subject=%E5%8F%96%E5%BE%97%E5%A0%B1%E5%83%B9">來信取得報價</a>
+        <a href="https://line.me/ti/p/0ZIgjH_8kC" target="_blank" rel="noopener noreferrer">加入 LINE</a>
+    </div>
+</aside>
+
+</main>
+<div class="rightfloat">
+    <ul>
+        <li><a class="line-btn" href="https://line.me/ti/p/0ZIgjH_8kC" target="_blank" rel="noopener noreferrer"><i class="font-icon icon-line"></i><b>加入好友</b></a></li>
+        <li><a class="call-btn" href="tel:0978079502"><i class="font-icon icon-call"></i><b>來電諮詢</b></a></li>
+        <li><a class="quotation-btn" href="mailto:martin7654123@gmail.com?subject=%E5%8F%96%E5%BE%97%E5%A0%B1%E5%83%B9"><i class="font-icon icon-quotation"></i><b>取得報價</b></a></li>
+        <li class="gotop"><a class="gotop-btn" href="#top"><i class="font-icon icon-gotop"></i></a></li>
+    </ul>
+</div>
+<div id="footer" class="footer">
+    <div class="foot-logo"><img src="/images/foot-logo.png" alt="戰神建築資訊整合工作室" width="135" height="154" loading="lazy"></div>
+    <div class="foot-info">
+        <p class="numeral">聯絡</p>
+        <div class="title">戰神建築資訊整合工作室</div>
+        <ul>
+            <li><div class="tit">負責人：</div><div class="txt"><a href="/about/#martin">陳冠貿（Martin Chen）</a></div></li>
+            <li><div class="tit">信箱：</div><div class="txt"><a href="mailto:martin7654123@gmail.com">martin7654123@gmail.com</a></div></li>
+            <li><div class="tit">地址：</div><div class="txt">嘉義市東區公園街125號</div></li>
+            <li><div class="tit">電話：</div><div class="txt"><a href="tel:0978079502">0978079502</a></div></li>
+            <li><div class="tit">時間：</div><div class="txt">週一至週五 09:00～18:00（12:00–13:30 休息）</div></li>
+        </ul>
+    </div>
+    <div class="copy"><p>Copyright © 2023 | BIM Inc. | All Rights Reserved.</p></div>
+</div>
+</div>
+<script src="/script/site.js" defer></script>
+</body>
+</html>
+
