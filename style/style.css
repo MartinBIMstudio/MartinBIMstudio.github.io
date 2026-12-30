@@ -1619,3 +1619,26 @@ html.js .reveal.in {
     color: inherit;
     border-bottom: 1px solid rgba(196, 163, 106, 0.45);
 }
+
+/* 作品標題連結至獨立作品頁 */
+/* 收合時標題最後一行底部被裁切，補足行高與底部空間 */
+.portfolio-item:not(.active) .portfolio-title {
+    line-height: 1.6;
+    padding-bottom: 0.2em;
+}
+.portfolio-item .portfolio-title a {
+    color: inherit;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(246, 241, 232, 0.55);
+}
+.portfolio-item .portfolio-title a:hover,
+.portfolio-item .portfolio-title a:focus-visible {
+    color: var(--bronze);
+    border-bottom-color: var(--bronze);
+}
+.portfolio-item.active .portfolio-title a {
+    border-bottom-color: rgba(196, 163, 106, 0.6);
+}
+.portfolio-item .portfolio-text .portfolio-detail-link {
+    margin-top: 10px;
+}
