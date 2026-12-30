@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>點雲是什麼？古蹟遺構與既有建築如何用 3D 掃描資料做模型與施工圖｜戰神建築資訊整合工作室</title>
+    <meta name="description" content="點雲是 3D 掃描取得的大量空間點位資料，能記錄不規則的既有構造。用古蹟遺構保存案例，說明點雲如何整合成模型、擷取剖面，並協助施工圖面協調。">
+    <meta name="keywords" content="點雲, 3D雷射掃描, 古蹟保存, 遺構, 既有建築測繪">
+    <link rel="canonical" href="https://martinbimstudio.github.io/articles/heritage-point-cloud-survey/">
+    <link rel="alternate" hreflang="zh-Hant-TW" href="https://martinbimstudio.github.io/articles/heritage-point-cloud-survey/">
+    <link rel="alternate" hreflang="x-default" href="https://martinbimstudio.github.io/articles/heritage-point-cloud-survey/">
+    <link rel="icon" href="/images/logo.png" type="image/png">
+    <link rel="apple-touch-icon" href="/images/logo.png">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="zh_TW">
+    <meta property="og:site_name" content="戰神建築資訊整合工作室">
+    <meta property="og:title" content="點雲是什麼？古蹟遺構與既有建築如何用 3D 掃描資料做模型與施工圖｜戰神建築資訊整合工作室">
+    <meta property="og:description" content="點雲是 3D 掃描取得的大量空間點位資料，能記錄不規則的既有構造。用古蹟遺構保存案例，說明點雲如何整合成模型、擷取剖面，並協助施工圖面協調。">
+    <meta property="og:url" content="https://martinbimstudio.github.io/articles/heritage-point-cloud-survey/">
+    <meta property="og:image" content="https://martinbimstudio.github.io/images/articles/services/heritage-pointcloud.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="點雲是什麼？古蹟遺構與既有建築如何用 3D 掃描資料做模型與施工圖｜戰神建築資訊整合工作室">
+    <meta name="twitter:description" content="點雲是 3D 掃描取得的大量空間點位資料，能記錄不規則的既有構造。用古蹟遺構保存案例，說明點雲如何整合成模型、擷取剖面，並協助施工圖面協調。">
+    <meta name="twitter:image" content="https://martinbimstudio.github.io/images/articles/services/heritage-pointcloud.webp">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&amp;family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=Noto+Serif+TC:wght@500;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style/style.css?v=20261221">
+    <link rel="stylesheet" href="/style/pages.css?v=20261230">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://martinbimstudio.github.io/#website",
+      "url": "https://martinbimstudio.github.io/",
+      "name": "戰神建築資訊整合工作室",
+      "inLanguage": "zh-Hant-TW",
+      "publisher": {
+        "@id": "https://martinbimstudio.github.io/#org"
+      }
+    },
+    {
+      "@type": [
+        "ProfessionalService",
+        "LocalBusiness"
+      ],
+      "@id": "https://martinbimstudio.github.io/#org",
+      "name": "戰神建築資訊整合工作室",
+      "alternateName": "Martin BIM Integration Studio",
+      "url": "https://martinbimstudio.github.io/",
+      "image": "https://martinbimstudio.github.io/images/banner.jpg",
+      "email": "martin7654123@gmail.com",
+      "telephone": "+886978079502",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "東區公園街125號",
+        "addressLocality": "嘉義市",
+        "addressCountry": "TW"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Taiwan"
+        },
+        {
+          "@type": "City",
+          "name": "嘉義市"
+        },
+        {
+          "@type": "City",
+          "name": "高雄市"
+        },
+        {
+          "@type": "City",
+          "name": "台中市"
+        },
+        {
+          "@type": "City",
+          "name": "台北市"
+        }
+      ],
+      "sameAs": [
+        "https://line.me/ti/p/0ZIgjH_8kC"
+      ],
+      "founder": {
+        "@id": "https://martinbimstudio.github.io/#martin"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://martinbimstudio.github.io/#martin",
+      "name": "陳冠貿",
+      "alternateName": [
+        "Martin Chen",
+        "Martin",
+        "Chen, Kuan-Mao"
+      ],
+      "url": "https://martinbimstudio.github.io/about/",
+      "image": "https://martinbimstudio.github.io/images/team_kuan-mao.png",
+      "jobTitle": "建築師／技術總監",
+      "worksFor": {
+        "@id": "https://martinbimstudio.github.io/#org"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/%E5%86%A0%E8%B2%BF-%E9%99%B3-5b7365a4/",
+        "https://www.facebook.com/martin7654123",
+        "https://www.instagram.com/kuanmaochen/",
+        "https://github.com/MartinBIMstudio",
+        "https://www.720yun.com/u/c02jzp4Ozu1",
+        "https://www.720yun.com/u/34ajOzhfuf8"
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://martinbimstudio.github.io/articles/heritage-point-cloud-survey/#article",
+      "headline": "點雲是什麼？古蹟遺構與既有建築如何用 3D 掃描資料做模型與施工圖",
+      "description": "點雲是 3D 掃描取得的大量空間點位資料，能記錄不規則的既有構造。用古蹟遺構保存案例，說明點雲如何整合成模型、擷取剖面，並協助施工圖面協調。",
+      "inLanguage": "zh-Hant-TW",
+      "datePublished": "2026-12-30",
+      "dateModified": "2026-12-30",
+      "author": {
+        "@id": "https://martinbimstudio.github.io/#martin"
+      },
+      "publisher": {
+        "@id": "https://martinbimstudio.github.io/#org"
+      },
+      "image": "https://martinbimstudio.github.io/images/articles/services/heritage-pointcloud.webp",
+      "keywords": "點雲, 3D雷射掃描, 古蹟保存, 遺構, 既有建築測繪",
+      "articleSection": "其他服務應用：環景、室內、加工與競圖",
+      "mainEntityOfPage": {
+        "@id": "https://martinbimstudio.github.io/articles/heritage-point-cloud-survey/#webpage"
+      },
+      "isPartOf": {
+        "@id": "https://martinbimstudio.github.io/articles/#webpage"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://martinbimstudio.github.io/articles/heritage-point-cloud-survey/#webpage",
+      "url": "https://martinbimstudio.github.io/articles/heritage-point-cloud-survey/",
+      "name": "點雲是什麼？古蹟遺構與既有建築如何用 3D 掃描資料做模型與施工圖｜戰神建築資訊整合工作室",
+      "description": "點雲是 3D 掃描取得的大量空間點位資料，能記錄不規則的既有構造。用古蹟遺構保存案例，說明點雲如何整合成模型、擷取剖面，並協助施工圖面協調。",
+      "inLanguage": "zh-Hant-TW",
+      "isPartOf": {
+        "@id": "https://martinbimstudio.github.io/#website"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首頁",
+          "item": "https://martinbimstudio.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "專欄文章",
+          "item": "https://martinbimstudio.github.io/articles/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "點雲是什麼？古蹟遺構與既有建築如何用 3D 掃描資料做模型與施工圖",
+          "item": "https://martinbimstudio.github.io/articles/heritage-point-cloud-survey/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body class="subpage">
+<div id="top" class="wrapper">
+<header class="header">
+    <div class="menu-btn" role="button" tabindex="0" aria-label="開啟選單"><i class="font-icon font-menu"></i></div>
+    <div class="menu-logo"><a href="/"><img src="/images/menu-logo.svg" alt="戰神建築資訊整合工作室" width="283" height="283"></a></div>
+    <div class="nav">
+        <div class="close"><a class="close-btn" href="#top" aria-label="關閉選單"><i class="font-icon font-close"></i></a></div>
+        <ul class="menu">
+            <li><a class="menu-item" href="/"><span>首頁</span></a></li><li><a class="menu-item" href="/bim-modeling/"><span>BIM建模</span></a></li><li><a class="menu-item" href="/mep-coordination/"><span>機電整合</span></a></li><li><a class="menu-item" href="/bim-consulting/"><span>BIM顧問</span></a></li><li><a class="menu-item" href="/vr-720/"><span>720度環景</span></a></li><li><a class="menu-item" href="/projects/"><span>作品實績</span></a></li><li><a class="menu-item" href="/about/"><span>關於我們</span></a></li><li><a class="menu-item" href="/talks/"><span>講座分享</span></a></li><li><a class="menu-item" href="/articles/" aria-current="page"><span>專欄文章</span></a></li><li><a class="menu-item" href="/#footer"><span>聯絡資訊</span></a></li>
+        </ul>
+    </div>
+</header>
+<main class="page-main"><nav class="crumbs" aria-label="麵包屑"><a href="/">首頁</a>／<a href="/articles/">專欄文章</a>／<span aria-current="page">點雲與古蹟遺構</span></nav>
+
+<article class="post">
+<p class="cat-badge">其他服務應用：環景、室內、加工與競圖</p>
+<h1>點雲是什麼？古蹟遺構與既有建築如何用 3D 掃描資料做模型與施工圖</h1>
+<p class="post-meta">作者：<a href="/about/#martin" rel="author">陳冠貿（Martin Chen）</a>｜戰神建築資訊整合工作室<span id="article-view-count" class="article-view-count" hidden><span class="article-view-sep" aria-hidden="true">｜</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>閱讀次數 <span id="busuanzi_value_page_pv"></span></span></p>
+<p>老房子、古蹟遺構或已經變形的既有構造，往往沒有完整的原始圖說，形狀也不規則。<strong>點雲</strong>是用 3D 掃描取得的大量空間點位，可以把現場真實的形狀記錄下來，再整合成模型與圖面。這篇用一個古蹟遺構保存施工案例，說明點雲如何協助後續的圖面協調。</p>
+<h2>為什麼既有構造需要點雲</h2>
+<p>傳統丈量只能取得少數尺寸，遇到不規則的牆體、殘跡或曲面，很難完整記錄。點雲能保留現場的形狀與高低變化，作為後續建模與繪圖的依據。</p>
+<figure class="talk-figure"><img src="/images/articles/services/heritage-pointcloud.webp" alt="古蹟遺構的點雲模型，標示多處剖面擷取位置" width="845" height="553" loading="lazy"><figcaption>遺構點雲：在點雲上標示剖面擷取位置，準備轉成圖面。</figcaption></figure>
+<figure class="talk-figure"><img src="/images/articles/services/heritage-pointcloud-2.webp" alt="古蹟遺構點雲模型的另一個視角" width="845" height="553" loading="lazy"><figcaption>另一個視角的點雲：可以看出遺構的不規則輪廓與高低變化。</figcaption></figure>
+
+<h2>從點雲到模型與施工圖</h2>
+<p>點雲本身是大量的點，還不能直接施工。下一步是依點雲建立模型，並在需要的位置擷取平面與剖面，整理成施工協調用的圖面。</p>
+<figure class="talk-figure"><img src="/images/articles/services/heritage-model.webp" alt="依點雲資料整理的遺構模型與圖面" width="845" height="553" loading="lazy"><figcaption>模型整理：依點雲建立遺構模型，作為圖面協調的基礎。</figcaption></figure>
+<figure class="talk-figure"><img src="/images/articles/services/heritage-drawing.webp" alt="遺構保存的施工圖面，標示尺寸與材料層次" width="845" height="554" loading="lazy"><figcaption>施工圖面：標示尺寸與材料層次，讓施工端了解保存與修復的做法。</figcaption></figure>
+
+<h2>點雲也能用在一般工程</h2>
+<p>除了古蹟，點雲也能用在既有建築改建、土木工程與施工進度比對。工作室的服務項目中，也把點雲整合列為 BIM 整合應用的一部分。</p>
+<figure class="talk-figure"><img src="/images/articles/services/civil-structure.webp" alt="土木工程的結構與開挖模型" width="845" height="420" loading="lazy"><figcaption>土木工程模型：既有地形與結構的關係，也可以結合掃描資料比對。</figcaption></figure>
+
+<div class="vcards vc3">
+<div class="vcard"><h3>遇到的問題</h3><p>古蹟遺構或既有構造缺少完整圖說，形狀不規則，人工丈量難以完整記錄，施工時容易和現場對不上。</p></div>
+<div class="vcard"><h3>檢討方式</h3><p>以點雲記錄現場實況，整合為模型，並在需要的位置擷取剖面與平面，整理成施工協調圖面。</p></div>
+<div class="vcard"><h3>對業主的影響</h3><p>保存與施工團隊能依實際形狀規劃做法，減少現場才發現尺寸不符的情況，也留下可供後續研究的數位紀錄。</p></div>
+</div>
+
+<h2>委託點雲整合前可以確認的事</h2>
+<div class="chk chk2"><ul>
+<li>是否已有掃描資料，或需要協助安排掃描</li>
+<li>需要的成果是模型、平面剖面，還是施工協調圖</li>
+<li>圖面比例與標示內容</li>
+<li>資料後續是否要保存或交接</li>
+</ul></div>
+<aside class="case-box">
+<p class="case-label">實務案例</p>
+<h3>古蹟遺構保存施工</h3>
+<p>在古蹟遺構保存施工案例中，工作室進行遺構點雲與 3D 模型整合、施工圖面協調整合，以及工程現場數位化。</p>
+<p class="case-more"><a href="/projects/">查看作品實績 →</a></p>
+</aside>
+<p class="post-cta-line">既有建築或遺構需要從點雲整理成模型與圖面？歡迎參考<a href="/bim-modeling/">BIM 建模</a>服務與<a href="/projects/">作品實績</a>。</p>
+<p class="related"><span>延伸閱讀：</span><a href="/articles/cobie-data-for-facility-management/">COBie 屬性資料是什麼</a><a href="/articles/curtain-wall-bim-fabrication/">帷幕牆加工與參數化模型</a><a href="/bim-modeling/">BIM 建模服務說明</a></p>
+</article>
+
+<aside class="cta">
+    <h2>聯絡取得報價</h2>
+    <p>來信 <a href="mailto:martin7654123@gmail.com">martin7654123@gmail.com</a>，或從 LINE 加入好友。電話 <a href="tel:0978079502">0978079502</a>，週一至週五 09:00～18:00（中午 12:00–13:30 休息）。地址在嘉義市東區公園街125號。</p>
+    <div class="cta-actions">
+        <a href="mailto:martin7654123@gmail.com?subject=%E5%8F%96%E5%BE%97%E5%A0%B1%E5%83%B9">來信取得報價</a>
+        <a href="https://line.me/ti/p/0ZIgjH_8kC" target="_blank" rel="noopener noreferrer">加入 LINE</a>
+    </div>
+</aside>
+
+</main>
+<div class="rightfloat">
+    <ul>
+        <li><a class="line-btn" href="https://line.me/ti/p/0ZIgjH_8kC" target="_blank" rel="noopener noreferrer"><i class="font-icon icon-line"></i><b>加入好友</b></a></li>
+        <li><a class="call-btn" href="tel:0978079502"><i class="font-icon icon-call"></i><b>來電諮詢</b></a></li>
+        <li><a class="quotation-btn" href="mailto:martin7654123@gmail.com?subject=%E5%8F%96%E5%BE%97%E5%A0%B1%E5%83%B9"><i class="font-icon icon-quotation"></i><b>取得報價</b></a></li>
+        <li class="gotop"><a class="gotop-btn" href="#top"><i class="font-icon icon-gotop"></i></a></li>
+    </ul>
+</div>
+<div id="footer" class="footer">
+    <div class="foot-logo"><img src="/images/foot-logo.png" alt="戰神建築資訊整合工作室" width="135" height="154" loading="lazy"></div>
+    <div class="foot-info">
+        <p class="numeral">聯絡</p>
+        <div class="title">戰神建築資訊整合工作室</div>
+        <ul>
+            <li><div class="tit">負責人：</div><div class="txt"><a href="/about/#martin">陳冠貿（Martin Chen）</a></div></li>
+            <li><div class="tit">信箱：</div><div class="txt"><a href="mailto:martin7654123@gmail.com">martin7654123@gmail.com</a></div></li>
+            <li><div class="tit">地址：</div><div class="txt">嘉義市東區公園街125號</div></li>
+            <li><div class="tit">電話：</div><div class="txt"><a href="tel:0978079502">0978079502</a></div></li>
+            <li><div class="tit">時間：</div><div class="txt">週一至週五 09:00～18:00（12:00–13:30 休息）</div></li>
+        </ul>
+    </div>
+    <div class="copy"><p>Copyright © 2023 | BIM Inc. | All Rights Reserved.</p></div>
+</div>
+</div>
+<script src="/script/site.js" defer></script>
+<script src="/script/view-count.js?v=20261230" defer></script>
+</body>
+</html>

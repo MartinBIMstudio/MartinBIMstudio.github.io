@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BIM 參數化元件是什麼？門窗表、家具與設備元件如何支援數量統計｜戰神建築資訊整合工作室</title>
+    <meta name="description" content="參數化元件是 BIM 模型的基本單位。說明門窗、家具與機電設備元件如何設定尺寸與屬性，並整理成門窗表與數量統計，讓模型資料能被查詢與管理。">
+    <meta name="keywords" content="參數化元件, Revit族群, 門窗表, BIM數量統計, 家具元件">
+    <link rel="canonical" href="https://martinbimstudio.github.io/articles/bim-parametric-components-schedules/">
+    <link rel="alternate" hreflang="zh-Hant-TW" href="https://martinbimstudio.github.io/articles/bim-parametric-components-schedules/">
+    <link rel="alternate" hreflang="x-default" href="https://martinbimstudio.github.io/articles/bim-parametric-components-schedules/">
+    <link rel="icon" href="/images/logo.png" type="image/png">
+    <link rel="apple-touch-icon" href="/images/logo.png">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="zh_TW">
+    <meta property="og:site_name" content="戰神建築資訊整合工作室">
+    <meta property="og:title" content="BIM 參數化元件是什麼？門窗表、家具與設備元件如何支援數量統計｜戰神建築資訊整合工作室">
+    <meta property="og:description" content="參數化元件是 BIM 模型的基本單位。說明門窗、家具與機電設備元件如何設定尺寸與屬性，並整理成門窗表與數量統計，讓模型資料能被查詢與管理。">
+    <meta property="og:url" content="https://martinbimstudio.github.io/articles/bim-parametric-components-schedules/">
+    <meta property="og:image" content="https://martinbimstudio.github.io/images/articles/services/components-doors.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="BIM 參數化元件是什麼？門窗表、家具與設備元件如何支援數量統計｜戰神建築資訊整合工作室">
+    <meta name="twitter:description" content="參數化元件是 BIM 模型的基本單位。說明門窗、家具與機電設備元件如何設定尺寸與屬性，並整理成門窗表與數量統計，讓模型資料能被查詢與管理。">
+    <meta name="twitter:image" content="https://martinbimstudio.github.io/images/articles/services/components-doors.webp">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&amp;family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=Noto+Serif+TC:wght@500;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style/style.css?v=20261221">
+    <link rel="stylesheet" href="/style/pages.css?v=20261230">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://martinbimstudio.github.io/#website",
+      "url": "https://martinbimstudio.github.io/",
+      "name": "戰神建築資訊整合工作室",
+      "inLanguage": "zh-Hant-TW",
+      "publisher": {
+        "@id": "https://martinbimstudio.github.io/#org"
+      }
+    },
+    {
+      "@type": [
+        "ProfessionalService",
+        "LocalBusiness"
+      ],
+      "@id": "https://martinbimstudio.github.io/#org",
+      "name": "戰神建築資訊整合工作室",
+      "alternateName": "Martin BIM Integration Studio",
+      "url": "https://martinbimstudio.github.io/",
+      "image": "https://martinbimstudio.github.io/images/banner.jpg",
+      "email": "martin7654123@gmail.com",
+      "telephone": "+886978079502",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "東區公園街125號",
+        "addressLocality": "嘉義市",
+        "addressCountry": "TW"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Taiwan"
+        },
+        {
+          "@type": "City",
+          "name": "嘉義市"
+        },
+        {
+          "@type": "City",
+          "name": "高雄市"
+        },
+        {
+          "@type": "City",
+          "name": "台中市"
+        },
+        {
+          "@type": "City",
+          "name": "台北市"
+        }
+      ],
+      "sameAs": [
+        "https://line.me/ti/p/0ZIgjH_8kC"
+      ],
+      "founder": {
+        "@id": "https://martinbimstudio.github.io/#martin"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://martinbimstudio.github.io/#martin",
+      "name": "陳冠貿",
+      "alternateName": [
+        "Martin Chen",
+        "Martin",
+        "Chen, Kuan-Mao"
+      ],
+      "url": "https://martinbimstudio.github.io/about/",
+      "image": "https://martinbimstudio.github.io/images/team_kuan-mao.png",
+      "jobTitle": "建築師／技術總監",
+      "worksFor": {
+        "@id": "https://martinbimstudio.github.io/#org"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/%E5%86%A0%E8%B2%BF-%E9%99%B3-5b7365a4/",
+        "https://www.facebook.com/martin7654123",
+        "https://www.instagram.com/kuanmaochen/",
+        "https://github.com/MartinBIMstudio",
+        "https://www.720yun.com/u/c02jzp4Ozu1",
+        "https://www.720yun.com/u/34ajOzhfuf8"
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://martinbimstudio.github.io/articles/bim-parametric-components-schedules/#article",
+      "headline": "BIM 參數化元件是什麼？門窗表、家具與設備元件如何支援數量統計",
+      "description": "參數化元件是 BIM 模型的基本單位。說明門窗、家具與機電設備元件如何設定尺寸與屬性，並整理成門窗表與數量統計，讓模型資料能被查詢與管理。",
+      "inLanguage": "zh-Hant-TW",
+      "datePublished": "2026-12-30",
+      "dateModified": "2026-12-30",
+      "author": {
+        "@id": "https://martinbimstudio.github.io/#martin"
+      },
+      "publisher": {
+        "@id": "https://martinbimstudio.github.io/#org"
+      },
+      "image": "https://martinbimstudio.github.io/images/articles/services/components-doors.webp",
+      "keywords": "參數化元件, Revit族群, 門窗表, BIM數量統計, 家具元件",
+      "articleSection": "其他服務應用：環景、室內、加工與競圖",
+      "mainEntityOfPage": {
+        "@id": "https://martinbimstudio.github.io/articles/bim-parametric-components-schedules/#webpage"
+      },
+      "isPartOf": {
+        "@id": "https://martinbimstudio.github.io/articles/#webpage"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://martinbimstudio.github.io/articles/bim-parametric-components-schedules/#webpage",
+      "url": "https://martinbimstudio.github.io/articles/bim-parametric-components-schedules/",
+      "name": "BIM 參數化元件是什麼？門窗表、家具與設備元件如何支援數量統計｜戰神建築資訊整合工作室",
+      "description": "參數化元件是 BIM 模型的基本單位。說明門窗、家具與機電設備元件如何設定尺寸與屬性，並整理成門窗表與數量統計，讓模型資料能被查詢與管理。",
+      "inLanguage": "zh-Hant-TW",
+      "isPartOf": {
+        "@id": "https://martinbimstudio.github.io/#website"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首頁",
+          "item": "https://martinbimstudio.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "專欄文章",
+          "item": "https://martinbimstudio.github.io/articles/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "BIM 參數化元件是什麼？門窗表、家具與設備元件如何支援數量統計",
+          "item": "https://martinbimstudio.github.io/articles/bim-parametric-components-schedules/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body class="subpage">
+<div id="top" class="wrapper">
+<header class="header">
+    <div class="menu-btn" role="button" tabindex="0" aria-label="開啟選單"><i class="font-icon font-menu"></i></div>
+    <div class="menu-logo"><a href="/"><img src="/images/menu-logo.svg" alt="戰神建築資訊整合工作室" width="283" height="283"></a></div>
+    <div class="nav">
+        <div class="close"><a class="close-btn" href="#top" aria-label="關閉選單"><i class="font-icon font-close"></i></a></div>
+        <ul class="menu">
+            <li><a class="menu-item" href="/"><span>首頁</span></a></li><li><a class="menu-item" href="/bim-modeling/"><span>BIM建模</span></a></li><li><a class="menu-item" href="/mep-coordination/"><span>機電整合</span></a></li><li><a class="menu-item" href="/bim-consulting/"><span>BIM顧問</span></a></li><li><a class="menu-item" href="/vr-720/"><span>720度環景</span></a></li><li><a class="menu-item" href="/projects/"><span>作品實績</span></a></li><li><a class="menu-item" href="/about/"><span>關於我們</span></a></li><li><a class="menu-item" href="/talks/"><span>講座分享</span></a></li><li><a class="menu-item" href="/articles/" aria-current="page"><span>專欄文章</span></a></li><li><a class="menu-item" href="/#footer"><span>聯絡資訊</span></a></li>
+        </ul>
+    </div>
+</header>
+<main class="page-main"><nav class="crumbs" aria-label="麵包屑"><a href="/">首頁</a>／<a href="/articles/">專欄文章</a>／<span aria-current="page">BIM 參數化元件是什麼</span></nav>
+
+<article class="post">
+<p class="cat-badge">其他服務應用：環景、室內、加工與競圖</p>
+<h1>BIM 參數化元件是什麼？門窗表、家具與設備元件如何支援數量統計</h1>
+<p class="post-meta">作者：<a href="/about/#martin" rel="author">陳冠貿（Martin Chen）</a>｜戰神建築資訊整合工作室<span id="article-view-count" class="article-view-count" hidden><span class="article-view-sep" aria-hidden="true">｜</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>閱讀次數 <span id="busuanzi_value_page_pv"></span></span></p>
+<p>BIM 模型是由一個個元件組成的：門、窗、家具、燈具、設備。這些元件如果做成<strong>參數化元件</strong>，就能用參數調整尺寸，並帶有名稱、規格與分類等屬性。模型完成後，就能整理出門窗表與數量統計。這篇用門窗家具元件與室內設計案例說明。</p>
+<h2>參數化元件和一般 3D 元件差在哪</h2>
+<p>一般 3D 元件只有形狀；參數化元件則可以用參數改變寬度、高度或型式，同一個元件可以產生不同尺寸的類型。屬性資料還能記錄編號、材質與分類，方便篩選與統計。</p>
+<figure class="talk-figure"><img src="/images/articles/services/components-doors.webp" alt="門窗立面圖與門窗表，列出各類門窗的尺寸與數量" width="747" height="597" loading="lazy"><figcaption>門窗立面與門窗表：每一種門窗都有編號、尺寸與數量，可由模型整理出來。</figcaption></figure>
+<figure class="talk-figure"><img src="/images/articles/services/components-schedule.webp" alt="家具與設備的參數化元件庫，包含櫃體、辦公桌與床架" width="845" height="413" loading="lazy"><figcaption>元件庫：櫃體、辦公家具與設備都可以做成參數化元件，重複使用在不同案子。</figcaption></figure>
+
+<h2>室內設計中的元件</h2>
+<p>室內設計也會用到大量家具與櫃體元件。把常用家具做成元件，配置方案調整時比較快，也能整理出家具清單。</p>
+<figure class="talk-figure"><img src="/images/articles/services/interior-office.webp" alt="辦公室室內設計的模擬畫面" width="845" height="441" loading="lazy"><figcaption>辦公室室內設計：家具與隔間配置可以透過元件快速調整。</figcaption></figure>
+<figure class="talk-figure"><img src="/images/articles/services/interior-plan.webp" alt="住宅室內設計的平面配置圖" width="845" height="663" loading="lazy"><figcaption>住宅室內平面：家具與櫃體的位置，對應到模型中的元件。</figcaption></figure>
+
+<div class="vcards vc3">
+<div class="vcard"><h3>遇到的問題</h3><p>門窗與家具若只用線條畫在圖上，修改尺寸後門窗表與數量要人工重新統計，容易漏算或不一致。</p></div>
+<div class="vcard"><h3>檢討方式</h3><p>將門窗、家具與設備做成參數化元件，設定尺寸與屬性，模型調整後由明細表整理門窗表與數量。</p></div>
+<div class="vcard"><h3>對業主的影響</h3><p>業主與設計團隊能取得和模型一致的門窗表與數量，作為估價、發包與後續管理的依據。</p></div>
+</div>
+
+<h2>建立元件庫時的重點</h2>
+<div class="chk chk2"><ul>
+<li>元件的命名與編號規則</li>
+<li>需要調整的尺寸參數</li>
+<li>需要記錄的屬性與分類</li>
+<li>明細表要列出的欄位</li>
+</ul></div>
+<aside class="case-box">
+<p class="case-label">實務案例</p>
+<h3>門窗家具元件 BIM</h3>
+<p>在門窗家具元件案例中，工作室建置門窗表參數化元件與機電設備參數化元件，並進行門窗材料與機電工程數量提取。</p>
+<p class="case-more"><a href="/projects/">查看作品實績 →</a></p>
+</aside>
+<p class="post-cta-line">需要建立元件庫或整理門窗表與數量？歡迎參考<a href="/bim-modeling/">BIM 建模</a>服務，或閱讀<a href="/articles/is-bim-quantity-takeoff-accurate/">BIM 數量計算準不準</a>。</p>
+<p class="related"><span>延伸閱讀：</span><a href="/articles/is-bim-quantity-takeoff-accurate/">BIM 數量計算準不準</a><a href="/articles/cobie-data-for-facility-management/">COBie 屬性資料是什麼</a><a href="/bim-modeling/">BIM 建模服務說明</a></p>
+</article>
+
+<aside class="cta">
+    <h2>聯絡取得報價</h2>
+    <p>來信 <a href="mailto:martin7654123@gmail.com">martin7654123@gmail.com</a>，或從 LINE 加入好友。電話 <a href="tel:0978079502">0978079502</a>，週一至週五 09:00～18:00（中午 12:00–13:30 休息）。地址在嘉義市東區公園街125號。</p>
+    <div class="cta-actions">
+        <a href="mailto:martin7654123@gmail.com?subject=%E5%8F%96%E5%BE%97%E5%A0%B1%E5%83%B9">來信取得報價</a>
+        <a href="https://line.me/ti/p/0ZIgjH_8kC" target="_blank" rel="noopener noreferrer">加入 LINE</a>
+    </div>
+</aside>
+
+</main>
+<div class="rightfloat">
+    <ul>
+        <li><a class="line-btn" href="https://line.me/ti/p/0ZIgjH_8kC" target="_blank" rel="noopener noreferrer"><i class="font-icon icon-line"></i><b>加入好友</b></a></li>
+        <li><a class="call-btn" href="tel:0978079502"><i class="font-icon icon-call"></i><b>來電諮詢</b></a></li>
+        <li><a class="quotation-btn" href="mailto:martin7654123@gmail.com?subject=%E5%8F%96%E5%BE%97%E5%A0%B1%E5%83%B9"><i class="font-icon icon-quotation"></i><b>取得報價</b></a></li>
+        <li class="gotop"><a class="gotop-btn" href="#top"><i class="font-icon icon-gotop"></i></a></li>
+    </ul>
+</div>
+<div id="footer" class="footer">
+    <div class="foot-logo"><img src="/images/foot-logo.png" alt="戰神建築資訊整合工作室" width="135" height="154" loading="lazy"></div>
+    <div class="foot-info">
+        <p class="numeral">聯絡</p>
+        <div class="title">戰神建築資訊整合工作室</div>
+        <ul>
+            <li><div class="tit">負責人：</div><div class="txt"><a href="/about/#martin">陳冠貿（Martin Chen）</a></div></li>
+            <li><div class="tit">信箱：</div><div class="txt"><a href="mailto:martin7654123@gmail.com">martin7654123@gmail.com</a></div></li>
+            <li><div class="tit">地址：</div><div class="txt">嘉義市東區公園街125號</div></li>
+            <li><div class="tit">電話：</div><div class="txt"><a href="tel:0978079502">0978079502</a></div></li>
+            <li><div class="tit">時間：</div><div class="txt">週一至週五 09:00～18:00（12:00–13:30 休息）</div></li>
+        </ul>
+    </div>
+    <div class="copy"><p>Copyright © 2023 | BIM Inc. | All Rights Reserved.</p></div>
+</div>
+</div>
+<script src="/script/site.js" defer></script>
+<script src="/script/view-count.js?v=20261230" defer></script>
+</body>
+</html>

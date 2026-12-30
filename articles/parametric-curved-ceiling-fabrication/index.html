@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>曲面造型天花板怎麼加工？從參數化模型、分片到加工資料與現場安裝｜戰神建築資訊整合工作室</title>
+    <meta name="description" content="GRG 等曲面造型天花板無法只靠平面圖施工。說明如何用參數化模型分析曲面、拆成分片、產出加工資料，並在現場以數位化方式確認安裝位置。">
+    <meta name="keywords" content="曲面天花板, GRG, 參數化模型, 數位加工, 造型天花板施工">
+    <link rel="canonical" href="https://martinbimstudio.github.io/articles/parametric-curved-ceiling-fabrication/">
+    <link rel="alternate" hreflang="zh-Hant-TW" href="https://martinbimstudio.github.io/articles/parametric-curved-ceiling-fabrication/">
+    <link rel="alternate" hreflang="x-default" href="https://martinbimstudio.github.io/articles/parametric-curved-ceiling-fabrication/">
+    <link rel="icon" href="/images/logo.png" type="image/png">
+    <link rel="apple-touch-icon" href="/images/logo.png">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="zh_TW">
+    <meta property="og:site_name" content="戰神建築資訊整合工作室">
+    <meta property="og:title" content="曲面造型天花板怎麼加工？從參數化模型、分片到加工資料與現場安裝｜戰神建築資訊整合工作室">
+    <meta property="og:description" content="GRG 等曲面造型天花板無法只靠平面圖施工。說明如何用參數化模型分析曲面、拆成分片、產出加工資料，並在現場以數位化方式確認安裝位置。">
+    <meta property="og:url" content="https://martinbimstudio.github.io/articles/parametric-curved-ceiling-fabrication/">
+    <meta property="og:image" content="https://martinbimstudio.github.io/images/articles/services/ceiling-design.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="曲面造型天花板怎麼加工？從參數化模型、分片到加工資料與現場安裝｜戰神建築資訊整合工作室">
+    <meta name="twitter:description" content="GRG 等曲面造型天花板無法只靠平面圖施工。說明如何用參數化模型分析曲面、拆成分片、產出加工資料，並在現場以數位化方式確認安裝位置。">
+    <meta name="twitter:image" content="https://martinbimstudio.github.io/images/articles/services/ceiling-design.webp">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&amp;family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=Noto+Serif+TC:wght@500;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style/style.css?v=20261221">
+    <link rel="stylesheet" href="/style/pages.css?v=20261230">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://martinbimstudio.github.io/#website",
+      "url": "https://martinbimstudio.github.io/",
+      "name": "戰神建築資訊整合工作室",
+      "inLanguage": "zh-Hant-TW",
+      "publisher": {
+        "@id": "https://martinbimstudio.github.io/#org"
+      }
+    },
+    {
+      "@type": [
+        "ProfessionalService",
+        "LocalBusiness"
+      ],
+      "@id": "https://martinbimstudio.github.io/#org",
+      "name": "戰神建築資訊整合工作室",
+      "alternateName": "Martin BIM Integration Studio",
+      "url": "https://martinbimstudio.github.io/",
+      "image": "https://martinbimstudio.github.io/images/banner.jpg",
+      "email": "martin7654123@gmail.com",
+      "telephone": "+886978079502",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "東區公園街125號",
+        "addressLocality": "嘉義市",
+        "addressCountry": "TW"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Taiwan"
+        },
+        {
+          "@type": "City",
+          "name": "嘉義市"
+        },
+        {
+          "@type": "City",
+          "name": "高雄市"
+        },
+        {
+          "@type": "City",
+          "name": "台中市"
+        },
+        {
+          "@type": "City",
+          "name": "台北市"
+        }
+      ],
+      "sameAs": [
+        "https://line.me/ti/p/0ZIgjH_8kC"
+      ],
+      "founder": {
+        "@id": "https://martinbimstudio.github.io/#martin"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://martinbimstudio.github.io/#martin",
+      "name": "陳冠貿",
+      "alternateName": [
+        "Martin Chen",
+        "Martin",
+        "Chen, Kuan-Mao"
+      ],
+      "url": "https://martinbimstudio.github.io/about/",
+      "image": "https://martinbimstudio.github.io/images/team_kuan-mao.png",
+      "jobTitle": "建築師／技術總監",
+      "worksFor": {
+        "@id": "https://martinbimstudio.github.io/#org"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/%E5%86%A0%E8%B2%BF-%E9%99%B3-5b7365a4/",
+        "https://www.facebook.com/martin7654123",
+        "https://www.instagram.com/kuanmaochen/",
+        "https://github.com/MartinBIMstudio",
+        "https://www.720yun.com/u/c02jzp4Ozu1",
+        "https://www.720yun.com/u/34ajOzhfuf8"
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://martinbimstudio.github.io/articles/parametric-curved-ceiling-fabrication/#article",
+      "headline": "曲面造型天花板怎麼加工？從參數化模型、分片到加工資料與現場安裝",
+      "description": "GRG 等曲面造型天花板無法只靠平面圖施工。說明如何用參數化模型分析曲面、拆成分片、產出加工資料，並在現場以數位化方式確認安裝位置。",
+      "inLanguage": "zh-Hant-TW",
+      "datePublished": "2026-12-30",
+      "dateModified": "2026-12-30",
+      "author": {
+        "@id": "https://martinbimstudio.github.io/#martin"
+      },
+      "publisher": {
+        "@id": "https://martinbimstudio.github.io/#org"
+      },
+      "image": "https://martinbimstudio.github.io/images/articles/services/ceiling-design.webp",
+      "keywords": "曲面天花板, GRG, 參數化模型, 數位加工, 造型天花板施工",
+      "articleSection": "其他服務應用：環景、室內、加工與競圖",
+      "mainEntityOfPage": {
+        "@id": "https://martinbimstudio.github.io/articles/parametric-curved-ceiling-fabrication/#webpage"
+      },
+      "isPartOf": {
+        "@id": "https://martinbimstudio.github.io/articles/#webpage"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://martinbimstudio.github.io/articles/parametric-curved-ceiling-fabrication/#webpage",
+      "url": "https://martinbimstudio.github.io/articles/parametric-curved-ceiling-fabrication/",
+      "name": "曲面造型天花板怎麼加工？從參數化模型、分片到加工資料與現場安裝｜戰神建築資訊整合工作室",
+      "description": "GRG 等曲面造型天花板無法只靠平面圖施工。說明如何用參數化模型分析曲面、拆成分片、產出加工資料，並在現場以數位化方式確認安裝位置。",
+      "inLanguage": "zh-Hant-TW",
+      "isPartOf": {
+        "@id": "https://martinbimstudio.github.io/#website"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首頁",
+          "item": "https://martinbimstudio.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "專欄文章",
+          "item": "https://martinbimstudio.github.io/articles/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "曲面造型天花板怎麼加工？從參數化模型、分片到加工資料與現場安裝",
+          "item": "https://martinbimstudio.github.io/articles/parametric-curved-ceiling-fabrication/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body class="subpage">
+<div id="top" class="wrapper">
+<header class="header">
+    <div class="menu-btn" role="button" tabindex="0" aria-label="開啟選單"><i class="font-icon font-menu"></i></div>
+    <div class="menu-logo"><a href="/"><img src="/images/menu-logo.svg" alt="戰神建築資訊整合工作室" width="283" height="283"></a></div>
+    <div class="nav">
+        <div class="close"><a class="close-btn" href="#top" aria-label="關閉選單"><i class="font-icon font-close"></i></a></div>
+        <ul class="menu">
+            <li><a class="menu-item" href="/"><span>首頁</span></a></li><li><a class="menu-item" href="/bim-modeling/"><span>BIM建模</span></a></li><li><a class="menu-item" href="/mep-coordination/"><span>機電整合</span></a></li><li><a class="menu-item" href="/bim-consulting/"><span>BIM顧問</span></a></li><li><a class="menu-item" href="/vr-720/"><span>720度環景</span></a></li><li><a class="menu-item" href="/projects/"><span>作品實績</span></a></li><li><a class="menu-item" href="/about/"><span>關於我們</span></a></li><li><a class="menu-item" href="/talks/"><span>講座分享</span></a></li><li><a class="menu-item" href="/articles/" aria-current="page"><span>專欄文章</span></a></li><li><a class="menu-item" href="/#footer"><span>聯絡資訊</span></a></li>
+        </ul>
+    </div>
+</header>
+<main class="page-main"><nav class="crumbs" aria-label="麵包屑"><a href="/">首頁</a>／<a href="/articles/">專欄文章</a>／<span aria-current="page">曲面造型天花板怎麼加工</span></nav>
+
+<article class="post">
+<p class="cat-badge">其他服務應用：環景、室內、加工與競圖</p>
+<h1>曲面造型天花板怎麼加工？從參數化模型、分片到加工資料與現場安裝</h1>
+<p class="post-meta">作者：<a href="/about/#martin" rel="author">陳冠貿（Martin Chen）</a>｜戰神建築資訊整合工作室<span id="article-view-count" class="article-view-count" hidden><span class="article-view-sep" aria-hidden="true">｜</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>閱讀次數 <span id="busuanzi_value_page_pv"></span></span></p>
+<p>曲面造型天花板看起來像一整片流動的雕塑，但實際上是由許多片構件組成，每一片的弧度、尺寸與接縫位置都不一樣。<strong>參數化模型</strong>可以把曲面的變化寫成可調整的規則，再拆成能加工、能編號、能安裝的資料。這篇用一個曲面造型天花板的加工案例，說明從設計到現場的流程。</p>
+<h2>為什麼曲面天花板不能只靠平面圖</h2>
+<p>平面圖只能表示天花板的輪廓與範圍，剖面也只能看到某一個位置的弧度。曲面在不同位置的高低與彎曲程度都不同，工班若只憑平面圖，很難判斷每一片構件該做成什麼形狀。</p>
+<figure class="talk-figure"><img src="/images/articles/services/ceiling-design.webp" alt="曲面造型天花板的設計圖，呈現流動的曲面造型" width="845" height="213" loading="lazy"><figcaption>設計階段的曲面造型：曲面連續變化，無法用單一尺寸描述。</figcaption></figure>
+<figure class="talk-figure"><img src="/images/articles/services/ceiling-model.webp" alt="曲面造型天花板的 3D 模型" width="845" height="479" loading="lazy"><figcaption>3D 模型：把曲面完整建出來，才能分析每一處的弧度與高度。</figcaption></figure>
+
+<h2>參數化模型：讓造型可以調整</h2>
+<p>參數化模型用參數控制曲面的形狀，例如起伏高度、分片數量或邊界範圍。設計調整時不必重畫整個模型，只要修改參數，分片與加工資料就能跟著更新。</p>
+<figure class="talk-figure"><img src="/images/articles/services/ceiling-parametric.webp" alt="曲面造型天花板的參數化模型分析畫面" width="845" height="286" loading="lazy"><figcaption>參數化模型：以參數控制曲面，方便比較不同造型方案。</figcaption></figure>
+
+<h2>分片與加工資料</h2>
+<p>模型確認後，將曲面拆成可製作的分片，並整理每一片的編號、尺寸與加工資料。加工廠依這些資料製作模具或構件，現場再依編號組裝。</p>
+<figure class="talk-figure"><img src="/images/articles/services/ceiling-panels.webp" alt="曲面造型天花板的分片與構件整理圖" width="845" height="412" loading="lazy"><figcaption>分片整理：把連續曲面拆成可加工的構件，並整理各片資料。</figcaption></figure>
+<figure class="talk-figure"><img src="/images/articles/services/ceiling-cnc.webp" alt="曲面構件的加工資料與製作示意" width="845" height="310" loading="lazy"><figcaption>加工資料：讓加工端依模型資料製作構件，減少現場放樣誤差。</figcaption></figure>
+
+<h2>現場數位化與安裝</h2>
+<p>曲面構件到了現場，還要確認位置與高度。透過現場數位化，把模型中的位置對應到現場，協助安裝團隊確認構件是否放到正確的位置。</p>
+<figure class="talk-figure"><img src="/images/articles/services/ceiling-site.webp" alt="曲面造型天花板在現場施工安裝的照片" width="845" height="633" loading="lazy"><figcaption>現場安裝：構件依編號與位置組裝，完成曲面造型。</figcaption></figure>
+<figure class="talk-figure"><img src="/images/articles/services/installation-model.webp" alt="特殊曲面造型裝置藝術的設計稿，標示各部位高度" width="845" height="627" loading="lazy"><figcaption>裝置藝術也是同樣的邏輯：先在模型中確認曲面與高度，再產出加工資料。</figcaption></figure>
+
+<div class="vcards vc3">
+<div class="vcard"><h3>遇到的問題</h3><p>曲面造型在平面圖上看不出每一片的弧度，加工廠與現場各自放樣，容易出現接縫不順、構件尺寸不合或現場修補。</p></div>
+<div class="vcard"><h3>檢討方式</h3><p>建立參數化模型分析曲面，拆成分片並整理編號與加工資料，再到現場以數位化方式核對安裝位置。</p></div>
+<div class="vcard"><h3>對業主的影響</h3><p>業主能在製作前確認造型，加工與安裝有一致的依據，減少現場修改與重做，讓完成面更接近設計效果。</p></div>
+</div>
+
+<h2>委託前可以準備的資料</h2>
+<div class="chk chk2"><ul>
+<li>設計造型圖、剖面或參考照片</li>
+<li>天花板範圍、高度限制與周邊設備位置</li>
+<li>預定材料與加工方式</li>
+<li>需要的交付內容：模型、分片圖、加工資料或安裝協助</li>
+</ul></div>
+<aside class="case-box">
+<p class="case-label">實務案例</p>
+<h3>曲面造型天花板加工製造</h3>
+<p>在曲面造型天花板案例中，工作室建置參數化模型，協助數位加工製造協作、現場數位化與加工資料產製。</p>
+<p class="case-more"><a href="/projects/">查看作品實績 →</a></p>
+</aside>
+<p class="post-cta-line">有曲面造型、特殊構件需要從模型做到加工資料？歡迎參考<a href="/projects/">作品實績</a>與<a href="/bim-modeling/">BIM 建模</a>服務。</p>
+<p class="related"><span>延伸閱讀：</span><a href="/articles/curtain-wall-bim-fabrication/">帷幕牆加工為什麼要先做參數化模型</a><a href="/articles/interior-storefront-design-drawings/">店面與室內設計要出哪些圖</a><a href="/bim-modeling/">BIM 建模服務說明</a></p>
+</article>
+
+<aside class="cta">
+    <h2>聯絡取得報價</h2>
+    <p>來信 <a href="mailto:martin7654123@gmail.com">martin7654123@gmail.com</a>，或從 LINE 加入好友。電話 <a href="tel:0978079502">0978079502</a>，週一至週五 09:00～18:00（中午 12:00–13:30 休息）。地址在嘉義市東區公園街125號。</p>
+    <div class="cta-actions">
+        <a href="mailto:martin7654123@gmail.com?subject=%E5%8F%96%E5%BE%97%E5%A0%B1%E5%83%B9">來信取得報價</a>
+        <a href="https://line.me/ti/p/0ZIgjH_8kC" target="_blank" rel="noopener noreferrer">加入 LINE</a>
+    </div>
+</aside>
+
+</main>
+<div class="rightfloat">
+    <ul>
+        <li><a class="line-btn" href="https://line.me/ti/p/0ZIgjH_8kC" target="_blank" rel="noopener noreferrer"><i class="font-icon icon-line"></i><b>加入好友</b></a></li>
+        <li><a class="call-btn" href="tel:0978079502"><i class="font-icon icon-call"></i><b>來電諮詢</b></a></li>
+        <li><a class="quotation-btn" href="mailto:martin7654123@gmail.com?subject=%E5%8F%96%E5%BE%97%E5%A0%B1%E5%83%B9"><i class="font-icon icon-quotation"></i><b>取得報價</b></a></li>
+        <li class="gotop"><a class="gotop-btn" href="#top"><i class="font-icon icon-gotop"></i></a></li>
+    </ul>
+</div>
+<div id="footer" class="footer">
+    <div class="foot-logo"><img src="/images/foot-logo.png" alt="戰神建築資訊整合工作室" width="135" height="154" loading="lazy"></div>
+    <div class="foot-info">
+        <p class="numeral">聯絡</p>
+        <div class="title">戰神建築資訊整合工作室</div>
+        <ul>
+            <li><div class="tit">負責人：</div><div class="txt"><a href="/about/#martin">陳冠貿（Martin Chen）</a></div></li>
+            <li><div class="tit">信箱：</div><div class="txt"><a href="mailto:martin7654123@gmail.com">martin7654123@gmail.com</a></div></li>
+            <li><div class="tit">地址：</div><div class="txt">嘉義市東區公園街125號</div></li>
+            <li><div class="tit">電話：</div><div class="txt"><a href="tel:0978079502">0978079502</a></div></li>
+            <li><div class="tit">時間：</div><div class="txt">週一至週五 09:00～18:00（12:00–13:30 休息）</div></li>
+        </ul>
+    </div>
+    <div class="copy"><p>Copyright © 2023 | BIM Inc. | All Rights Reserved.</p></div>
+</div>
+</div>
+<script src="/script/site.js" defer></script>
+<script src="/script/view-count.js?v=20261230" defer></script>
+</body>
+</html>
