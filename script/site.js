@@ -31,3 +31,11 @@
         });
     });
 })();
+
+// Lightweight subpage cart icon; the full cart loads on demand.
+(function () {
+    if (!document.body || !document.body.classList.contains("subpage")) return;
+    var s = document.createElement("script");
+    s.src = "/script/cart-icon.js?v=20261230";
+    document.body.appendChild(s);
+})();

@@ -298,6 +298,9 @@
 .page-main ul.plan-options { list-style: none; padding: 0; margin: 0 0 12px; }
 .plan-options li { margin-bottom: 8px; }
 .plan-options span { display: block; }
+.page-main .plan { display: flex; flex-direction: column; }
+.page-main .plan .mc-actions { margin-top: auto; padding: 4px 0 6px; }
+.page-main .mc-add { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 44px; margin: 10px 0 0; padding: 9px 12px; background: var(--bronze); color: var(--ink); border: 1px solid var(--bronze); font-family: var(--serif); font-size: 15px; cursor: pointer; }
 </style>
 </head>
 
@@ -377,18 +380,21 @@
 </ul>
 <p><strong>適合：</strong>已在補習班或自修、想找建築師一對一看圖改圖的考生。</p>
 <p>課前先傳圖面（大設計或小設計皆可），線上視訊或當面，當場講解問題與修改方向。</p>
+<div class="mc-actions"><button type="button" class="mc-add" data-cart-add="r30" aria-label="加入購物車：看圖改圖 30 分鐘">加入購物車（30 分鐘）</button><button type="button" class="mc-add" data-cart-add="r60" aria-label="加入購物車：看圖改圖 60 分鐘">加入購物車（60 分鐘）</button></div>
 </article>
 <article class="vcard plan">
 <h3>短期衝刺包</h3>
 <p class="plan-price">NT$1,500 <span>／每小時</span></p>
 <p>10 堂，每堂 3 小時（共 30 小時），依每小時 NT$1,500 計。</p>
 <p><strong>適合：</strong>想先試試看、考前衝刺，或針對弱點加強的考生。</p>
+<div class="mc-actions"><button type="button" class="mc-add" data-cart-add="sprint" aria-label="加入購物車：短期衝刺包">加入購物車</button></div>
 </article>
 <article class="vcard plan">
 <h3>完整家教班</h3>
 <p class="plan-price">NT$1,500 <span>／每小時</span></p>
 <p>33 單元、102 小時，每堂 3 小時，依每小時 NT$1,500 計。</p>
 <p>其中兩堂自主參訪不計費。</p>
+<div class="mc-actions"><button type="button" class="mc-add" data-cart-add="full" aria-label="加入購物車：完整家教班">加入購物車</button></div>
 </article>
 </div>
 <div class="plan-cta">
@@ -455,5 +461,6 @@
 </div>
 </div>
 <script src="/script/site.js" defer></script>
+<script src="/script/cart.js?v=20261230" defer></script>
 </body>
 </html>
