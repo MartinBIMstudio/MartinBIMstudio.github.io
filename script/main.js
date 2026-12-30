@@ -73,27 +73,47 @@ $(function () {
     });
 
     var nodes = document.querySelectorAll(".reveal");
-    if (!("IntersectionObserver" in window)) {
-        nodes.forEach(function (el) { el.classList.add("in"); });
-        return;
+    var observer = null;
+    function showElement(el) {
+        el.classList.add("in");
+        if (observer) observer.unobserve(el);
     }
-    // threshold is a ratio of the element itself, so a section much taller than the
-    // screen (e.g. #portfolio stacked in one column on phones) can never reach 0.12
-    // and would stay invisible. Treat such tall blocks as shown once a screen-sized
-    // slice of them is visible.
-    var observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-            if (!entry.isIntersecting) return;
-            var rootH = entry.rootBounds ? entry.rootBounds.height : window.innerHeight;
-            var tall = entry.boundingClientRect.height * 0.12 > rootH * 0.5;
-            var show = tall
-                ? entry.intersectionRect.height >= Math.min(rootH * 0.5, entry.boundingClientRect.height)
-                : entry.intersectionRatio >= 0.12;
-            if (show) {
-                entry.target.classList.add("in");
-                observer.unobserve(entry.target);
-            }
+    function showAll() {
+        nodes.forEach(showElement);
+    }
+
+    // Reveal as soon as any part enters the viewport, including sections skipped
+    // by a fast swipe, a direct anchor link or a restored scroll position.
+    function checkVisible() {
+        nodes.forEach(function (el) {
+            if (el.classList.contains("in")) return;
+            var rect = el.getBoundingClientRect();
+            if (rect.top < window.innerHeight) showElement(el);
         });
-    }, { threshold: [0, 0.02, 0.05, 0.08, 0.12, 0.2], rootMargin: "0px 0px -8% 0px" });
-    nodes.forEach(function (el) { observer.observe(el); });
+    }
+    if ("IntersectionObserver" in window) {
+        observer = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+                if (entry.isIntersecting || entry.boundingClientRect.bottom <= 0) {
+                    showElement(entry.target);
+                }
+            });
+        }, { threshold: 0, rootMargin: "0px 0px -5% 0px" });
+        nodes.forEach(function (el) { observer.observe(el); });
+    } else {
+        showAll();
+    }
+    window.addEventListener("scroll", checkVisible, { passive: true });
+    window.addEventListener("resize", checkVisible, { passive: true });
+    window.addEventListener("pageshow", checkVisible);
+    window.addEventListener("hashchange", checkVisible);
+    window.addEventListener("beforeprint", showAll);
+    document.addEventListener("focusin", function (e) {
+        var el = e.target.closest && e.target.closest(".reveal");
+        while (el) {
+            showElement(el);
+            el = el.parentElement && el.parentElement.closest(".reveal");
+        }
+    });
+    checkVisible();
 });
