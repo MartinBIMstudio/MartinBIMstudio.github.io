@@ -47,7 +47,7 @@
   </url>
   <url>
     <loc>https://martinbimstudio.github.io/articles/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
   </url>
   <url>
@@ -127,12 +127,12 @@
   </url>
   <url>
     <loc>https://martinbimstudio.github.io/articles/what-owners-get-from-bim/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
   </url>
   <url>
     <loc>https://martinbimstudio.github.io/articles/floor-clear-height-review/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
   </url>
   <url>
@@ -173,6 +173,26 @@
   <url>
     <loc>https://martinbimstudio.github.io/articles/ai-assisted-bim-cost-management/</loc>
     <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://martinbimstudio.github.io/articles/beam-penetration-location-reinforcement/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://martinbimstudio.github.io/articles/same-floor-drainage-two-methods/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://martinbimstudio.github.io/articles/mep-requirements-before-design/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://martinbimstudio.github.io/articles/bim-delivery-from-permit-to-construction/</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
   </url>
 </urlset>
