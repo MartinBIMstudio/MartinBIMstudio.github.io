@@ -263,3 +263,20 @@
 
 .talk-figure img { width: auto; max-width: 100%; max-height: 880px; margin: 0 auto; }
 .project-card > a { display: block; border-bottom: 0; }
+
+/* Article view counter */
+.article-view-count {
+    display: inline-block;
+    white-space: nowrap;
+    color: inherit;
+    font-variant-numeric: tabular-nums;
+}
+.article-view-count[hidden] { display: none !important; }
+.page-main .article-view-count svg {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    margin: 0 5px 0 0;
+    vertical-align: -2px;
+    color: var(--bronze);
+}
