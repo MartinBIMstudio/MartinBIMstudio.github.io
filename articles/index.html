@@ -402,6 +402,7 @@
   ]
 }
 </script>
+    <link rel="stylesheet" href="/style/article-search.css?v=20261231">
 </head>
 <body class="subpage">
 <div id="top" class="wrapper">
@@ -422,6 +423,25 @@
 <p class="keyline">想看這些方法實際用在建案上的樣子？請看<a href="/projects/full-building-bim-review/">集合住宅全棟 BIM 檢討與整合實例</a>：這是一套全棟跨專業、從建照到發包與施工前的完整 BIM 檢討服務（四階段），頁中並以 7F 轉換層排水降板檢討作為其中一項代表性的實務檢討成果範例。</p>
 <p>文章作者：<a href="/about/#martin" rel="author">陳冠貿（Martin Chen）</a>｜戰神建築資訊整合工作室</p>
 
+<form id="article-search" class="article-search" action="/articles/" method="get" role="search" aria-label="搜尋專欄文章">
+<label class="article-search-label" for="article-search-input"><span class="article-search-en" aria-hidden="true">SEARCH</span>搜尋文章</label>
+<div class="article-search-row">
+<div class="article-search-field"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 5 5"></path></svg>
+<input id="article-search-input" type="search" name="q" placeholder="例如：機電、Revit、4D" autocomplete="off" enterkeyhint="search" aria-describedby="article-search-hint" maxlength="200">
+</div>
+<button id="article-search-submit" type="submit">搜尋</button>
+</div>
+<div class="article-search-footer">
+<button id="article-search-clear" class="article-search-clear" type="button" hidden>清除</button>
+<p id="article-search-status" role="status" aria-live="polite" aria-atomic="true">共 47 篇文章</p>
+<p id="article-search-hint" class="article-search-hint">可搜尋標題、分類與內文，多個關鍵字以空格分隔</p>
+</div>
+</form>
+<div id="article-search-empty" class="article-search-empty" hidden>
+<p class="article-search-empty-title">找不到相關文章</p>
+<p>請換一個關鍵字，或清除搜尋條件查看全部文章。</p>
+<button id="article-search-reset" type="button">顯示全部文章</button>
+</div>
 <section class="cat-group">
 <h2>業主入門與委託指南</h2>
 <p>給業主、建設公司與營造廠的委託前必讀：BIM 報價因素、送圖清單、交付成果，以及建照階段導入檢討的價值。</p>
@@ -906,5 +926,6 @@
 </div>
 </div>
 <script src="/script/site.js" defer></script>
+<script src="/script/article-search.js?v=20261231" defer></script>
 </body>
 </html>

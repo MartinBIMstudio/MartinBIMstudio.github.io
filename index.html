@@ -176,6 +176,7 @@
     <link rel="stylesheet" type="text/css" href="style/slick-theme.css">
     <link rel="stylesheet" href="style/style.css?v=20261231" />
     <link rel="stylesheet" href="style/home-content.css?v=20261230-1" />
+    <link rel="stylesheet" href="/style/article-search.css?v=20261231">
 </head>
 <body>
     
@@ -334,6 +335,15 @@
                     </div>
                 </div>
                 <p class="home-articles-intro">從委託準備、BIM 整合到製圖與考試觀念，閱讀最新文章。</p>
+                <form class="article-search article-search-home" action="/articles/" method="get" role="search" aria-label="搜尋全部專欄文章">
+                            <label class="sr-article-search" for="home-article-search-input">搜尋全部專欄文章</label>
+                            <div class="article-search-row">
+                                <div class="article-search-field"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 5 5"></path></svg>
+                                    <input id="home-article-search-input" type="search" name="q" placeholder="搜尋文章，例如機電、4D" autocomplete="off" enterkeyhint="search" maxlength="200">
+                                </div>
+                                <button type="submit">搜尋</button>
+                            </div>
+                        </form>
                 <ul class="home-articles-grid">
                     <li>
                         <a class="home-article-card" href="/articles/4d-bim-construction-schedule-simulation/">
